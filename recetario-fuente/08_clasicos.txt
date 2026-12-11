@@ -1,0 +1,293 @@
+## Salchichas al vino
+@ clasicos carne 4p 30m 366k 30/6/18 mf sulfitos
+> 500 g salchichas frescas | 1 cebolla | 150 ml vino blanco | 20 g aceite de oliva | 1 hoja de laurel
+f 10m 190: Dora las salchichas pinchadas.
+m 5s - v5: Pica la cebolla.
+m 6m 120 v1: Sofríe con el aceite.
+m 10m 100 v1 mambomix: Añade salchichas, vino y laurel y cuece.
+* Mira la etiqueta: algunas salchichas llevan lactosa o gluten.
+
+## Conejo al ajillo
+@ clasicos carne 4p 45m 304k 16/2/38 mf sulfitos
+> 1 conejo troceado | 8 dientes de ajo | 100 ml vino blanco | 40 g aceite de oliva | 1 rama de romero | tomillo | sal
+f 20m 190: Dora el conejo salado en tandas.
+m 5s - v4: Trocea los ajos.
+m 4m 110 v1: Fríelos con el aceite.
+m 12m 100 v1 mambomix: Añade conejo, vino y hierbas y cuece.
+
+## Merluza al vapor con verduras
+@ clasicos pescado 4p 30m 246k 6/20/28 m pescado
+> 600 g lomos de merluza | 2 zanahorias | 1 calabacín | 300 g patatas | 1 limón | 20 g aceite de oliva | 700 ml agua | sal
+t 5m: Corta la verdura y sala la merluza.
+m 25m 120 v1 vaporera: Pon el agua en la jarra, las patatas en el cestillo y merluza y verduras en la vaporera; las verduras abajo.
+t 1m: Aliña con aceite y limón.
+
+## Merluza en salsa verde
+@ clasicos pescado 4p 30m 260k 12/8/30 m gluten,pescado,sulfitos
+> 600 g merluza en rodajas | 1 salsa verde (receta) | 150 g guisantes | perejil | sal
+m 12m 100 v2: Prepara la salsa verde con los guisantes en la jarra.
+m 12m 120 v1 vaporera: Pon la merluza salada en la vaporera sobre la salsa y cuece.
+t 2m: Junta merluza y salsa en una fuente y espolvorea perejil.
+
+## Salmón al vapor con salsa de eneldo
+@ clasicos pescado 4p 30m 398k 22/18/32 m pescado,lacteos
+> 4 lomos de salmón | 400 g patatas | 700 ml agua | 1 salsa de yogur y eneldo (receta) | sal
+m 1m - v2: Haz la salsa de yogur y eneldo y resérvala fría.
+m 25m 120 v1 vaporera: Con el agua en la jarra, cuece las patatas en el cestillo y el salmón en la vaporera.
+t 1m: Sirve con la salsa.
+
+## Bacalao con tomate
+@ clasicos pescado 4p 35m 284k 12/10/34 m pescado
+> 600 g bacalao desalado | 400 g tomate triturado | 1 cebolla | 1 pimiento verde | 2 dientes de ajo | 40 g aceite de oliva | 1 cdta azúcar | sal
+m 5s - v5: Pica cebolla, pimiento y ajo.
+m 8m 120 v1: Sofríe con el aceite.
+m 15m 100 v1: Añade tomate y azúcar y cuece.
+m 10m 120 v1 vaporera: Pon el bacalao en la vaporera sobre la salsa y cuece; júntalos al servir.
+
+## Lubina al vapor con limón
+@ clasicos pescado 4p 30m 273k 9/18/30 m pescado
+> 4 lomos de lubina | 400 g patatas | 1 limón | 1 trozo de jengibre | cebollino | 20 g aceite de oliva | 700 ml agua | sal
+m 25m 120 v1 vaporera: Con el agua en la jarra, cuece las patatas en el cestillo y la lubina con rodajas de limón y jengibre en la vaporera.
+t 2m: Aliña con aceite y cebollino.
+
+## Atún encebollado
+@ clasicos pescado 4p 40m 354k 18/10/38 m pescado,sulfitos
+> 600 g atún fresco en dados | 3 cebollas | 100 ml vino blanco | 40 g aceite de oliva | 1 hoja de laurel | 1 cdta pimentón | sal
+m 5s - v4: Trocea la cebolla en juliana gruesa.
+m 20m 110 v1: Pocha con el aceite y el laurel.
+m 2m 110 v1: Añade pimentón y vino.
+m 6m 100 v1 mambomix: Añade el atún salado; queda jugoso.
+
+## Calamares en salsa americana
+@ clasicos pescado 4p 45m 225k 9/10/26 m moluscos,pescado,sulfitos
+> 600 g calamares en anillas | 1 cebolla | 2 tomates | 1 zanahoria | 40 ml brandy | 200 ml caldo de pescado | 1 cda concentrado de tomate | 30 g aceite de oliva | sal
+m 5s - v5: Pica cebolla, tomate y zanahoria.
+m 8m 120 v1: Sofríe con el aceite.
+m 2m 120 v1: Añade el brandy.
+m 1m - v8: Añade caldo y concentrado y tritura.
+m 25m 100 v1 mambomix: Añade los calamares y cuece.
+
+## Mejillones al vapor
+@ clasicos pescado 4p 20m 132k 4/6/18 m moluscos,sulfitos
+> 1 kg mejillones limpios | 100 ml vino blanco | 300 ml agua | 1 hoja de laurel | 1 limón
+m 8m 120 v1: Calienta vino, agua y laurel.
+m 8m 120 v1 vaporera: Pon los mejillones en la vaporera hasta que se abran; tira los que sigan cerrados.
+
+## Gambas al ajillo en robot
+@ clasicos pescado 4p 12m 260k 20/2/18 m marisco
+> 400 g gambas peladas | 6 dientes de ajo | 1 guindilla | 80 ml aceite de oliva | perejil | sal
+m 5s - v4: Lamina un poco los ajos.
+m 4m 110 v1: Fríe ajos y guindilla con el aceite.
+m 3m 110 v1 mambomix: Añade las gambas saladas y perejil; sirve enseguida.
+
+## Pastel de pescado
+@ clasicos pescado 6p 45m 230k 14/6/20 m pescado,huevo,lacteos
+> 500 g merluza sin piel ni espinas | 4 huevos | 200 ml nata | 200 g tomate frito | sal | pimienta | mayonesa para servir
+m 30s - v6: Tritura todo.
+t 3m: Reparte en moldes engrasados que quepan en la vaporera y tápalos.
+m 30m 120 v1 vaporera: Con 600 ml de agua en la jarra, cuece al vapor.
+w 3h: Enfría y desmolda.
+
+## Albóndigas de merluza
+@ clasicos pescado 4p 40m 276k 12/14/28 mf pescado,huevo,gluten,sulfitos
+> 500 g merluza | 1 huevo | 40 g pan rallado | 1 diente de ajo | perejil | 1 salsa verde (receta) | sal
+m 10s - v5: Pica merluza, ajo y perejil.
+m 20s - v3: Añade huevo, pan y sal.
+t 10m: Forma albóndigas.
+f 10m 190: Dóralas en tandas.
+m 12m 100 v2: Haz la salsa verde.
+m 5m 90 v1 mambomix: Añade las albóndigas.
+
+## Rape en salsa de almendras
+@ clasicos pescado 4p 40m 308k 16/9/32 m pescado,frutos_secos,gluten,sulfitos
+> 700 g rape en rodajas | 50 g almendras tostadas | 1 rebanada de pan tostado | 2 dientes de ajo | 1 cebolla | 100 ml vino blanco | 300 ml caldo de pescado | azafrán | 30 g aceite de oliva | sal
+m 10s - v8: Muele almendras, pan y ajo; reserva.
+m 5s - v5: Pica la cebolla.
+m 6m 120 v1: Sofríe con el aceite.
+m 10m 100 v2: Añade vino, caldo, azafrán y la picada.
+m 12m 120 v1 vaporera: Pon el rape en la vaporera sobre la salsa; júntalos al servir.
+
+## Sepia con patatas
+@ clasicos pescado 4p 1h 323k 11/30/26 m moluscos,pescado,sulfitos
+> 600 g sepia limpia | 500 g patatas | 1 cebolla | 1 tomate | 2 dientes de ajo | 100 ml vino blanco | 400 ml caldo de pescado | 40 g aceite de oliva | 1 cdta pimentón | sal
+m 5s - v5: Pica cebolla, tomate y ajo.
+m 8m 120 v1: Sofríe con el aceite y el pimentón.
+m 25m 100 v1 mambomix: Añade la sepia en trozos, el vino y el caldo.
+m 20m 100 v1 mambomix: Añade las patatas chascadas y cuece.
+
+## Dorada a la sal
+@ clasicos pescado 4p 35m 171k 7/0/27 f pescado,huevo
+> 2 doradas enteras limpias con escamas | 1,5 kg sal gruesa | 1 clara de huevo
+t 5m: Mezcla la sal con la clara y un poco de agua.
+t 3m: Pon una cama de sal en un recipiente que quepa en la cesta, la dorada encima y cúbrela.
+f 22m 200: Hornea una dorada cada vez.
+t 3m: Rompe la costra y sirve.
+
+## Salmón teriyaki
+@ clasicos pescado 4p 25m 344k 20/10/31 mg pescado,soja,gluten,sesamo
+> 4 lomos de salmón | 60 ml salsa de soja | 40 ml mirin | 20 g azúcar | 1 trozo de jengibre | 1 cdta maicena | sésamo
+m 6m 100 v2: Cuece soja, mirin, azúcar, jengibre y maicena disuelta hasta que espese.
+g 6m 200 cerrada: Haz el salmón en la plancha cerrada.
+t 1m: Napa con la salsa.
+
+## Pescado en papillote al vapor
+@ clasicos pescado 4p 25m 198k 6/8/28 m pescado
+> 4 filetes de pescado blanco | 1 calabacín | 1 zanahoria | 1 puerro | 1 limón | 20 g aceite de oliva | 600 ml agua | sal
+t 8m: Haz 4 paquetes de papel de horno con verdura en juliana, pescado, limón, aceite y sal.
+m 18m 120 v1 vaporera: Con el agua en la jarra, cuécelos en la vaporera.
+
+## Pollo teriyaki
+@ clasicos carne 4p 25m 302k 14/12/32 mg soja,gluten,sesamo
+> 600 g contramuslos de pollo | 60 ml salsa de soja | 40 ml mirin | 20 g azúcar | 1 trozo de jengibre | 1 cdta maicena | sésamo
+m 6m 100 v2: Cuece soja, mirin, azúcar, jengibre y maicena disuelta.
+g 8m 200 cerrada: Haz el pollo en la plancha.
+t 2m: Corta, napa con la salsa y espolvorea sésamo.
+
+## Pavo al curry de coco
+@ clasicos carne 4p 35m 372k 20/10/38 m -
+> 600 g pechuga de pavo | 1 cebolla | 2 cdas curry en polvo | 400 ml leche de coco | 200 g espinacas | 20 g aceite de oliva | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite y el curry.
+m 20m 100 v1 mariposa: Añade el pavo en dados, leche de coco y sal.
+m 3m 100 v1 mariposa: Añade las espinacas.
+
+## Lomo de cerdo con manzana
+@ clasicos carne 4p 35m 350k 14/16/40 mg sulfitos
+> 800 g lomo de cerdo en medallones | 2 manzanas | 1 cebolla | 100 ml sidra | 200 ml caldo | 20 g aceite de oliva | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 12m 100 v1 mambomix: Añade manzana en gajos, sidra y caldo y cuece.
+g 5m max cerrada: Haz los medallones salados en la plancha y sírvelos con la salsa.
+
+## Ternera al vapor con brócoli
+@ clasicos carne 4p 30m 258k 10/10/32 m soja,gluten,sesamo
+> 500 g ternera en tiras | 2 cdas salsa de soja | 1 cdta maicena | 1 trozo de jengibre | 1 brócoli | 600 ml agua | 1 cda aceite de sésamo
+t 10m: Marina la ternera con soja, maicena y jengibre rallado.
+m 15m 120 v1 vaporera: Con el agua en la jarra, cuece brócoli abajo y ternera arriba en la vaporera.
+t 1m: Aliña con aceite de sésamo.
+
+## Verduras al vapor con vinagreta
+@ clasicos verdura 4p 30m 178k 10/18/4 m mostaza,sulfitos
+> 1 brócoli | 2 zanahorias | 200 g judías verdes | 2 patatas | 40 g aceite de oliva | 1 cda vinagre de vino | 1 cdta mostaza | 700 ml agua | sal
+m 25m 120 v1 vaporera: Con el agua en la jarra, patatas en el cestillo y verduras en la vaporera.
+t 2m: Bate aceite, vinagre, mostaza y sal y aliña.
+
+## Brócoli al vapor con ajo
+@ clasicos verdura 4p 20m 115k 7.5/8/4 m -
+> 600 g brócoli | 3 dientes de ajo | 30 g aceite de oliva | 1/2 guindilla | 600 ml agua | sal
+m 12m 120 v1 vaporera: Cuece el brócoli al vapor y reserva; vacía la jarra.
+m 3m 110 v1: Fríe ajo laminado y guindilla con el aceite y vierte sobre el brócoli.
+
+## Judías verdes con jamón
+@ clasicos verdura 4p 35m 209k 9/22/10 m -
+> 600 g judías verdes | 400 g patatas | 100 g jamón en taquitos | 2 dientes de ajo | 30 g aceite de oliva | 700 ml agua | sal
+m 25m 120 v1 vaporera: Cuece patatas en el cestillo y judías en la vaporera; vacía la jarra.
+m 4m 110 v1: Sofríe ajo y jamón con el aceite.
+t 1m: Mezcla con la verdura.
+
+## Patatas al vapor con salsa de yogur
+@ clasicos verdura 4p 30m 249k 9/35/7 m lacteos
+> 800 g patatas pequeñas | 700 ml agua | 1 salsa de yogur y eneldo (receta) | sal
+m 1m - v2: Prepara la salsa y resérvala.
+m 28m 120 v1 vaporera: Cuece las patatas con piel en la vaporera.
+t 1m: Sirve con la salsa.
+
+## Coliflor gratinada
+@ clasicos verdura 4p 40m 234k 14/16/11 mo gluten,lacteos
+> 1 coliflor | 400 ml bechamel (receta) | 60 g queso rallado | 600 ml agua | sal
+m 20m 120 v1 vaporera: Cuece la coliflor en ramitos al vapor; vacía la jarra.
+m 10m 100 v4 mariposa: Haz la bechamel.
+o 6m G: Pon coliflor, bechamel y queso en una fuente apta y gratina.
+
+## Verduras asadas en freidora
+@ clasicos verdura 4p 25m 130k 7.5/12/3.5 f -
+> 1 calabacín | 1 berenjena | 1 pimiento rojo | 1 cebolla morada | 200 g champiñones | 30 g aceite de oliva | hierbas provenzales | sal
+t 6m: Corta todo en trozos parecidos y mézclalo con aceite, hierbas y sal.
+f 18m 190: Asa en dos tandas, agitando a mitad.
+
+## Espinacas a la crema
+@ clasicos verdura 4p 20m 170k 10/11/9 m gluten,lacteos
+> 600 g espinacas | 300 ml leche | 20 g mantequilla | 20 g harina | 30 g parmesano | nuez moscada | sal
+m 2m 100 v1 mariposa: Derrite la mantequilla y tuesta la harina.
+m 6m 90 v4 mariposa: Añade la leche y la nuez moscada.
+m 6m 100 v1 mariposa: Añade las espinacas y el parmesano.
+
+## Champiñones al ajillo
+@ clasicos verdura 4p 15m 122k 10/4/4 m sulfitos
+> 500 g champiñones | 4 dientes de ajo | 40 g aceite de oliva | 1/2 guindilla | 50 ml vino blanco | perejil | sal
+m 5s - v4: Pica ajo y guindilla.
+m 3m 110 v1: Sofríe con el aceite.
+m 8m 120 v1 mambomix: Añade los champiñones en cuartos, vino, sal y perejil.
+
+## Puré de coliflor
+@ clasicos verdura 4p 25m 145k 9/9/7 m lacteos
+> 800 g coliflor | 30 g mantequilla | 50 ml leche | 30 g parmesano | 600 ml agua | sal
+m 20m 120 v1 vaporera: Cuece la coliflor al vapor; vacía la jarra.
+m 40s - v6: Tritura con mantequilla, leche, parmesano y sal.
+
+## Puré de boniato
+@ clasicos verdura 4p 30m 239k 7/41/3 m lacteos
+> 800 g boniato | 30 g mantequilla | 600 ml agua | nuez moscada | sal
+m 25m 120 v1 vaporera: Cuece el boniato en dados al vapor; vacía la jarra.
+m 30s - v4 mariposa: Haz puré con la mantequilla, sal y nuez moscada.
+
+## Zanahorias glaseadas
+@ clasicos verdura 4p 25m 131k 7/16/1 m lacteos
+> 600 g zanahorias baby | 30 g mantequilla | 1 cda miel | 100 ml agua | tomillo | sal
+m 20m 100 v1 mambomix: Cuece todo hasta que el agua se evapore y brillen.
+
+## Alcachofas con jamón
+@ clasicos verdura 4p 30m 178k 10/12/10 m sulfitos
+> 600 g alcachofas congeladas | 100 g jamón en taquitos | 2 dientes de ajo | 30 g aceite de oliva | 50 ml vino blanco | 700 ml agua | sal
+m 15m 120 v1 vaporera: Cuece las alcachofas al vapor; vacía la jarra.
+m 4m 110 v1: Sofríe ajo y jamón con el aceite.
+m 4m 100 v1 mambomix: Añade alcachofas y vino.
+
+## Calabacines rellenos
+@ clasicos verdura 4p 40m 264k 16/10/20 mo lacteos
+> 2 calabacines grandes | 250 g carne picada | 1 cebolla | 200 g tomate frito | 60 g queso rallado | 20 g aceite de oliva | sal
+t 5m: Parte los calabacines a lo largo y vacíalos; guarda la pulpa.
+m 5s - v5: Pica cebolla y pulpa.
+m 6m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mambomix: Añade carne, tomate y sal.
+o 12m C-2: Rellena, pon queso y cocina en una fuente apta.
+
+## Pimientos rellenos de carne
+@ clasicos verdura 4p 50m 362k 18/26/24 mf -
+> 4 pimientos rojos | 400 g carne picada | 1 cebolla | 100 g arroz | 200 g tomate frito | 20 g aceite de oliva | 600 ml agua | sal
+m 15m 100 v4 cestillo: Cuece el arroz en el cestillo con el agua y escurre.
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mambomix: Añade carne, tomate, arroz y sal.
+f 25m 180: Rellena los pimientos vaciados y ásalos.
+
+## Berenjenas rellenas
+@ clasicos verdura 4p 50m 306k 18/16/20 mfo gluten,lacteos
+> 2 berenjenas | 250 g carne picada | 1 cebolla | 200 g tomate frito | 200 ml bechamel (receta) | 60 g queso rallado | 20 g aceite de oliva | sal
+f 20m 190: Asa las berenjenas partidas a lo largo y vacíalas.
+m 5s - v5: Pica cebolla y pulpa.
+m 6m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mambomix: Añade carne, tomate y sal.
+o 6m G: Rellena, cubre con bechamel y queso y gratina.
+
+## Tortilla de verduras
+@ clasicos verdura 4p 35m 220k 16/7/12 mf huevo
+> 6 huevos | 1 calabacín | 1 pimiento rojo | 1 cebolla | 30 g aceite de oliva | sal
+m 5s - v4: Trocea las verduras.
+m 12m 120 v1: Pocha con el aceite.
+m 10s - v3: Añade los huevos batidos y la sal.
+f 15m 170: Vierte en un molde engrasado y cuaja.
+
+## Huevos rellenos
+@ clasicos verdura 4p 30m 314k 26/2/18 m huevo,pescado
+> 8 huevos | 1 lata de atún | 100 g mayonesa | 2 cdas tomate frito | 600 ml agua
+m 15m 120 v1 vaporera: Cuece los huevos al vapor y pásalos a agua fría.
+t 8m: Pélalos y parte por la mitad.
+m 10s - v4: Mezcla yemas, atún, mayonesa y tomate y rellena.
+
+## Huevos a la flamenca
+@ clasicos verdura 4p 30m 352k 24/12/22 mf huevo
+> 8 huevos | 400 g tomate frito | 100 g chorizo | 100 g guisantes | 50 g jamón | 1 pimiento rojo asado
+m 8m 110 v1: Calienta tomate, chorizo, guisantes y jamón.
+t 3m: Reparte en 4 cazuelitas y casca 2 huevos en cada una.
+f 9m 180: Hornea en tandas hasta que cuaje la clara; decora con pimiento.

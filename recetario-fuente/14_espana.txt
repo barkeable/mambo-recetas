@@ -1,0 +1,324 @@
+## Frixuelos
+@ espana postre 4p 35m 227k 7/32/9 mo gluten,huevo,lacteos
+> 2 huevos | 300 ml leche | 120 g harina | 20 g mantequilla derretida | 30 g azúcar | 1 cda anís | azúcar para servir
+m 20s - v5: Mezcla todo.
+w 20m: Deja reposar.
+o 10m P100: Haz los frixuelos uno a uno sobre un plato con papel engrasado, 1 minuto cada uno; espolvorea azúcar.
+
+## Casadielles
+@ espana postre 8p 50m 300k 16/34/5 mf gluten,frutos_secos,sulfitos
+> 250 g harina | 80 ml vino blanco | 60 ml aceite de oliva | 50 ml agua | 150 g nueces | 80 g azúcar | 1 cda anís | aceite en espray | azúcar glas
+m 10s - v6: Pica nueces y azúcar con el anís; reserva.
+m 2m - v3 mambomix: Amasa harina, vino, aceite y agua.
+t 15m: Estira, corta rectángulos, rellena y cierra.
+f 10m 190: Pulveriza aceite y hazlas en tandas; espolvorea azúcar glas.
+
+## Pestiños
+@ espana postre 10p 50m 251k 11/34/4 mf gluten,sesamo,sulfitos
+> 300 g harina | 100 ml aceite de oliva | 100 ml vino blanco | 1 cda ajonjolí | 1 cdta matalahúva | 100 g miel | aceite en espray
+m 3m 100 v1: Fríe ajonjolí y matalahúva en el aceite y deja templar.
+m 2m - v3 mambomix: Añade harina y vino y amasa.
+t 15m: Estira fino, corta cuadrados y une dos puntas.
+f 8m 190: Pulveriza aceite y hazlos en tandas.
+m 2m 80 v1: Templa la miel con un poco de agua y baña los pestiños.
+
+## Roscos fritos
+@ espana postre 10p 40m 198k 6/32/4 mf gluten,huevo
+> 300 g harina | 2 huevos | 100 g azúcar | 50 ml aceite de oliva suave | 50 ml zumo de naranja | ralladura de 1 naranja | 1 sobre de levadura química | aceite en espray | azúcar para rebozar
+m 20s - v4: Mezcla huevos, azúcar, aceite, zumo y ralladura.
+m 1m - v3 mambomix: Añade harina y levadura.
+t 10m: Forma roscos con las manos aceitadas.
+f 8m 180: Pulveriza aceite y hazlos en tandas; reboza en azúcar.
+
+## Buñuelos de viento
+@ espana postre 8p 50m 228k 12/24/6 mf gluten,huevo,lacteos
+> 250 ml agua | 80 g mantequilla | 150 g harina | 4 huevos | pizca de sal | 300 ml crema pastelera (receta) | azúcar glas
+m 5m 100 v1: Calienta agua, mantequilla y sal.
+m 1m 90 v3: Añade la harina de golpe y mezcla.
+w 5m: Deja templar.
+m 2m - v4: Añade los huevos de uno en uno.
+f 15m 180: Haz bolitas sobre papel y hornea en tandas sin abrir.
+t 8m: Rellénalos con crema y espolvorea azúcar glas.
+
+## Huesos de santo
+@ espana postre 12p 1h 167k 7/22/4 m frutos_secos,huevo
+> 200 g almendra cruda | 200 g azúcar | 50 ml agua | 4 yemas de huevo | 100 g azúcar para el relleno | 50 ml agua para el relleno
+m 20s - v9: Muele almendra y azúcar.
+m 30s - v4: Añade el agua y amasa el mazapán; reserva.
+m 8m 90 v3: Lava la jarra y cuece yemas, azúcar y agua del relleno hasta que espese.
+t 20m: Estira el mazapán, enróllalo en tubitos y rellena con la crema.
+
+## Panellets
+@ espana postre 15p 1h 190k 10/20/5 mf frutos_secos,huevo
+> 250 g almendra molida | 250 g azúcar | 100 g boniato cocido | 1 huevo | 150 g piñones
+m 30s - v4: Mezcla almendra, azúcar y boniato.
+w 30m: Enfría la masa.
+t 15m: Haz bolitas, pásalas por huevo y cúbrelas de piñones.
+f 8m 200: Dóralas en tandas.
+
+## Sobaos pasiegos
+@ espana postre 10p 50m 345k 19/38/5.5 mf gluten,lacteos,huevo
+> 200 g mantequilla blanda | 200 g azúcar | 4 huevos | 220 g harina | 1 sobre de levadura química | ralladura de 1 limón
+m 1m - v4: Bate mantequilla y azúcar.
+m 1m - v4: Añade los huevos de uno en uno y la ralladura.
+m 15s - v3: Añade harina y levadura.
+f 20m 165: Reparte en moldes de papel rectangulares y hornea en tandas.
+
+## Quesada pasiega
+@ espana postre 8p 50m 272k 12/30/11 mf gluten,huevo,lacteos
+> 500 g requesón | 3 huevos | 150 g azúcar | 50 g mantequilla derretida | 60 g harina | 1 cdta canela | ralladura de 1 limón
+m 30s - v5: Mezcla todo.
+f 35m 160: Hornea en un molde de 18 cm.
+w 3h: Enfría.
+
+## Bizcochos borrachos
+@ espana postre 10p 50m 194k 2.5/38/5 mf gluten,huevo,sulfitos
+> 4 huevos | 120 g azúcar | 120 g harina | 200 ml agua | 100 g azúcar para el almíbar | 100 ml vino dulce | 1 rama de canela | canela molida
+m 4m 37 v4 mariposa: Bate huevos y azúcar hasta que tripliquen.
+t 2m: Incorpora la harina tamizada a mano.
+f 20m 160: Hornea en un molde cuadrado y córtalo en cuadraditos.
+m 8m 100 v1: Haz el almíbar con agua, azúcar, vino y canela.
+t 5m: Empapa los bizcochos y espolvorea canela.
+
+## Yemas de Santa Teresa
+@ espana postre 12p 40m 105k 3/17/2 m huevo
+> 6 yemas de huevo | 150 g azúcar | 60 ml agua | piel de 1 limón | azúcar glas
+m 10m 110 v1: Haz un almíbar con agua, azúcar y limón; quita la piel.
+w 5m: Deja templar.
+m 8m 85 v3: Añade las yemas y cuece hasta que espese.
+w 1h: Enfría, haz bolitas y rebózalas en azúcar glas.
+
+## Miguelitos
+@ espana postre 10p 35m 262k 14/30/4 f gluten,lacteos,huevo
+> 2 láminas de hojaldre | 400 ml crema pastelera (receta) | azúcar glas
+t 4m: Corta el hojaldre en cuadrados que quepan en la cesta.
+f 12m 190: Hornea en tandas hasta que suban.
+t 8m: Ábrelos, rellena con crema y espolvorea azúcar glas.
+
+## Carquiñolis
+@ espana postre 20p 45m 125k 5/17/3 mf gluten,huevo,frutos_secos
+> 250 g harina | 150 g azúcar | 2 huevos | 120 g almendras enteras | 1 cdta levadura química | ralladura de 1 limón
+m 30s - v4: Mezcla huevos, azúcar y ralladura.
+m 1m - v3 mambomix: Añade harina, levadura y almendras.
+f 15m 170: Haz una barra plana y hornéala.
+t 5m: Córtala en rebanadas finas.
+f 8m 160: Vuelve a hornear para que se sequen.
+
+## Ensaimada de cabello de ángel
+@ espana postre 8p 5h 324k 12/48/6 mf gluten,huevo
+> 350 g harina de fuerza | 1 huevo | 120 ml agua | 60 g azúcar | 12 g levadura fresca | 80 g manteca de cerdo | 200 g cabello de ángel | azúcar glas
+m 4m - v3 mambomix: Amasa todo menos la manteca y el cabello de ángel.
+m 1h 50 v0: Fermenta.
+t 20m: Estira muy fino, unta manteca, reparte cabello de ángel, enrolla y forma dos espirales.
+w 3h: Deja que crezcan tapadas.
+f 18m 170: Hornea una cada vez y espolvorea azúcar glas.
+
+## Coca de San Juan
+@ espana postre 10p 3h 320k 12/46/7 mf gluten,huevo,lacteos,frutos_secos
+> 400 g harina de fuerza | 2 huevos | 120 ml leche | 80 g mantequilla | 80 g azúcar | 20 g levadura fresca | ralladura de 1 limón | 200 ml crema pastelera (receta) | 40 g piñones | fruta confitada | azúcar
+m 2m 37 v2: Templa leche, levadura y ralladura.
+m 4m - v3 mambomix: Añade harina, huevos, mantequilla y azúcar y amasa.
+m 1h30 50 v0: Fermenta.
+t 10m: Estira dos cocas alargadas y decora con crema, piñones, fruta y azúcar.
+w 40m: Segunda fermentación.
+f 18m 170: Hornea una cada vez.
+
+## Alfajores de Medina Sidonia
+@ espana postre 20p 40m 146k 6/20/3 m frutos_secos,gluten
+> 250 g almendra tostada | 50 g avellanas tostadas | 200 g miel | 100 g azúcar | 100 g pan rallado tostado | 1 cdta canela | 1 clavo | 1/2 cdta cilantro en grano | 1/2 cdta anís en grano | obleas
+m 20s - v9: Muele almendras, avellanas y especias.
+m 8m 100 v2: Añade miel y azúcar y cuece.
+m 1m - v3: Añade el pan rallado.
+t 20m: Templada, forma cilindros, ponles oblea en los extremos y rebózalos en azúcar glas.
+
+## Mantecados de Estepa
+@ espana postre 20p 1h 146k 8/16/2.5 mf gluten,frutos_secos,sesamo
+> 250 g harina | 125 g manteca de cerdo | 100 g azúcar glas | 50 g almendra tostada molida | 1 cdta canela | 1 cda sésamo tostado
+m 15m 120 v1 mariposa: Tuesta la harina.
+w 20m: Deja enfriar.
+m 30s - v3: Añade el resto y mezcla.
+t 15m: Estira, corta y coloca sobre papel.
+f 12m 160: Hornea en tandas; enfría antes de tocarlos.
+
+## Brazo de gitano
+@ espana postre 8p 50m 249k 9/36/6 mf gluten,huevo,lacteos
+> 4 huevos | 120 g azúcar | 120 g harina | 300 ml crema pastelera (receta) | azúcar glas
+m 4m 37 v4 mariposa: Bate huevos y azúcar hasta que tripliquen.
+t 2m: Incorpora la harina a mano.
+f 10m 180: Extiende fino sobre papel del tamaño de la cesta y hornea.
+t 10m: Enrolla en caliente con un paño, desenrolla, rellena con crema y vuelve a enrollar.
+
+## Pantxineta
+@ espana postre 8p 45m 288k 16/30/6 f gluten,lacteos,huevo,frutos_secos
+> 2 láminas de hojaldre | 400 ml crema pastelera (receta) | 50 g almendra laminada | 1 huevo | azúcar glas
+t 8m: Corta dos círculos de 18 cm, pon la crema entre ellos, sella y pinta con huevo y almendra.
+f 25m 180: Hornea.
+t 1m: Espolvorea azúcar glas.
+
+## Goxua
+@ espana postre 6p 30m 300k 16/34/5 mo gluten,huevo,lacteos
+> 200 ml nata para montar | 20 g azúcar | 150 g bizcocho | 300 ml crema pastelera (receta) | 60 g caramelo líquido | azúcar para quemar
+m 1m - v4 mariposa: Monta la nata con el azúcar.
+t 8m: En vasitos aptos: nata, bizcocho mojado en caramelo y crema.
+o 2m G: Espolvorea azúcar y quema con el grill.
+
+## Intxaursaltsa
+@ espana postre 6p 40m 318k 18/30/9 m frutos_secos,lacteos
+> 150 g nueces | 1 l leche entera | 120 g azúcar | 1 rama de canela
+m 15s - v8: Muele las nueces.
+m 35m 90 v2: Añade leche, azúcar y canela y cuece hasta que espese.
+w 2h: Sirve fría.
+
+## Gazpacho manchego
+@ espana carne 4p 1h10 432k 16/40/32 m gluten
+> 300 g torta cenceña | 1/2 conejo troceado | 1/4 pollo troceado | 1 pimiento rojo | 1 tomate | 1 cebolla | 2 dientes de ajo | 40 g aceite de oliva | 1 l agua | tomillo | sal
+m 10m 120 v1 mambomix: Dora conejo y pollo con el aceite.
+m 6m 120 v1 mambomix: Añade verduras picadas.
+m 35m 98 v1 mambomix: Añade agua, tomillo y sal y cuece; deshuesa la carne.
+m 10m 98 v1 mambomix: Añade la torta troceada y cuece hasta que se ablande.
+
+## Ternasco asado
+@ espana carne 4p 1h15 492k 28/24/36 f sulfitos
+> 1 paletilla de ternasco | 600 g patatas | 1 cebolla | 100 ml vino blanco | 20 g manteca de cerdo | 1 rama de romero | sal
+t 6m: Pon patatas y cebolla en rodajas en una bandeja que quepa en la cesta; la paletilla encima untada de manteca.
+f 50m 160: Ásala regando con el vino a mitad.
+f 10m 200: Dora la piel.
+
+## Txangurro
+@ espana pescado 4p 30m 210k 10/12/18 mo marisco,gluten,lacteos,sulfitos
+> 500 g carne de centollo o buey de mar cocida | 1 cebolla | 1 puerro | 1 zanahoria | 1 tomate | 40 ml brandy | 20 g mantequilla | 20 g pan rallado | 20 g aceite de oliva
+m 5s - v5: Pica las verduras.
+m 12m 120 v1: Pocha con el aceite.
+m 2m 120 v1: Añade el brandy.
+m 3m 100 v1 mambomix: Añade el centollo.
+o 4m G: Rellena las conchas o cazuelitas, cubre con pan y mantequilla y gratina.
+
+## Kokotxas en salsa verde
+@ espana pescado 4p 20m 256k 20/1/18 m pescado
+> 500 g kokotxas de merluza | 4 dientes de ajo | 80 ml aceite de oliva | perejil | 50 ml caldo de pescado | sal
+m 4m 90 v1: Confita ajo laminado en el aceite.
+m 8m 70 v0 cestillo: Pon las kokotxas saladas en el cestillo y cuécelas en el aceite templado.
+m 2m - v4 mariposa: Saca el cestillo y liga el aceite con el caldo y el perejil.
+t 1m: Junta todo.
+
+## Merluza a la sidra
+@ espana pescado 4p 35m 266k 10/10/34 m pescado,moluscos,gluten,sulfitos
+> 700 g merluza en rodajas | 1 cebolla | 250 ml sidra natural | 200 g almejas | 1 cda harina | 30 g aceite de oliva | sal
+m 5s - v5: Pica la cebolla.
+m 8m 120 v1: Pocha con el aceite y la harina.
+m 5m 100 v2: Añade la sidra.
+m 12m 120 v1 vaporera: Pon merluza y almejas en la vaporera sobre la salsa.
+t 1m: Junta todo.
+
+## Bacalao con pisto
+@ espana pescado 4p 45m 302k 14/12/32 m pescado
+> 600 g lomos de bacalao desalado | 1/2 pisto manchego (receta) | 20 g aceite de oliva
+m 30m 110 v1 mambomix: Haz el pisto en la jarra.
+m 12m 120 v1 vaporera: Pon el bacalao en la vaporera sobre el pisto.
+t 1m: Sirve el bacalao sobre el pisto con un hilo de aceite.
+
+## Lomo de orza
+@ espana carne 6p 1h20 330k 22/1/32 m -
+> 1 kg lomo de cerdo en dados | 2 cdas pimentón | 4 dientes de ajo | 1 cdta orégano | 500 ml aceite de oliva | sal
+t 5m: Adoba el lomo con pimentón, ajo, orégano y sal.
+w 12h: Deja en la nevera.
+m 1h 80 v0: Confítalo cubierto de aceite sin mover.
+t 5m: Guárdalo en tarros cubierto por su aceite.
+
+## Verdinas con marisco
+@ espana legumbre 4p 1h30 388k 12/42/28 m marisco,moluscos,pescado
+> 350 g verdinas remojadas | 300 g almejas | 200 g gambas peladas | 1 cebolla | 1 pimiento verde | 2 dientes de ajo | 40 g aceite de oliva | 1,3 l caldo de pescado | sal
+m 5s - v5: Pica cebolla, pimiento y ajo.
+m 7m 120 v1: Sofríe con el aceite.
+m 1h10 98 v0: Añade verdinas y caldo y cuece sin mover.
+m 6m 98 v0: Añade almejas y gambas hasta que se abran.
+
+## Patatas con costillas
+@ espana carne 4p 1h 534k 30/40/26 m -
+> 800 g patatas | 600 g costilla de cerdo adobada | 1 cebolla | 1 pimiento rojo | 1 tomate | 2 dientes de ajo | 1 cdta pimentón | 1 hoja de laurel | 30 g aceite de oliva | 800 ml agua | sal
+m 10m 120 v1 mambomix: Dora la costilla con el aceite.
+m 6m 120 v1 mambomix: Añade verduras picadas y pimentón.
+m 20m 98 v1 mambomix: Añade agua y laurel y cuece.
+m 20m 98 v1 mambomix: Añade patatas chascadas y sal.
+
+## Arroz con conejo
+@ espana arroz 4p 1h 527k 15/68/30 m -
+> 300 g arroz bomba | 1/2 conejo troceado | 4 alcachofas | 1 pimiento rojo | 1 tomate | 2 dientes de ajo | 1 cdta pimentón | 1 rama de romero | 40 g aceite de oliva | 900 ml agua | sal
+m 10m 120 v1 mambomix: Dora el conejo con el aceite.
+m 6m 120 v1 mambomix: Añade alcachofas, pimiento, ajo y tomate.
+m 15m 98 v1 mambomix: Añade agua, pimentón y romero y cuece.
+m 17m 100 v1 mambomix: Añade el arroz y la sal.
+
+## Tortilla de bacalao
+@ espana pescado 4p 35m 314k 18/8/30 mf huevo,pescado
+> 6 huevos | 250 g bacalao desalado y desmigado | 2 cebollas | 1 pimiento verde | 40 g aceite de oliva
+m 5s - v4: Trocea cebolla y pimiento.
+m 15m 110 v1: Pocha con el aceite.
+m 3m 100 v1 mambomix: Añade el bacalao.
+f 10m 170: Mezcla con los huevos batidos y cuaja en un molde, jugosa.
+
+## Salpicón de marisco
+@ espana pescado 4p 30m 287k 15/8/30 m marisco,moluscos,sulfitos
+> 400 g langostinos cocidos | 200 g mejillones | 200 g pulpo cocido | 1/2 pimiento rojo | 1/2 pimiento verde | 1/2 cebolla | 50 g aceite de oliva | 1 cda vinagre de jerez | 400 ml agua | sal
+m 8m 120 v1 vaporera: Abre los mejillones al vapor.
+m 5s - v4: Lava la jarra y pica pimientos y cebolla.
+t 10m: Mezcla con langostinos pelados, mejillones, pulpo troceado y aliño.
+w 1h: Enfría en la nevera.
+
+## Caracoles en salsa
+@ espana carne 4p 1h30 270k 14/12/24 m moluscos,gluten
+> 1 kg caracoles purgados | 1 cebolla | 1 tomate | 60 g jamón | 60 g chorizo | 1 guindilla | 1 cda harina | hierbabuena | 40 g aceite de oliva | 1,2 l agua | sal
+m 50m 98 v0: Cuece los caracoles con el agua y la sal; escurre guardando un vaso de caldo.
+m 5s - v5: Lava la jarra y pica cebolla, tomate, jamón y chorizo.
+m 8m 120 v1: Sofríe con el aceite, la harina y la guindilla.
+m 15m 98 v1 mambomix: Añade caracoles, caldo y hierbabuena.
+
+## Ropa vieja canaria
+@ espana carne 4p 30m 434k 18/36/32 mf sulfitos
+> 400 g carne de cocido desmenuzada (ternera y pollo) | 400 g garbanzos cocidos | 2 patatas | 1 cebolla | 1 pimiento rojo | 1 tomate | 2 dientes de ajo | 40 g aceite de oliva | 50 ml vino blanco | 1/2 cdta comino | sal
+f 15m 190: Haz las patatas en dados.
+m 5s - v5: Pica cebolla, pimiento, ajo y tomate.
+m 8m 120 v1: Sofríe con el aceite y el comino.
+m 6m 110 v1 mambomix: Añade carne, garbanzos, vino y patatas.
+
+## Gofio escaldado
+@ espana sopa 4p 15m 158k 2/28/7 m pescado,gluten
+> 150 g gofio de trigo y millo | 600 ml caldo de pescado | hierbabuena | 1/2 cebolla
+m 6m 100 v1: Calienta el caldo con hierbabuena.
+m 30s - v4: Añade el gofio poco a poco hasta que quede una pasta.
+t 1m: Sirve con cebolla cruda en trozos.
+
+## Gató mallorquín
+@ espana postre 8p 50m 283k 15/28/9 mf frutos_secos,huevo
+> 250 g almendra cruda | 200 g azúcar | 5 huevos | ralladura de 1 limón | 1 cdta canela
+m 15s - v8: Muele la almendra.
+m 4m 37 v4 mariposa: Lava la jarra y bate huevos y azúcar.
+t 2m: Incorpora la almendra, la ralladura y la canela a mano.
+f 30m 160: Hornea en un molde de 18 cm.
+
+## Bienmesabe canario
+@ espana postre 8p 30m 278k 14/32/6 m frutos_secos,huevo
+> 250 g almendra cruda | 250 g azúcar | 150 ml agua | 4 yemas de huevo | 1 rama de canela | piel de 1 limón
+m 15s - v8: Muele la almendra; reserva.
+m 10m 105 v1: Haz un almíbar con agua, azúcar, canela y limón.
+m 6m 90 v2: Quita canela y limón y añade almendra y yemas.
+w 2h: Enfría en cuencos.
+
+## Fartons
+@ espana postre 10p 2h30 256k 8/40/6 mf gluten,huevo,lacteos
+> 400 g harina de fuerza | 100 ml leche | 2 huevos | 80 g azúcar | 60 ml aceite de girasol | 15 g levadura fresca | 100 g azúcar glas | 1 cda agua
+m 2m 37 v2: Templa leche, levadura y azúcar.
+m 4m - v3 mambomix: Añade harina, huevos y aceite y amasa.
+m 1h 50 v0: Fermenta.
+t 10m: Haz barritas alargadas en espiral.
+w 40m: Segunda fermentación.
+f 12m 170: Hornea en tandas y glasea con azúcar glas y agua.
+
+## Rosquillas de Alcalá
+@ espana postre 10p 50m 227k 7/36/5 mf gluten,huevo
+> 300 g harina | 3 huevos | 100 g azúcar | 60 ml aceite de oliva suave | 1 cda anís | 1 cdta levadura química | 100 g azúcar glas | 1 clara de huevo
+m 30s - v4: Mezcla huevos, azúcar, aceite y anís.
+m 1m - v3 mambomix: Añade harina y levadura.
+t 10m: Forma rosquillas.
+f 12m 170: Hornea en tandas.
+m 2m - v4 mariposa: Lava la jarra y bate azúcar glas con la clara; baña las rosquillas.

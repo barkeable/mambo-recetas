@@ -1,0 +1,338 @@
+## Pollo tikka masala
+@ inter carne 4p 12h40 388k 20/12/40 mg lacteos
+> 600 g pechuga de pollo en dados | 1 yogur natural | 2 cdtas garam masala | 1 cdta cúrcuma | 1 cdta pimentón | 1 cebolla | 2 dientes de ajo | 1 trozo de jengibre | 400 g tomate triturado | 150 ml nata | 20 g mantequilla | sal
+t 5m: Marina el pollo con yogur, la mitad de las especias y sal.
+w 12h: Déjalo en la nevera.
+g 8m max cerrada: Haz el pollo en la plancha en dos tandas.
+m 5s - v5: Pica cebolla, ajo y jengibre.
+m 6m 120 v1: Sofríe con la mantequilla y el resto de especias.
+m 15m 100 v1: Añade el tomate y cuece.
+m 30s - v7: Tritura la salsa y añade la nata.
+m 4m 90 v1 mariposa: Añade el pollo y calienta.
+
+## Pad thai de gambas
+@ inter arroz 4p 35m 504k 16/66/24 m marisco,huevo,cacahuete,pescado
+> 250 g fideos de arroz anchos | 300 g gambas peladas | 2 huevos | 100 g brotes de judía mungo | 3 cebolletas | 40 g cacahuetes tostados | 3 cdas salsa de pescado | 2 cdas pasta de tamarindo | 2 cdas azúcar | 30 g aceite de girasol | 1 lima
+t 20m: Remoja los fideos en agua templada y escúrrelos.
+m 10s - v5: Pica los cacahuetes y resérvalos.
+m 4m 120 v1 mambomix: Saltea las gambas con el aceite y la parte blanca de la cebolleta.
+m 2m 110 v1 mambomix: Añade los huevos batidos.
+m 4m 110 v1 mambomix: Añade fideos, salsa de pescado, tamarindo y azúcar.
+m 1m 100 v1 mambomix: Añade brotes y cebolleta; sirve con cacahuete y lima.
+
+## Chili con carne
+@ inter carne 4p 55m 444k 20/30/36 m -
+> 500 g carne picada de ternera | 400 g alubias rojas cocidas | 400 g tomate triturado | 1 cebolla | 1 pimiento rojo | 2 dientes de ajo | 1 cdta comino | 1 cdta chile en polvo | 1 cdta pimentón | 30 g aceite de oliva | 150 ml agua | sal
+m 5s - v5: Pica cebolla, pimiento y ajo.
+m 6m 120 v1: Sofríe con el aceite y las especias.
+m 6m 120 v1 mambomix: Añade la carne.
+m 30m 100 v1 mambomix: Añade tomate, agua y sal y cuece.
+m 8m 100 v1 mambomix: Añade las alubias.
+
+## Shakshuka
+@ inter verdura 4p 35m 243k 15/14/13 mf huevo
+> 6 huevos | 600 g tomate triturado | 2 pimientos rojos | 1 cebolla | 2 dientes de ajo | 1 cdta comino | 1 cdta pimentón | 30 g aceite de oliva | cilantro | sal
+m 5s - v5: Pica cebolla, pimiento y ajo.
+m 8m 120 v1: Sofríe con el aceite y las especias.
+m 15m 100 v1: Añade tomate y sal y cuece.
+t 2m: Pásalo a una fuente que quepa en la cesta y haz huecos para los huevos.
+f 8m 180: Hornea hasta que cuaje la clara; termina con cilantro.
+
+## Ramen de pollo
+@ inter sopa 4p 13h 534k 14/62/40 m gluten,huevo,soja,sesamo
+> 1,5 l caldo de pollo | 300 g fideos ramen | 400 g pechuga de pollo | 4 huevos | 4 cdas salsa de soja | 1 trozo de jengibre | 2 dientes de ajo | 2 cebolletas | 1 cda aceite de sésamo | 600 ml agua
+m 7m 120 v1 vaporera: Cuece los huevos al vapor 7 minutos y pélalos.
+w 12h: Marínalos en 2 cucharadas de soja con agua.
+m 15m 100 v1: Calienta caldo, jengibre, ajo y soja.
+m 15m 98 v0 cestillo: Cuece la pechuga entera en el caldo y córtala.
+m 4m 100 v1 mambomix: Cuece los fideos en el caldo.
+t 3m: Sirve con pollo, huevo, cebolleta y aceite de sésamo.
+
+## Moussaka
+@ inter carne 6p 1h20 470k 30/22/28 mfo gluten,lacteos,sulfitos
+> 2 berenjenas | 500 g carne picada de cordero o ternera | 1 cebolla | 2 dientes de ajo | 400 g tomate triturado | 1/2 cdta canela | 100 ml vino tinto | 500 ml bechamel (receta) | 60 g queso rallado | 30 g aceite de oliva | sal
+f 20m 190: Asa las berenjenas en rodajas con un poco de aceite, en tandas.
+m 5s - v5: Pica cebolla y ajo.
+m 6m 120 v1: Sofríe con el aceite.
+m 25m 110 v1 mambomix: Añade carne, vino, tomate, canela y sal y cuece.
+t 8m: Monta capas de berenjena y carne en una fuente apta; cubre con bechamel y queso.
+o 15m C-2: Cocina con el combinado.
+
+## Guacamole
+@ inter salsa 4p 10m 194k 16/10/2.5 m -
+> 3 aguacates maduros | 1/2 cebolla | 1 tomate | cilantro | 1 lima | 1/2 chile jalapeño | sal
+m 5s - v5: Pica cebolla, chile y cilantro.
+m 5s - v3: Añade aguacate, zumo de lima y sal y machaca con la espátula; añade el tomate en dados.
+
+## Butter chicken
+@ inter carne 4p 12h40 444k 28/12/36 mg lacteos
+> 600 g contramuslos de pollo | 1 yogur natural | 2 cdtas garam masala | 50 g mantequilla | 1 cebolla | 2 dientes de ajo | 1 trozo de jengibre | 400 g tomate triturado | 150 ml nata | 1 cdta azúcar | sal
+w 12h: Marina el pollo con yogur, garam masala y sal en la nevera.
+g 10m max cerrada: Haz el pollo en la plancha y córtalo.
+m 5s - v5: Pica cebolla, ajo y jengibre.
+m 6m 120 v1: Sofríe con la mantequilla.
+m 15m 100 v1: Añade tomate y azúcar.
+m 30s - v7: Tritura y añade la nata.
+m 4m 90 v1 mariposa: Añade el pollo.
+
+## Pasta e ceci
+@ inter arroz 4p 35m 407k 11/60/17 m gluten,lacteos
+> 200 g ditalini | 400 g garbanzos cocidos | 2 dientes de ajo | 1 rama de romero | 200 g tomate triturado | 30 g aceite de oliva | 1 l caldo de verduras | 30 g parmesano | sal
+m 4m 110 v1: Sofríe ajo y romero con el aceite.
+m 5m 100 v1: Añade el tomate.
+m 10m 100 v1: Añade la mitad de los garbanzos y el caldo.
+m 30s - v6: Tritura para que quede cremosa.
+m 12m 100 v1 mambomix: Añade la pasta y el resto de garbanzos; sirve con parmesano.
+
+## Spaghetti alle vongole
+@ inter arroz 4p 35m 462k 14/64/20 m gluten,moluscos,sulfitos
+> 320 g espaguetis | 1 kg almejas | 3 dientes de ajo | 1 guindilla | 100 ml vino blanco | 50 g aceite de oliva | perejil | 1,5 l agua | sal
+t 30m: Deja las almejas en agua con sal.
+m 10m 100 v1: Hierve el agua con sal.
+m 9m 100 v1 mambomix: Cuece la pasta y escurre guardando un vaso de agua.
+m 3m 110 v1: Sofríe ajo y guindilla con el aceite.
+m 5m 110 v1: Añade el vino y las almejas hasta que se abran.
+m 2m 100 v1 mambomix: Añade pasta, perejil y un poco de agua de cocción.
+
+## Pasta all'amatriciana
+@ inter arroz 4p 35m 542k 22/66/20 m gluten,lacteos,sulfitos
+> 320 g bucatini | 150 g guanciale | 400 g tomate pelado | 1/2 guindilla | 50 ml vino blanco | 40 g pecorino | 1,5 l agua | sal
+m 6m 120 v1 mariposa: Dora el guanciale en tiras sin aceite.
+m 2m 120 v1: Añade el vino.
+m 12m 100 v1: Añade tomate y guindilla; reserva.
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre.
+t 1m: Mezcla con la salsa y el pecorino.
+
+## Cacio e pepe
+@ inter arroz 4p 25m 444k 12/64/20 m gluten,lacteos
+> 320 g tonnarelli o espaguetis | 120 g pecorino | 2 cdtas pimienta negra en grano | 1,5 l agua | sal
+m 20s - v10: Ralla el pecorino con la pimienta; reserva.
+m 10m 100 v1: Hierve el agua con poca sal.
+m 10m 100 v1 mambomix: Cuece la pasta y escurre guardando 200 ml de agua.
+m 1m 60 v3: Mezcla el queso con 150 ml del agua templada hasta hacer una crema.
+t 1m: Mezcla con la pasta enseguida.
+
+## Pasta alla Norma
+@ inter arroz 4p 40m 466k 14/70/15 mf gluten,lacteos
+> 320 g pasta corta | 1 berenjena | 400 g tomate triturado | 2 dientes de ajo | albahaca | 60 g ricotta salada | 40 g aceite de oliva | 1,5 l agua | sal
+f 15m 190: Asa la berenjena en dados con la mitad del aceite.
+m 3m 110 v1: Sofríe el ajo con el resto del aceite.
+m 12m 100 v1: Añade tomate y sal; reserva.
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre.
+t 2m: Mezcla con salsa, berenjena, albahaca y ricotta rallada.
+
+## Pesto genovés con trofie
+@ inter arroz 4p 30m 596k 28/70/16 m gluten,frutos_secos,lacteos
+> 320 g trofie | 1 patata | 100 g judías verdes | 50 g albahaca | 30 g piñones | 50 g parmesano | 1 diente de ajo | 100 ml aceite de oliva virgen extra | 1,5 l agua | sal
+m 10s - v8: Ralla el parmesano con el ajo.
+m 20s - v5: Añade piñones, albahaca, aceite y sal; reserva el pesto.
+m 10m 100 v1: Hierve el agua con sal.
+m 12m 100 v1 mambomix: Cuece pasta, patata en dados y judías juntas; escurre.
+t 1m: Mezcla con el pesto, sin calentarlo.
+
+## Penne all'arrabbiata
+@ inter arroz 4p 30m 418k 10/70/12 m gluten
+> 320 g penne | 400 g tomate triturado | 3 dientes de ajo | 2 guindillas | 40 g aceite de oliva | perejil | 1,5 l agua | sal
+m 3m 110 v1: Sofríe ajo y guindilla con el aceite.
+m 12m 100 v1: Añade tomate y sal; reserva.
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre; mezcla con la salsa y perejil.
+
+## Risotto alla milanese
+@ inter arroz 4p 35m 486k 18/68/13 m lacteos,sulfitos
+> 300 g arroz carnaroli | 1 sobre de azafrán | 1 cebolla | 50 g mantequilla | 100 ml vino blanco | 1 l caldo de carne | 60 g parmesano | sal
+m 5s - v5: Pica la cebolla.
+m 4m 120 v1: Sofríe con la mitad de la mantequilla.
+m 2m 120 v1 mariposa: Añade el arroz.
+m 2m 120 v1 mariposa: Añade el vino.
+m 16m 100 v1 mariposa: Añade caldo, azafrán y sal.
+m 1m - v1 mariposa: Añade el resto de la mantequilla y el parmesano.
+
+## Osobuco
+@ inter carne 4p 2h15 368k 16/12/44 m gluten,apio,sulfitos
+> 4 rodajas de osobuco de ternera | 30 g harina | 1 cebolla | 1 zanahoria | 1 rama de apio | 200 ml vino blanco | 300 ml caldo de carne | 200 g tomate triturado | 30 g aceite de oliva | 1 limón | 1 diente de ajo | perejil | sal
+m 10m 120 v1 mambomix: Dora el osobuco enharinado con el aceite.
+m 6m 120 v1 mambomix: Añade verduras picadas.
+m 1h50 98 v1 mambomix: Añade vino, caldo, tomate y sal y cuece.
+t 3m: Haz la gremolata con ralladura de limón, ajo y perejil picados y espolvorea.
+
+## Saltimbocca
+@ inter carne 4p 20m 294k 14/4/38 mg gluten,lacteos,sulfitos
+> 8 filetes finos de ternera | 8 lonchas de jamón curado | 8 hojas de salvia | 20 g harina | 30 g mantequilla | 100 ml vino blanco | sal
+t 5m: Pon jamón y salvia sobre cada filete, sujeta con un palillo y enharina.
+g 3m max cerrada: Hazlos en la plancha en dos tandas.
+m 5m 100 v1: Haz la salsa con mantequilla y vino reduciendo; napa la carne.
+
+## Vitello tonnato
+@ inter carne 6p 1h30 332k 20/2/36 m pescado,huevo
+> 800 g redondo de ternera | 1 l caldo de carne | 150 g atún en aceite | 3 anchoas | 2 yemas de huevo cocidas | 1 cda alcaparras | 150 g mayonesa (receta) | 1/2 limón
+m 1h10 80 v0: Cuece la ternera dentro del caldo sin mover.
+w 2h: Enfríala en el caldo y córtala muy fina.
+m 30s - v7: Lava la jarra y tritura atún, anchoas, yemas, alcaparras, mayonesa, limón y un poco de caldo.
+t 3m: Cubre la carne con la salsa.
+
+## Pollo cacciatore
+@ inter carne 4p 55m 380k 20/12/38 m sulfitos
+> 1 kg pollo troceado | 1 cebolla | 1 pimiento rojo | 200 g champiñones | 400 g tomate triturado | 100 ml vino tinto | 60 g aceitunas negras | 1 rama de romero | 30 g aceite de oliva | sal
+m 8m 120 v1 mambomix: Dora el pollo salado con el aceite.
+m 8m 120 v1 mambomix: Añade cebolla, pimiento y champiñones.
+m 35m 98 v1 mambomix: Añade vino, tomate, romero y aceitunas y cuece.
+
+## Melanzane alla parmigiana
+@ inter verdura 6p 1h 290k 18/18/14 mfo lacteos
+> 3 berenjenas | 600 g salsa de tomate (receta) | 250 g mozzarella | 80 g parmesano | albahaca | 30 g aceite de oliva | sal
+f 25m 190: Asa las berenjenas en láminas con aceite y sal, en tandas.
+m 5m 100 v1: Calienta la salsa de tomate.
+t 8m: Monta capas de berenjena, tomate, mozzarella, parmesano y albahaca en una fuente apta.
+o 15m C-2: Cocina con el combinado.
+
+## Minestrone
+@ inter sopa 4p 45m 272k 8/38/12 m apio,gluten,lacteos
+> 1 zanahoria | 1 rama de apio | 1 cebolla | 1 calabacín | 1 patata | 100 g judías verdes | 200 g alubias blancas cocidas | 200 g tomate triturado | 1,2 l caldo de verduras | 80 g pasta pequeña | 30 g parmesano | 20 g aceite de oliva | sal
+m 5s - v4: Trocea las verduras.
+m 6m 120 v1: Rehoga con el aceite.
+m 25m 100 v1 mambomix: Añade tomate, caldo y sal.
+m 10m 100 v1 mambomix: Añade pasta y alubias; sirve con parmesano.
+
+## Ribollita
+@ inter sopa 4p 1h 364k 12/50/14 m apio,gluten
+> 300 g col negra o berza | 400 g alubias blancas cocidas | 1 zanahoria | 1 rama de apio | 1 cebolla | 200 g tomate triturado | 200 g pan toscano duro | 40 g aceite de oliva | 1 l caldo de verduras | sal
+m 5s - v4: Trocea zanahoria, apio y cebolla.
+m 8m 120 v1: Rehoga con la mitad del aceite.
+m 30m 100 v1 mambomix: Añade col, tomate, caldo y la mitad de las alubias trituradas.
+m 10m 98 v1 mambomix: Añade el resto de alubias y el pan en trozos.
+w 1h: Mejor recalentada; sirve con el resto del aceite.
+
+## Focaccia genovesa
+@ inter masa 8p 3h 314k 10/48/8 mf gluten
+> 500 g harina de fuerza | 350 ml agua | 10 g levadura fresca | 80 g aceite de oliva | 10 g sal | sal gruesa
+m 1m 37 v2: Disuelve la levadura en el agua.
+m 5m - v3 mambomix: Añade harina, la mitad del aceite y sal y amasa.
+m 2h 50 v0: Fermenta.
+t 5m: Extiende en dos moldes que quepan en la cesta, hunde los dedos y riega con el resto del aceite mezclado con agua y sal gruesa.
+w 30m: Segunda fermentación.
+f 18m 200: Hornea una cada vez.
+
+## Gnocchi alla sorrentina
+@ inter arroz 4p 30m 486k 14/72/18 mo gluten,lacteos,huevo
+> 800 g ñoquis de patata (receta o comprados) | 400 g salsa de tomate (receta) | 200 g mozzarella | 30 g parmesano | albahaca | 1,5 l agua | sal
+m 10m 100 v1: Hierve el agua con sal.
+m 3m 100 v0 cestillo: Cuece los ñoquis en tandas en el cestillo.
+o 6m C-2: Mézclalos en una fuente apta con tomate, mozzarella, parmesano y albahaca y gratina.
+
+## Polenta cremosa
+@ inter masa 4p 15m 348k 16/40/11 m lacteos
+> 200 g polenta precocida | 500 ml caldo de verduras | 500 ml leche | 40 g mantequilla | 60 g parmesano | sal
+m 8m 100 v1: Calienta caldo y leche con sal.
+m 6m 95 v3: Añade la polenta en lluvia y cuece.
+m 30s - v3: Añade mantequilla y parmesano.
+
+## Pollo alla diavola
+@ inter carne 4p 12h30 358k 22/2/38 mg -
+> 8 contramuslos de pollo | 2 guindillas | 1 limón | 3 dientes de ajo | 1 rama de romero | 40 g aceite de oliva | sal | pimienta negra
+m 10s - v7: Tritura guindilla, ajo, romero, zumo de limón, aceite, sal y pimienta.
+w 12h: Marina el pollo en la nevera.
+g 14m max cerrada: Hazlo en la plancha cerrada, que lo aplasta como un ladrillo.
+
+## Zabaglione
+@ inter postre 4p 10m 154k 6/22/3 m huevo,sulfitos
+> 4 yemas de huevo | 80 g azúcar | 80 ml vino de Marsala
+m 6m 70 v4 mariposa: Bate todo hasta que espese y triplique.
+t 1m: Sírvelo templado con fruta o bizcochos.
+
+## Pollo al curry verde tailandés
+@ inter carne 4p 30m 382k 22/10/36 m pescado,marisco
+> 600 g pechuga de pollo | 2 cdas pasta de curry verde | 400 ml leche de coco | 200 g berenjena tailandesa o judías verdes | albahaca tailandesa | 1 cda salsa de pescado | 1 cdta azúcar
+m 3m 110 v1: Fríe la pasta de curry con un poco de la leche de coco.
+m 15m 100 v1 mariposa: Añade el pollo en tiras, el resto de la leche y la verdura.
+m 2m 100 v1 mariposa: Añade salsa de pescado, azúcar y albahaca.
+* Muchas pastas de curry llevan gamba: revisa la etiqueta.
+
+## Curry rojo de ternera
+@ inter carne 4p 35m 400k 24/10/36 m pescado,marisco
+> 600 g ternera en tiras | 2 cdas pasta de curry rojo | 400 ml leche de coco | 1 pimiento rojo | 150 g brotes de bambú | albahaca tailandesa | 1 cda salsa de pescado | 1 cdta azúcar
+m 3m 110 v1: Fríe la pasta de curry con un poco de leche de coco.
+m 20m 98 v1 mariposa: Añade ternera, resto de leche, pimiento y bambú.
+m 2m 98 v1 mariposa: Añade salsa de pescado, azúcar y albahaca.
+
+## Tom yum de gambas
+@ inter sopa 4p 30m 131k 3/8/18 m marisco,pescado
+> 1 l caldo de pollo | 300 g gambas | 200 g champiñones | 2 tallos de hierba limón | 1 trozo de galanga o jengibre | 4 hojas de lima kaffir | 2 cdas salsa de pescado | 1 lima | 1 chile | 2 tomates
+m 12m 100 v1: Cuece caldo, hierba limón chafada, galanga, lima kaffir y chile.
+m 6m 98 v1 mambomix: Añade champiñones y tomate en trozos.
+m 3m 95 v1 mambomix: Añade las gambas; termina con salsa de pescado y zumo de lima.
+
+## Tom kha kai
+@ inter sopa 4p 30m 316k 20/8/26 m pescado
+> 400 ml leche de coco | 500 ml caldo de pollo | 400 g pechuga de pollo | 150 g champiñones | 1 trozo de galanga | 2 tallos de hierba limón | 4 hojas de lima kaffir | 2 cdas salsa de pescado | 1 lima | cilantro
+m 10m 98 v1: Calienta leche de coco, caldo y aromáticos.
+m 12m 95 v1 mambomix: Añade el pollo en tiras y los champiñones.
+t 1m: Termina con salsa de pescado, lima y cilantro.
+
+## Larb de cerdo
+@ inter carne 4p 25m 290k 18/6/26 m pescado
+> 500 g carne picada de cerdo | 2 cdas arroz glutinoso crudo | 2 chalotas | 1 manojo de menta | cilantro | 2 limas | 2 cdas salsa de pescado | 1 chile | lechuga para servir
+m 5m 120 v1: Tuesta el arroz en seco.
+m 30s - v10: Muélelo y resérvalo.
+m 8m 120 v1 mambomix: Cocina la carne con un chorrito de agua.
+t 3m: Mezcla con chalota y hierbas picadas, lima, salsa de pescado, chile y el arroz molido; sirve en hojas de lechuga.
+
+## Arroz frito tailandés
+@ inter arroz 4p 40m 460k 12/66/22 m huevo,pescado,soja,gluten
+> 300 g arroz jazmín | 2 huevos | 200 g pechuga de pollo | 1 cebolla | 2 dientes de ajo | 2 cdas salsa de pescado | 1 cda salsa de soja | 30 g aceite de girasol | 2 cebolletas | 1 lima | 1 l agua
+m 8m 100 v1: Hierve el agua.
+m 14m 100 v4 cestillo: Cuece el arroz, escurre y enfríalo extendido.
+m 5s - v5: Pica cebolla y ajo.
+m 4m 120 v1 mariposa: Sofríe con el aceite y el pollo en dados.
+m 2m 110 v1 mariposa: Añade los huevos.
+m 5m 120 v1 mariposa: Añade arroz y salsas; sirve con cebolleta y lima.
+
+## Pollo con anacardos
+@ inter carne 4p 30m 388k 20/14/38 mf frutos_secos,moluscos,soja,gluten
+> 600 g pechuga de pollo | 80 g anacardos | 1 pimiento rojo | 1 cebolla | 2 cdas salsa de ostras | 1 cda salsa de soja | 1 cdta azúcar | 2 chiles secos | 30 g aceite de girasol
+f 5m 160: Tuesta los anacardos.
+m 5m 120 v1 mariposa: Saltea el pollo en dados con el aceite y los chiles.
+m 5m 120 v1 mariposa: Añade cebolla y pimiento.
+m 3m 110 v1 mariposa: Añade salsas, azúcar y anacardos.
+
+## Massaman curry
+@ inter carne 4p 1h30 510k 30/24/36 m cacahuete,pescado,marisco
+> 600 g ternera para guisar | 3 cdas pasta de curry massaman | 400 ml leche de coco | 2 patatas | 1 cebolla | 50 g cacahuetes | 1 cda salsa de pescado | 1 cda tamarindo | 1 cdta azúcar
+m 3m 110 v1: Fríe la pasta de curry con un poco de leche de coco.
+m 1h 98 v1 mambomix: Añade la carne en dados, el resto de la leche y 200 ml de agua.
+m 25m 98 v1 mambomix: Añade patatas, cebolla, cacahuetes, salsa de pescado, tamarindo y azúcar.
+
+## Som tam
+@ inter verdura 4p 15m 137k 5/18/5 m pescado,cacahuete
+> 1 papaya verde | 2 tomates | 100 g judías largas | 2 dientes de ajo | 1 chile | 2 cdas salsa de pescado | 2 limas | 1 cda azúcar de palma | 30 g cacahuetes tostados
+m 5s - v4: Ralla la papaya pelada en trozos; reserva.
+m 5s - v5: Machaca ajo, chile y cacahuetes.
+t 5m: Mezcla con papaya, tomate, judías troceadas, salsa de pescado, lima y azúcar, apretando con una cuchara.
+
+## Mango sticky rice
+@ inter postre 4p 4h40 437k 13/75/5 m -
+> 200 g arroz glutinoso | 300 ml leche de coco | 60 g azúcar | pizca de sal | 2 mangos | 700 ml agua
+w 4h: Remoja el arroz.
+m 25m 120 v1 vaporera: Cuece el arroz al vapor sobre un paño húmedo.
+m 4m 80 v2: Calienta leche de coco, azúcar y sal; mezcla dos tercios con el arroz.
+w 20m: Deja que absorba y sirve con mango y el resto de la salsa.
+
+## Pho bo
+@ inter sopa 4p 1h10 432k 8/62/28 mf pescado
+> 1,5 l caldo de ternera | 1 cebolla | 1 trozo de jengibre | 2 anises estrellados | 1 rama de canela | 3 clavos | 300 g fideos de arroz | 300 g solomillo de ternera | 150 g brotes de judía mungo | albahaca | cilantro | 2 limas | 2 cdas salsa de pescado
+f 15m 200: Asa cebolla y jengibre partidos hasta que se tuesten.
+m 45m 98 v0: Cuece el caldo con cebolla, jengibre y especias; cuela.
+t 15m: Remoja los fideos y corta la ternera muy fina.
+m 5m 100 v1: Vuelve a hervir el caldo con la salsa de pescado.
+t 3m: Reparte fideos y carne cruda en cuencos y cubre con el caldo hirviendo; sirve con brotes, hierbas y lima.
+
+## Bún chả
+@ inter carne 4p 12h40 618k 26/66/30 mg pescado
+> 400 g carne picada de cerdo | 300 g panceta en lonchas finas | 4 cdas salsa de pescado | 3 cdas azúcar | 3 dientes de ajo | 2 chalotas | 300 g fideos de arroz finos | lechuga | hierbas frescas | 1 lima | 1 chile | 200 ml agua
+m 10s - v6: Pica ajo y chalota; mezcla la mitad con 2 cucharadas de salsa de pescado y 1 de azúcar.
+w 12h: Marina la carne picada (en hamburguesitas) y la panceta con esa mezcla.
+g 8m max cerrada: Hazlas en la plancha en tandas.
+m 3m 80 v2: Calienta agua, resto de azúcar y salsa de pescado, ajo, lima y chile para el nuoc cham.
+t 5m: Sirve la carne en el caldo templado con fideos cocidos, lechuga y hierbas.

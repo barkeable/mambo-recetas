@@ -1,0 +1,320 @@
+## Bouillabaisse
+@ francia pescado 4p 1h20 771k 43/54/42 mg pescado,huevo,gluten ~ La sopa de pescado de roca de los pescadores de Marsella
+> 1 yema | 2 dientes de ajo | 1 pizca de azafrán para la salsa | 1 pizca de cayena | 100 ml aceite de oliva para la salsa | 1 cebolla | 1 puerro | 1 hinojo pequeño | 50 ml aceite de oliva | 2 tomates | 1 cda tomate concentrado | 1 tira de piel de naranja | unas hebras de azafrán | 1 rama de tomillo | 700 ml caldo de pescado | sal | 4 patatas | 700 g pescados de roca variados en trozos (rape, cabracho, congrio, salmonete) | 8 rebanadas de pan
+m 1m - v4: Pon la yema, un diente de ajo, el azafrán, la cayena y sal y añade 100 ml de aceite en hilo hasta tener una salsa espesa; reserva.
+m 5s - v5: Lava la jarra y pica la cebolla, el puerro, el hinojo y el otro ajo.
+m 8m 120 v1: Sofríe con 50 ml de aceite.
+m 25m 120 v1 vaporera: Añade los tomates, el concentrado, la piel de naranja, el azafrán, el tomillo, el caldo y sal; pon las patatas en rodajas en la vaporera.
+t 1m: Saca la vaporera con las patatas y retira la piel de naranja.
+m 1m - v8: Tritura el caldo con cuidado.
+m 12m 95 v1 mariposa: Añade el pescado en trozos, primero los más firmes, y cuece sin remover más.
+g 3m max cerrada: Tuesta el pan.
+t 2m: Sirve primero la sopa con el pan y la salsa, y después el pescado con las patatas.
+
+## Moules marinières
+@ francia pescado 4p 30m 189k 9/7/20 m moluscos,lacteos,sulfitos ~ Los mejillones al vino blanco de las costas de Normandía y Bretaña
+> 2 kg mejillones limpios | 2 chalotas | 2 dientes de ajo | perejil | 30 g mantequilla | 200 ml vino blanco seco | 200 ml agua | tomillo | 1 hoja de laurel | pimienta
+m 5s - v5: Pica las chalotas, el ajo y el perejil.
+m 4m 110 v1: Sofríe con la mantequilla.
+m 3m 100 v1: Añade el vino, el agua, el tomillo y el laurel y lleva a ebullición.
+m 16m 120 v1 vaporera: Cuece los mejillones en la vaporera, en dos tandas, hasta que se abran.
+t 2m: Sirve los mejillones con el caldo colado por encima, perejil y pimienta.
+
+## Brandade de bacalao
+@ francia pescado 4p 50m 535k 31/37/27 mo pescado,lacteos,gluten ~ La crema de bacalao y aceite de Nîmes
+> 300 g patatas | 600 ml agua | 400 g bacalao desalado | 500 ml leche | 2 dientes de ajo | 100 ml aceite de oliva templado | 50 ml nata | nuez moscada | pimienta | 20 g pan rallado | 4 rebanadas de pan tostado
+m 25m 120 v1 vaporera: Pon el agua y cuece las patatas en dados en la vaporera.
+m 8m 90 v1: Vacía la jarra y cuece el bacalao en la leche con el ajo sin que hierva; escúrrelo y guarda un poco de leche.
+m 20s - v5: Desmiga el bacalao con el ajo y las patatas.
+m 2m - v4: Añade el aceite templado en hilo, la nata y un poco de la leche hasta tener una crema; pon pimienta y nuez moscada.
+t 2m: Pásala a una fuente apta y espolvorea el pan rallado.
+o 6m G: Gratina y sirve con el pan tostado.
+
+## Sole meunière
+@ francia pescado 2p 25m 452k 28/12/38 mf pescado,gluten,lacteos ~ El lenguado a la mantequilla dorada de los restaurantes clásicos
+> 2 lenguados limpios | 30 g harina | 60 g mantequilla | 1 limón | perejil | sal
+m 1m 60 v1: Funde 20 g de mantequilla.
+t 2m: Sala los lenguados, pásalos por harina sacudiendo el exceso y píntalos con la mantequilla.
+f 12m 200 pescado: Hazlos de uno en uno, unos 6 minutos.
+m 4m 120 v1: Cuece el resto de la mantequilla, sin cubilete, hasta que tome color avellana; añade el zumo de limón y el perejil picado.
+t 1m: Riega el pescado con la mantequilla.
+
+## Saumon à l'oseille
+@ francia pescado 4p 30m 513k 41/4/32 mg pescado,lacteos,sulfitos ~ Plato que hizo famoso en los años 60 el restaurante Troisgros de Roanne
+> 4 lomos de salmón (600 g) | 1 chalota | 15 g mantequilla | 100 ml vino blanco | 100 ml caldo de pescado | 200 ml nata | 1 manojo de acedera (o espinacas con zumo de limón) | sal | pimienta
+m 5s - v5: Pica la chalota.
+m 3m 110 v1: Sofríela con la mantequilla.
+m 8m 100 v2: Añade el vino y el caldo y reduce sin cubilete.
+m 4m 90 v2: Añade la nata y reduce un poco.
+m 1m 80 v1: Añade la acedera en tiras; solo tiene que ablandarse.
+g 6m 200 cerrada: Haz los lomos salpimentados de dos en dos, unos 3 minutos; deben quedar jugosos.
+t 1m: Sirve el salmón sobre la salsa.
+
+## Coquilles Saint-Jacques
+@ francia pescado 4p 40m 270k 14/15/21 mo moluscos,gluten,lacteos,sulfitos ~ Las vieiras gratinadas en su concha de las fiestas francesas
+> 12 vieiras sin concha (y 4 conchas o cazuelitas) | 1 chalota | 20 g mantequilla | 150 g champiñones | 100 ml vino blanco | 20 g harina | 200 ml leche | 50 ml nata | 40 g queso gruyère rallado | 20 g pan rallado | perejil
+m 5s - v5: Pica la chalota.
+m 3m 110 v1: Sofríela con la mantequilla.
+m 4m 110 v1 mariposa: Añade los champiñones en dados pequeños.
+m 2m 110 v1: Añade el vino.
+m 1m 100 v1: Añade la harina.
+m 6m 90 v4: Añade la leche y la nata y cuece hasta que espese.
+t 3m: Reparte las vieiras crudas en trozos en las conchas, cúbrelas con la salsa, el queso y el pan rallado.
+o 8m C-2: Gratina hasta que burbujee y sirve con perejil.
+
+## Quenelles lyonnaises
+@ francia pescado 4p 1h40 446k 30/21/23 mo gluten,lacteos,huevo,pescado ~ Las albóndigas de pescado esponjosas de Lyon
+> 150 ml leche | 40 g mantequilla | 75 g harina | 300 g merluza sin piel ni espinas | 2 huevos | 50 ml nata | nuez moscada | sal | 1 l agua | 20 g mantequilla para la salsa | 20 g harina para la salsa | 300 ml caldo de pescado | 100 ml nata para la salsa | 1 cda tomate concentrado
+m 3m 100 v2: Hierve la leche con la mantequilla.
+m 30s - v4: Añade la harina de golpe y mezcla.
+w 10m: Deja enfriar en la jarra.
+m 30s - v6: Añade el pescado en trozos, los huevos, la nata, sal y nuez moscada y tritura hasta tener una pasta fina.
+w 30m: Enfría en la nevera.
+m 10m 100 v1: Lava la jarra y hierve el agua.
+m 12m 90 v0 cestillo: Forma quenelles con dos cucharas y escálfalas en tandas en el cestillo hasta que floten.
+m 6m 90 v4: Lava la jarra y haz la salsa con la mantequilla, la harina, el caldo, la nata y el tomate.
+t 2m: Pon las quenelles en una fuente apta y cúbrelas con la salsa.
+o 15m C-2: Hornea hasta que se hinchen y doren.
+
+## Rillettes de salmón
+@ francia pescado 6p 2h30 271k 23/1/15 m pescado,lacteos ~ El paté rústico de salmón para untar de los aperitivos franceses
+> 300 g salmón fresco | 500 ml agua | 150 g salmón ahumado | 80 g mantequilla blanda | 60 g crème fraîche o queso crema | 1 limón | eneldo | cebollino | 1 chalota | pimienta
+m 10m 120 v1 vaporera: Pon el agua y cuece el salmón fresco al vapor; deja enfriar y desmígalo.
+m 5s - v5: Vacía y seca la jarra y pica la chalota, el eneldo y el cebollino.
+m 20s - v3: Añade la mantequilla, la crème fraîche, el salmón ahumado en trozos, el zumo de limón y pimienta y mezcla.
+t 2m: Mézclalo a mano con el salmón cocido, dejando hebras.
+w 2h: Enfría en tarritos.
+
+## Lotte à l'armoricaine
+@ francia pescado 4p 50m 360k 20/13/32 mf pescado,gluten,sulfitos,lacteos ~ El rape en salsa de tomate y coñac de Bretaña
+> 800 g rape en medallones | 20 g harina | 30 g aceite de oliva | 2 chalotas | 2 dientes de ajo | 40 ml coñac | 150 ml vino blanco | 400 g tomate triturado | 1 cda tomate concentrado | 1 pizca de cayena | estragón | 100 ml nata | sal
+t 2m: Sala el rape y enharínalo.
+f 10m 200: Dóralo en tandas con la mitad del aceite.
+m 5s - v5: Pica las chalotas y el ajo.
+m 4m 120 v1: Sofríe con el resto del aceite.
+m 2m 110 v1: Añade el coñac y el vino.
+m 15m 100 v2: Añade los tomates, la cayena, el estragón y sal.
+m 6m 90 v1 mariposa: Añade el rape y la nata y cuece suave.
+
+## Thon à la provençale
+@ francia pescado 4p 40m 341k 17/10/37 mg pescado,sulfitos ~ El atún con tomate, aceitunas y hierbas de Provenza
+> 4 rodajas de atún (600 g) | 1 cebolla | 2 dientes de ajo | 1 pimiento rojo | 30 g aceite de oliva | 100 ml vino blanco | 400 g tomate | 60 g aceitunas negras | 1 cda alcaparras | tomillo | albahaca | sal
+m 5s - v5: Pica la cebolla, el ajo y el pimiento.
+m 6m 120 v1: Sofríe con el aceite.
+m 2m 120 v1: Añade el vino.
+m 15m 100 v1 mariposa: Añade el tomate troceado, las aceitunas, las alcaparras, el tomillo y sal.
+g 4m max cerrada: Marca el atún de dos en dos; debe quedar rosado por dentro.
+t 1m: Sirve el atún con la salsa y albahaca.
+
+## Soupe de poissons
+@ francia sopa 4p 1h10 527k 35/18/35 mg pescado,marisco,huevo,gluten,lacteos ~ La sopa de pescado triturada de los puertos del Mediterráneo francés
+> 1 yema | 2 dientes de ajo | 1 pizca de azafrán | 80 ml aceite de oliva para la salsa | sal | 1 cebolla | 1 puerro | 1 hinojo | 40 g aceite de oliva | 200 g cabezas de gamba | 2 tomates | 1 cda tomate concentrado | 1 tira de piel de naranja | 600 g pescado blanco y de roca en trozos sin espinas grandes | 900 ml agua | 8 rebanadas finas de pan | 40 g queso rallado
+m 1m - v4: Pon la yema, un diente de ajo, el azafrán y sal y añade el aceite de la salsa en hilo hasta que emulsione; reserva.
+m 5s - v5: Lava la jarra y pica la cebolla, el puerro, el hinojo y el otro ajo.
+m 8m 120 v1: Sofríe con el aceite.
+m 5m 120 v1: Añade las cabezas de gamba, los tomates, el concentrado y la piel de naranja.
+m 25m 100 v1: Añade el pescado, el agua y sal.
+m 1m - v8: Tritura y cuela apretando con un cucharón.
+g 3m max cerrada: Tuesta el pan.
+t 2m: Sirve con el pan untado de salsa y el queso por encima.
+
+## Truite aux amandes
+@ francia pescado 2p 25m 555k 39/10/41 mf pescado,gluten,lacteos,frutos_secos ~ La trucha con almendras de los ríos franceses
+> 2 truchas limpias | 20 g harina | 40 g mantequilla | 40 g almendras laminadas | 1/2 limón | perejil | sal
+m 1m 60 v1: Funde la mitad de la mantequilla.
+t 2m: Sala las truchas, enharínalas y píntalas con la mantequilla.
+f 14m 200 pescado: Hazlas, girando a mitad.
+m 4m 120 v1: Tuesta las almendras con el resto de la mantequilla, sin cubilete, hasta que doren; añade el zumo de limón y el perejil.
+t 1m: Riega las truchas con las almendras.
+
+## Soupe au pistou
+@ francia sopa 4p 45m 395k 19/41/15 m gluten,lacteos ~ La sopa de verduras con salsa de albahaca de Provenza
+> 1 manojo de albahaca | 2 dientes de ajo | 40 g parmesano | 60 ml aceite de oliva | 1 cebolla | 1 zanahoria | 1 patata | 1 calabacín | 1 tomate | 100 g judías verdes | 900 ml agua | 300 g alubias blancas y rojas cocidas | 60 g pasta pequeña | sal
+m 10s - v7: Tritura la albahaca, el ajo, el parmesano y el aceite; reserva.
+m 5s - v5: Lava la jarra y pica la cebolla.
+m 25m 100 v1 mariposa: Añade el agua, la zanahoria, la patata, el calabacín y el tomate en dados, las judías verdes en trozos y sal.
+m 12m 100 v1 mariposa: Añade las alubias y la pasta.
+t 1m: Sirve con una cucharada de la salsa de albahaca en cada plato.
+
+## Velouté de champiñones
+@ francia sopa 4p 35m 183k 15/8/4 m lacteos ~ La crema fina de champiñones de los menús franceses
+> 500 g champiñones | 1 chalota | 1 diente de ajo | 30 g mantequilla | tomillo | 1 patata pequeña | 700 ml caldo de verduras | 100 ml nata | sal | pimienta
+m 5s - v5: Pica la chalota y el ajo.
+m 4m 110 v1: Sofríe con la mantequilla.
+m 8m 110 v1: Añade los champiñones en trozos y el tomillo.
+m 15m 100 v1: Añade la patata en dados, el caldo, sal y pimienta.
+m 1m - v8: Añade la nata y tritura hasta que quede fino.
+
+## Potage parmentier
+@ francia sopa 4p 40m 267k 15/29/4 m lacteos ~ La sopa de puerro y patata; fría, se llama vichyssoise
+> 3 puerros | 500 g patatas | 30 g mantequilla | 900 ml caldo de verduras | 100 ml nata | cebollino | sal
+m 5s - v5: Pica los puerros.
+m 6m 110 v1: Pócha con la mantequilla.
+m 25m 100 v1: Añade las patatas en trozos, el caldo y sal.
+m 1m - v8: Añade la nata y tritura.
+t 1m: Sirve con cebollino picado.
+
+## Crème du Barry
+@ francia sopa 4p 35m 199k 15/12/4 m lacteos ~ La crema de coliflor dedicada a la condesa du Barry
+> 1 coliflor (700 g) | 1 puerro | 30 g mantequilla | 800 ml caldo de verduras | 100 ml nata | nuez moscada | sal | cebollino
+m 5s - v5: Pica el puerro.
+m 5m 110 v1: Pócha con la mantequilla.
+m 20m 100 v1: Añade la coliflor en ramilletes, el caldo y sal.
+m 1m - v8: Añade la nata y la nuez moscada y tritura.
+t 1m: Sirve con cebollino.
+
+## Velouté de calabaza
+@ francia sopa 4p 35m 219k 15/17/4 m lacteos ~ La crema de calabaza de los otoños franceses
+> 800 g calabaza | 1 cebolla | 1 zanahoria | 20 g mantequilla | 600 ml caldo de verduras | 100 ml nata | nuez moscada | 20 g pipas de calabaza | sal
+m 5s - v5: Pica la cebolla y la zanahoria.
+m 5m 110 v1: Sofríe con la mantequilla.
+m 20m 100 v1: Añade la calabaza en trozos, el caldo y sal.
+m 1m - v8: Añade la nata y la nuez moscada y tritura.
+t 1m: Sirve con las pipas por encima.
+
+## Tarte flambée
+@ francia masa 4p 1h20 567k 35/51/12 mf gluten,lacteos ~ La tarta fina con nata, cebolla y bacon de Alsacia
+> 250 g harina | 150 ml agua | 15 g aceite de girasol | 2 g levadura seca de panadería | sal | 200 g crème fraîche | 1 cebolla | 150 g bacon en tiras | nuez moscada | pimienta
+m 2m - v3 mambomix: Amasa la harina, el agua, el aceite, la levadura y la sal.
+w 1h: Deja reposar.
+t 3m: Corta la cebolla en juliana finísima.
+t 8m: Estira 4 bases muy finas, úntalas con la crème fraîche con nuez moscada y pimienta y pon la cebolla y el bacon.
+f 24m 200: Hornéalas de una en una, unos 6 minutos, hasta que los bordes estén muy tostados.
+
+## Tarte à la tomate
+@ francia masa 6p 1h 300k 20/22/8 f gluten,lacteos,mostaza,sulfitos ~ La tarta de tomate y mostaza de los veranos franceses
+> 1 lámina de masa quebrada | 2 cdas mostaza de Dijon | 4 tomates | 100 g queso comté o gruyère rallado | 20 g aceite de oliva | tomillo | sal | pimienta
+t 5m: Forra un molde de 18 cm, pincha la masa y úntala con la mostaza.
+t 3m: Corta los tomates en rodajas y déjalos escurrir con sal.
+t 2m: Pon el queso, luego los tomates superpuestos, tomillo, pimienta y aceite.
+f 35m 180: Hornea hasta que la masa esté dorada.
+w 10m: Deja templar.
+
+## Tarte aux poireaux
+@ francia masa 6p 1h20 440k 32/29/9 mf gluten,lacteos,huevo ~ La tarta de puerros del norte de Francia
+> 1 lámina de masa quebrada | 4 puerros | 30 g mantequilla | 3 huevos | 200 ml nata | 50 g queso rallado | nuez moscada | sal
+t 5m: Forra un molde de 18 cm con la masa y pínchala.
+f 10m 170: Hornea la base sola con garbanzos secos encima como peso.
+m 5s - v4: Trocea los puerros, en dos veces.
+m 12m 100 v1 mariposa: Pócha los puerros con la mantequilla y sal hasta que estén blandos.
+m 20s - v3: Añade los huevos, la nata, el queso y la nuez moscada y mezcla.
+t 1m: Quita el peso y vierte el relleno en la base.
+f 30m 160: Hornea hasta que cuaje.
+
+## Quiche aux épinards
+@ francia masa 6p 1h20 421k 33/21/10 mf gluten,lacteos,huevo ~ La quiche de espinacas y queso de cabra de las panaderías
+> 1 lámina de masa quebrada | 1 chalota | 15 g mantequilla | 300 g espinacas | 3 huevos | 200 ml nata | 100 g queso de cabra | nuez moscada | sal
+t 5m: Forra un molde de 18 cm con la masa y pínchala.
+f 10m 170: Hornea la base con peso encima.
+m 5s - v5: Pica la chalota.
+m 3m 110 v1: Sofríela con la mantequilla.
+m 4m 100 v1 mariposa: Añade las espinacas hasta que bajen; escúrrelas bien.
+m 15s - v3: Añade los huevos, la nata, la nuez moscada y sal y mezcla.
+t 2m: Quita el peso, pon el queso desmenuzado en la base y vierte la mezcla.
+f 30m 160: Hornea hasta que cuaje.
+
+## Pissaladière
+@ francia masa 6p 2h20 332k 12/47/9 mf gluten,pescado ~ La "pizza" de cebolla, anchoas y aceitunas de Niza
+> 250 g harina | 150 ml agua | 3 g levadura seca de panadería | 20 g aceite de oliva | sal | 1 kg cebollas | 40 g aceite de oliva para la cebolla | tomillo | 1 hoja de laurel | 12 anchoas | 12 aceitunas negras
+m 2m - v3 mambomix: Amasa la harina, el agua, la levadura, el aceite y la sal.
+w 1h: Deja levar.
+t 5m: Corta las cebollas en juliana.
+m 40m 110 v1 mariposa: Lava la jarra y confita la cebolla, en dos veces, con el aceite, el tomillo, el laurel y una pizca de sal hasta que esté muy blanda y sin dorar.
+t 5m: Estira la masa en un molde cuadrado de 18 cm, cúbrela con la cebolla y haz una rejilla con las anchoas, con una aceituna en cada hueco.
+f 25m 190: Hornea hasta que la masa esté dorada.
+
+## Gougères
+@ francia masa 6p 50m 181k 13/9/7 mf gluten,lacteos,huevo ~ Los buñuelos de queso de Borgoña, para el aperitivo
+> 125 ml agua | 50 g mantequilla | 1 pizca de sal | 75 g harina | 2 huevos | 80 g queso comté o gruyère rallado | nuez moscada | pimienta
+m 4m 100 v2: Hierve el agua con la mantequilla y la sal.
+m 30s - v4: Añade la harina de golpe.
+w 5m: Deja templar sin el cubilete.
+m 1m - v4: Añade los huevos uno a uno y luego casi todo el queso, la nuez moscada y la pimienta.
+t 8m: Forma 24 bolitas sobre papel y pon el resto del queso encima.
+f 36m 180: Hornea en dos tandas de 18 minutos sin abrir.
+
+## Croque-madame
+@ francia carne 4p 35m 521k 29/35/30 mf gluten,lacteos,huevo ~ El croque-monsieur con un huevo encima, como un sombrero
+> 8 rebanadas de pan de molde | 4 lonchas de jamón cocido | 150 g queso emmental rallado | 20 g mantequilla | 20 g harina | 250 ml leche | nuez moscada | sal | 4 huevos | 10 g mantequilla para los huevos
+m 6m 90 v4: Haz una bechamel espesa con la mantequilla, la harina, la leche, la nuez moscada y sal.
+t 5m: Monta cada sándwich: pan, bechamel, jamón, queso, pan y más bechamel y queso encima.
+f 16m 190: Hornéalos en dos tandas hasta que gratinen.
+f 7m 180: Haz los huevos en un molde con la mantequilla, con la yema líquida.
+t 1m: Pon un huevo encima de cada sándwich.
+
+## Gratin de coliflor
+@ francia verdura 4p 50m 280k 16/21/13 mo gluten,lacteos ~ La coliflor gratinada con bechamel de las casas francesas
+> 1 coliflor (800 g) | 700 ml agua | 30 g mantequilla | 30 g harina | 400 ml leche | nuez moscada | sal | 80 g queso gruyère rallado
+m 18m 120 v1 vaporera: Pon el agua y cuece la coliflor en ramilletes al vapor.
+m 7m 90 v4: Vacía la jarra y haz una bechamel con la mantequilla, la harina, la leche, la nuez moscada y sal.
+t 3m: Pon la coliflor en una fuente apta y cúbrela con la bechamel y el queso.
+o 12m C-2: Gratina hasta que dore.
+
+## Endives au jambon
+@ francia carne 4p 1h 302k 18/17/18 mo gluten,lacteos ~ Las endivias con jamón y bechamel del norte de Francia
+> 4 endivias grandes | 700 ml agua | 1/2 limón | 4 lonchas de jamón cocido | 30 g mantequilla | 30 g harina | 500 ml leche | nuez moscada | sal | 80 g queso rallado
+m 25m 120 v1 vaporera: Pon el agua con el zumo de limón y cuece las endivias enteras al vapor; escúrrelas apretando.
+m 7m 90 v4: Vacía la jarra y haz una bechamel con la mantequilla, la harina, la leche, la nuez moscada y sal.
+t 5m: Envuelve cada endivia en una loncha de jamón y colócalas en una fuente; cubre con la bechamel y el queso.
+o 15m C-2: Gratina hasta que dore.
+
+## Tartiflette
+@ francia carne 4p 1h 807k 55/45/33 mo lacteos,sulfitos ~ El gratinado de patata y queso de los Alpes de Saboya
+> 1 kg patatas | 700 ml agua | 1 cebolla | 200 g panceta en tiras | 100 ml vino blanco | 50 ml nata | 1 queso reblochon (450 g) o similar | pimienta
+m 25m 120 v1 vaporera: Pon el agua y cuece las patatas en rodajas gruesas en la vaporera.
+t 3m: Corta la cebolla en juliana.
+m 8m 120 v1 mariposa: Vacía la jarra y sofríe la panceta con la cebolla.
+m 2m 110 v1: Añade el vino.
+t 5m: En una fuente apta, alterna las patatas con la panceta, la nata y pimienta; pon encima el queso cortado por la mitad con la corteza hacia arriba.
+o 20m C-2: Hornea hasta que el queso se funda y se dore.
+
+## Aligot
+@ francia verdura 4p 40m 588k 40/36/21 m lacteos ~ El puré elástico de queso del Aubrac
+> 800 g patatas harinosas | 700 ml agua | 2 dientes de ajo | 50 g mantequilla | 150 ml nata | 300 g queso tierno que funda (tomme fresca o mezcla de mozzarella y queso curado) | sal | pimienta
+m 30m 120 v1 vaporera: Pon el agua y cuece las patatas en dados con el ajo en la vaporera.
+m 30s - v3: Vacía el agua y aplasta las patatas con el ajo, la mantequilla, la nata y sal.
+m 6m 80 v3: Añade el queso en trozos poco a poco por la boca hasta que el puré quede elástico y forme hilos.
+t 1m: Sírvelo enseguida, estirándolo con una cuchara.
+
+## Fondue savoyarde
+@ francia verdura 4p 30m 1131k 59/85/65 m lacteos,sulfitos,gluten ~ La fondue de tres quesos de los Alpes
+> 1 diente de ajo | 300 ml vino blanco seco | 1 cdta zumo de limón | 250 g queso comté rallado | 250 g queso beaufort rallado | 250 g queso emmental rallado | 15 g maicena | 30 ml kirsch (opcional) | nuez moscada | pimienta | 600 g pan del día anterior en dados
+m 3s - v7: Pica el ajo.
+m 4m 90 v2: Añade el vino y el limón y calienta.
+m 8m 85 v3: Añade los quesos mezclados con la maicena poco a poco hasta tener una crema lisa; añade el kirsch, la nuez moscada y la pimienta.
+t 2m: Pásala a una cazuela de barro caliente y sirve con el pan para mojar.
+* Si se espesa, caliéntala un momento en el micro y remueve.
+
+## Pommes de terre sarladaises
+@ francia verdura 4p 40m 327k 15/43/5 mf - ~ Las patatas en grasa de pato con ajo y perejil del Périgord
+> 1 kg patatas | 60 g grasa de pato | 3 dientes de ajo | perejil | sal
+t 5m: Pela y corta las patatas en rodajas de medio centímetro; sécalas.
+m 2m 60 v1: Funde la grasa de pato.
+t 1m: Mezcla las patatas con la grasa y sal.
+f 25m 190: Hazlas en tandas, removiendo cada 8 minutos, hasta que estén doradas y tiernas.
+m 5s - v6: Pica el ajo y el perejil.
+t 1m: Mezcla las patatas con el ajo y el perejil al servir.
+
+## Pommes purée de bistró
+@ francia verdura 4p 50m 595k 43/45/7 m lacteos ~ El puré muy mantecoso de los bistrós de París
+> 1 kg patatas pequeñas de carne firme | 700 ml agua | 200 g mantequilla fría en dados | 200 ml leche entera caliente | sal
+m 35m 120 v1 vaporera: Pon el agua y cuece las patatas enteras con piel en la vaporera hasta que estén muy tiernas.
+t 5m: Pélalas en caliente y pásalas por un pasapurés; no las tritures, que se vuelven pegajosas.
+m 5m 80 v3 mariposa: Vacía y seca la jarra, pon el puré y añade la mantequilla fría poco a poco y después la leche caliente hasta que quede brillante.
+t 1m: Ajusta de sal.
+* Tanta mantequilla es la gracia: es un puré de fiesta.
+
+## Haricots verts à la française
+@ francia verdura 4p 25m 110k 6/11/3 m lacteos ~ Las judías verdes finas con mantequilla de los menús franceses
+> 600 g judías verdes finas | 700 ml agua | 30 g mantequilla | 1 chalota | perejil | sal
+m 15m 120 v1 vaporera: Pon el agua y cuece las judías al vapor hasta que estén tiernas pero firmes; pásalas por agua muy fría.
+m 5s - v5: Vacía la jarra y pica la chalota y el perejil.
+m 3m 100 v1: Sofríe con la mantequilla.
+m 2m 100 v1 mariposa: Añade las judías y sal.
+
+## Petits pois à la française
+@ francia verdura 4p 30m 197k 9/22/7 m lacteos ~ Los guisantes con lechuga y cebolletas de la cocina francesa
+> 500 g guisantes | 1 cogollo de lechuga | 8 cebolletas pequeñas | 40 g mantequilla | 1 cdta azúcar | 100 ml agua | sal
+m 4m 100 v1: Pócha las cebolletas enteras con la mitad de la mantequilla.
+m 12m 95 v1 mariposa: Añade los guisantes, la lechuga en tiras, el azúcar, el agua y sal.
+m 1m 90 v1 mariposa: Añade el resto de la mantequilla.

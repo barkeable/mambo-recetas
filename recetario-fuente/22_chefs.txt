@@ -1,0 +1,309 @@
+## Tarta de chocolate sin harina
+@ chefs postre 8p 3h 404k 28/32/6 mf lacteos,huevo ~ Tarta densa tipo trufa, sin gluten
+> 200 g chocolate negro | 150 g mantequilla | 150 g azúcar | 4 huevos | 30 g cacao puro | 1 pizca de sal
+m 3m 50 v2: Funde el chocolate con la mantequilla.
+m 40s - v4: Añade el azúcar, los huevos, el cacao y la sal y mezcla.
+f 30m 150: Hornea en un molde de 18 cm forrado; el centro debe temblar un poco.
+w 2h: Deja enfriar y guárdala en la nevera.
+
+## Pollo jalfrezi
+@ chefs carne 4p 40m 291k 11/12/36 m - ~ Curri salteado típico de los restaurantes indios del Reino Unido
+> 600 g pechuga de pollo en dados | 1 cebolla | 1 pimiento rojo | 1 pimiento verde | 2 tomates | 2 dientes de ajo | 1 trozo de jengibre | 2 chiles verdes | 1 cdta comino en grano | 1 cdta cúrcuma | 1 cdta garam masala | 1 cdta pimentón | 30 g aceite de girasol | cilantro | sal
+t 3m: Corta la cebolla y los pimientos en trozos grandes y el tomate en gajos.
+m 5s - v5: Pica el ajo, el jengibre y los chiles.
+m 3m 120 v1: Sofríe con el aceite y el comino.
+m 6m 120 v1 mariposa: Añade el pollo y las especias molidas.
+m 8m 110 v1 mariposa: Añade la cebolla y los pimientos; deben quedar algo crujientes.
+m 4m 100 v1 mariposa: Añade el tomate y sal; termina con cilantro.
+
+## Paneer tikka
+@ chefs verdura 4p 2h40 433k 33/13/21 mg lacteos ~ Aperitivo clásico del norte de la India
+> 400 g paneer en dados | 1 pimiento verde | 1 pimiento rojo | 1 cebolla | 150 g yogur griego | 2 dientes de ajo | 1 trozo de jengibre | 1 cdta pimentón | 1 cdta garam masala | 1/2 cdta cúrcuma | 1 cdta comino | 1 limón | 15 g aceite de girasol | sal | brochetas
+m 10s - v6: Tritura el ajo, el jengibre, el yogur, las especias, el zumo de limón, el aceite y sal.
+w 2h: Marina el paneer con las verduras en trozos.
+t 8m: Ensártalo en brochetas, alternando con las verduras.
+g 8m 200 cerrada: Haz las brochetas en dos tandas.
+
+## Khao soi
+@ chefs sopa 4p 50m 670k 30/64/36 mf pescado,gluten,huevo,marisco ~ Sopa de curri con fideos del norte de Tailandia
+> 3 cdas pasta de curri rojo | 1 cdta curri en polvo | 1 cdta cúrcuma | 400 ml leche de coco | 500 ml caldo de pollo | 500 g contramuslos de pollo en trozos | 2 cdas salsa de pescado | 1 cda azúcar moreno | 300 g fideos de huevo | 1,5 l agua | 2 chalotas | 1 lima | cilantro | aceite en espray
+m 10m 100 v1: Hierve el agua.
+m 6m 100 v0 cestillo: Cuece 250 g de fideos en el cestillo; escúrrelos y reserva.
+f 6m 190: Fríe el resto de fideos crudos con aceite en espray hasta que crujan.
+m 4m 110 v1: Vacía la jarra y sofríe la pasta de curri y las especias con un poco de la leche de coco.
+m 20m 100 v1 mariposa: Añade el resto de la leche de coco, el caldo, el pollo, la salsa de pescado y el azúcar.
+t 3m: Sirve los fideos con la sopa, los fideos crujientes encima, chalota en láminas, lima y cilantro.
+* Muchas pastas de curri llevan gamba: revisa la etiqueta.
+
+## Ramen tonkotsu casero
+@ chefs sopa 4p 4h30 746k 42/58/34 mfo gluten,soja,huevo,sesamo,sulfitos ~ Versión casera y más corta del caldo de hueso de cerdo de Fukuoka
+> 700 g huesos de cerdo (manitas y espinazo) | 1,1 l agua para el caldo | 1 cebolla | 4 dientes de ajo | 1 trozo de jengibre | 4 huevos | 400 g panceta de cerdo en una pieza | 4 cdas salsa de soja | 2 cdas mirin | 300 g fideos de ramen | 1,5 l agua para los fideos | 2 cebolletas | 1 hoja de alga nori | 1 cdta sésamo
+m 10m 100 v1: Cubre los huesos con agua, hierve y tira el agua para quitar impurezas.
+m 2h30 100 v1: Añade 1,1 l de agua limpia, la cebolla, el ajo y el jengibre y cuece; rellena agua si baja. Los últimos 7 minutos, pon los huevos en la vaporera encima.
+t 3m: Pela los huevos y déjalos en un bol con 2 cucharadas de soja y el mirin.
+f 35m 170: Asa la panceta enrollada y atada, girando a mitad; píntala con la marinada de los huevos al final.
+m 1m - v6: Cuela el caldo, devuélvelo a la jarra y tritúralo para que quede blanco y espeso; pásalo a un recipiente.
+m 10m 100 v1: Hierve el agua para los fideos.
+m 3m 100 v0 cestillo: Cuece los fideos en el cestillo.
+o 4m P100: Calienta el caldo con el resto de la soja.
+t 3m: Sirve el caldo con los fideos, la panceta en rodajas, el huevo partido, la cebolleta, el nori y el sésamo.
+* El auténtico hierve 12 horas o más; esta versión es más ligera.
+
+## Pollo frito coreano
+@ chefs carne 4p 45m 423k 23/31/23 mf soja,gluten,sesamo ~ El pollo frito con salsa picante y dulce de Corea
+> 800 g alitas de pollo | 60 g maicena | sal | pimienta | aceite en espray | 2 cdas gochujang | 2 cdas kétchup | 2 cdas miel | 1 cda salsa de soja | 2 dientes de ajo | 1 cdta vinagre de arroz | 1 cda aceite de sésamo | 1 cdta sésamo | 1 cebolleta
+t 5m: Seca bien el pollo y rebózalo en maicena con sal y pimienta.
+f 25m 200: Pulveriza aceite y hazlo en tandas, girando a mitad.
+m 5s - v6: Pica el ajo.
+m 3m 100 v2: Añade el gochujang, el kétchup, la miel, la soja, el vinagre y el aceite de sésamo y cuece hasta que brille.
+t 2m: Mezcla el pollo con la salsa y sirve con sésamo y cebolleta.
+* Dale 5 minutos más en la freidora justo antes de mezclar con la salsa: queda más crujiente.
+
+## Hamburguesa Oklahoma de cebolla
+@ chefs carne 4p 25m 595k 35/37/33 g gluten,lacteos,mostaza,sulfitos ~ Nació en El Reno (Oklahoma) en los años 30, para estirar la carne con cebolla
+> 500 g carne picada de ternera con un 20 % de grasa | 2 cebollas dulces | 4 lonchas de queso cheddar | 4 panes de hamburguesa | pepinillos | mostaza | sal | pimienta
+t 5m: Corta las cebollas en láminas finísimas y sálalas.
+t 3m: Haz 4 bolas de carne con sal y pimienta.
+g 8m max cerrada: Pon un montón de cebolla en la plancha, una bola encima y cierra apretando; hazlas en dos tandas de 4 minutos.
+t 1m: Pon el queso encima nada más sacarlas.
+g 2m max cerrada: Tuesta los panes.
+t 2m: Monta con pepinillos y mostaza.
+
+## Codillo asado
+@ chefs carne 4p 2h15 511k 35/4/45 mf mostaza,gluten,sulfitos ~ Al estilo de las cervecerías de Baviera: piel crujiente
+> 2 codillos de cerdo pequeños | 1,2 l agua | 1 cebolla | 1 hoja de laurel | 1 cdta comino | sal gorda | 1 cda mostaza | 200 ml cerveza
+m 1h30 120 v1 vaporera: Pon el agua con la cebolla, el laurel y el comino y cuece los codillos al vapor; rellena agua a mitad si baja.
+t 3m: Sécalos, haz cortes en la piel y frótala con sal gorda.
+f 35m 200: Ásalos hasta que la piel se infle y cruja, girando a mitad.
+m 6m 100 v2: Mientras, cuela el caldo, añade la cerveza y la mostaza y reduce sin cubilete.
+
+## Brisket de ternera
+@ chefs carne 6p 15h30 373k 25/2/35 mf pescado,sulfitos ~ Versión casera sin ahumador del brisket de Texas
+> 1,2 kg pecho de ternera (brisket) en 2 piezas | 2 cdas sal gorda | 2 cdas pimienta negra gruesa | 1 cda pimentón ahumado | 1 cdta ajo en polvo | 1,2 l agua | 2 cdas salsa Worcestershire
+t 5m: Frota la carne con la sal, la pimienta, el pimentón y el ajo.
+w 12h: Déjala en la nevera destapada.
+m 2h30 120 v1 vaporera: Pon el agua con la Worcestershire y cuece la carne al vapor; rellena agua cada hora.
+f 20m 180: Hazla en la cesta para que se forme la costra.
+w 30m: Envuélvela en papel y deja reposar antes de cortar en lonchas finas a contraveta.
+* El humo de verdad no se consigue en casa: el pimentón ahumado da el toque.
+
+## Sándwich Reuben
+@ chefs carne 4p 20m 635k 39/38/33 mg gluten,lacteos,huevo ~ Clásico de los delis de Nueva York
+> 8 rebanadas de pan de centeno | 300 g pastrami en lonchas | 200 g chucrut escurrido | 8 lonchas de queso emmental | 30 g mantequilla | 60 g mayonesa | 1 cda kétchup | 1 cdta rábano picante | 1 pepinillo
+m 5s - v5: Pica el pepinillo y mézclalo con la mayonesa, el kétchup y el rábano picante.
+t 5m: Monta los sándwiches con la salsa, el pastrami, el chucrut y el queso, y unta mantequilla por fuera.
+g 8m 180 cerrada: Hazlos de dos en dos hasta que el queso se funda.
+
+## Tacos de birria
+@ chefs carne 6p 3h30 418k 14/40/33 mg sulfitos ~ Guiso de Jalisco convertido en fenómeno de los food trucks
+> 800 g morcillo o aguja de ternera en trozos | 4 chiles guajillo | 2 chiles ancho | 1 chile chipotle | 2 tomates | 1 cebolla | 4 dientes de ajo | 1 cdta comino | 1 cdta orégano | 1 rama de canela | 3 clavos | 2 hojas de laurel | 2 cdas vinagre de manzana | 500 ml agua | sal | 18 tortillas de maíz | cilantro | 1 lima
+m 10m 100 v1: Cuece los chiles sin semillas con el agua.
+m 1m - v8: Añade los tomates, media cebolla, el ajo, el comino, el orégano, los clavos y el vinagre y tritura muy fino.
+m 2h30 100 v1 mariposa: Añade la carne, la canela, el laurel y sal y cuece hasta que se deshaga.
+t 5m: Desmenuza la carne y cuela el caldo.
+t 5m: Moja cada tortilla en la grasa del caldo, rellena de carne y dóblala.
+g 12m 200 cerrada: Hazlos en tandas hasta que estén crujientes.
+t 2m: Sirve con la otra media cebolla picada, cilantro, lima y un cuenco de caldo para mojar.
+
+## Quesabirria
+@ chefs carne 6p 3h30 565k 25/41/44 mg lacteos,sulfitos ~ La birria con queso fundido que arrasa en redes
+> 800 g aguja de ternera en trozos | 4 chiles guajillo | 2 chiles ancho | 2 tomates | 1 cebolla | 4 dientes de ajo | 1 cdta comino | 1 cdta orégano | 1 rama de canela | 2 hojas de laurel | 2 cdas vinagre de manzana | 500 ml agua | sal | 12 tortillas de maíz | 300 g queso Oaxaca o mozzarella | cilantro | 1 lima
+m 10m 100 v1: Hidrata los chiles sin semillas cociéndolos en el agua.
+m 1m - v8: Añade el tomate, media cebolla, el ajo, el comino, el orégano y el vinagre y tritura.
+m 2h30 100 v1 mariposa: Añade la carne, la canela, el laurel y sal y cuece.
+t 5m: Desmenuza la carne y separa el caldo.
+t 8m: Moja las tortillas en la grasa del caldo, pon queso y carne y dóblalas.
+g 12m 200 cerrada: Hazlas en tandas hasta que el queso se funda y estén crujientes.
+t 2m: Sirve con cilantro, la otra media cebolla picada, lima y caldo caliente para mojar.
+
+## Gyozas con falda crujiente
+@ chefs masa 4p 1h10 350k 18/31/16 mf gluten,soja,sesamo ~ Al estilo hanetsuki: con una capa crujiente que las une
+> 24 obleas de gyoza | 250 g carne picada de cerdo | 150 g col china | 2 cebolletas | 1 diente de ajo | 1 trozo de jengibre | 1 cda salsa de soja | 1 cdta aceite de sésamo | 500 ml agua | 1 cda harina | 100 ml agua para la falda | 1 cda aceite de girasol | salsa de soja, vinagre de arroz y aceite de chile para mojar
+m 20s - v4: Pica la col, la cebolleta, el ajo y el jengibre y mézclalo con la carne, la soja y el sésamo.
+t 20m: Rellena y cierra las 24 gyozas con pliegues.
+m 12m 120 v1 vaporera: Lava la jarra, pon el agua y cuece las gyozas al vapor sobre papel.
+t 1m: Mezcla la harina, el agua de la falda y el aceite; viértelo en un molde engrasado.
+f 20m 200: Coloca las gyozas sobre la mezcla y hornea en dos tandas hasta que se forme una falda dorada y crujiente.
+t 1m: Desmolda boca abajo y sirve con la salsa para mojar.
+
+## Tiramisú de Treviso
+@ chefs postre 8p 6h30 475k 31/40/9 m huevo,lacteos,gluten ~ Al estilo de Treviso, que reivindica su origen: sin licor y sin nata
+> 4 huevos | 100 g azúcar | 500 g mascarpone | 300 ml café espresso frío | 250 g bizcochos de soletilla | cacao puro
+m 6m 70 v3 mariposa: Bate las yemas con el azúcar al calor hasta que estén espumosas.
+w 10m: Deja templar.
+m 30s - v3 mariposa: Añade el mascarpone y mezcla; pásalo a un bol.
+m 4m - v4 mariposa: Lava y seca la jarra y monta las claras.
+t 3m: Mezcla con movimientos envolventes.
+t 10m: Moja los bizcochos rápido en el café y alterna capas con la crema en una fuente.
+w 6h: Enfría en la nevera.
+t 1m: Espolvorea cacao al servir.
+* Las claras van crudas: usa huevos muy frescos o claras pasteurizadas.
+
+## Torta della nonna
+@ chefs postre 8p 3h 427k 19/56/8 mf gluten,lacteos,huevo,frutos_secos ~ Tarta toscana de crema y piñones
+> 250 g harina | 100 g mantequilla fría | 100 g azúcar para la masa | 1 huevo | 4 yemas | 1 limón | 1 cdta levadura química | 500 ml leche | 100 g azúcar para la crema | 40 g maicena | 40 g piñones | azúcar glas
+m 9m 90 v4: Cuece la leche, 3 yemas, 100 g de azúcar, la maicena y una tira de piel de limón hasta que espese; pásala a un bol, retira la piel y tápala con film.
+w 1h: Deja enfriar.
+m 15s - v5: Lava la jarra y mezcla la harina, la mantequilla en dados, el azúcar, la levadura y la ralladura de limón hasta que parezca arena.
+m 15s - v4: Añade el huevo y la yema que queda y mezcla hasta formar una bola.
+w 30m: Deja reposar la masa en la nevera.
+t 10m: Forra un molde de 18 cm con dos tercios de la masa, rellena con la crema y tapa con el resto; pon los piñones encima.
+f 35m 160: Hornea hasta que esté dorada.
+w 30m: Deja templar y espolvorea azúcar glas.
+
+## Kaiserschmarrn
+@ chefs postre 4p 35m 393k 13/57/12 mf huevo,lacteos,gluten ~ El "revuelto del emperador" de los refugios austriacos
+> 4 huevos | 250 ml leche | 150 g harina | 30 g azúcar | 1 pizca de sal | 40 g pasas | 30 g mantequilla | azúcar glas | 200 g compota de ciruela o manzana
+m 20s - v4: Mezcla las yemas, la leche, la harina y la sal; pásalo a un bol.
+m 4m - v4 mariposa: Lava y seca la jarra y monta las claras con el azúcar.
+t 2m: Mezcla con cuidado y añade las pasas.
+f 12m 180: Funde la mantequilla 1 minuto en un molde de 18 cm, vierte la masa y hornea hasta que cuaje y dore.
+t 2m: Rómpela en trozos con dos tenedores y espolvorea un poco de azúcar.
+f 4m 190: Hornea 4 minutos más para que se caramelice.
+t 1m: Sirve con azúcar glas y compota.
+
+## Crème brûlée de pistacho
+@ chefs postre 4p 4h35 498k 38/32/7 mo lacteos,huevo,frutos_secos ~ El clásico francés con el sabor de moda
+> 300 ml nata | 100 ml leche | 4 yemas | 60 g azúcar | 50 g crema de pistacho | 40 g azúcar para caramelizar | 1 l agua
+m 30s - v3: Mezcla la nata, la leche, las yemas, el azúcar y la crema de pistacho.
+t 2m: Repártelo en 4 cazuelitas y tápalas con papel de aluminio.
+m 25m 120 v1 vaporera: Lava la jarra, pon el agua y cuécelas al vapor hasta que cuajen con un ligero temblor.
+w 4h: Enfría en la nevera.
+t 1m: Espolvorea el azúcar por encima.
+o 3m G: Gratina hasta caramelizar (o usa un soplete).
+
+## Profiteroles
+@ chefs postre 6p 1h30 467k 39/24/5 mf gluten,lacteos,huevo ~ Clásico de pastelería francesa con salsa de chocolate
+> 120 ml agua | 50 g mantequilla | 1 pizca de sal | 75 g harina | 2 huevos | 300 ml nata para montar | 30 g azúcar glas | 100 g chocolate negro | 100 ml nata para la salsa
+m 4m 100 v2: Hierve el agua con la mantequilla y la sal.
+m 30s - v4: Añade la harina de golpe y mezcla.
+w 5m: Deja templar sin el cubilete.
+m 1m - v4: Añade los huevos uno a uno por la boca hasta tener una masa lisa y brillante.
+t 8m: Con una manga, forma 18 bolitas sobre papel.
+f 36m 180: Hornea en dos tandas de 18 minutos sin abrir; déjalas secar 5 minutos dentro.
+m 3m - v4 mariposa: Lava y enfría la jarra y monta la nata con el azúcar glas.
+t 8m: Rellena las bolitas por debajo con la nata.
+m 4m 50 v2: Lava la jarra y funde el chocolate con la nata de la salsa.
+t 1m: Cubre los profiteroles con la salsa.
+
+## Éclairs de chocolate
+@ chefs postre 8p 2h30 306k 18/30/6 mf gluten,lacteos,huevo ~ Los alargados de las pastelerías de París
+> 400 ml leche | 3 yemas | 70 g azúcar | 30 g maicena | 60 g chocolate negro para la crema | 125 ml agua | 50 g mantequilla | 1 pizca de sal | 75 g harina | 2 huevos | 80 g chocolate negro para el glaseado | 60 ml nata
+m 9m 90 v4: Cuece la leche, las yemas, el azúcar y la maicena hasta que espese.
+m 20s - v4: Añade el chocolate troceado y mezcla; pásala a un bol tapada con film.
+w 1h: Deja enfriar la crema.
+m 4m 100 v2: Lava la jarra y hierve el agua con la mantequilla y la sal.
+m 30s - v4: Añade la harina de golpe.
+w 5m: Deja templar sin el cubilete.
+m 1m - v4: Añade los huevos uno a uno.
+t 8m: Con una manga, forma 8 barritas de 10 cm sobre papel.
+f 50m 180: Hornea en dos tandas de 25 minutos sin abrir.
+t 8m: Rellénalos con la crema por dos agujeritos en la base.
+m 3m 50 v2: Lava la jarra y funde el chocolate con la nata.
+t 3m: Moja la parte de arriba de cada éclair en el glaseado.
+
+## Macarons de frambuesa
+@ chefs postre 10p 2h20 205k 9/28/3 mf frutos_secos,huevo,lacteos ~ Galletas de almendra parisinas, versión en freidora
+> 100 g almendra molida | 100 g azúcar glas | 2 claras (75 g) | 50 g azúcar | colorante rosa (opcional) | 100 g frambuesas | 60 g azúcar para el relleno | 80 g chocolate blanco | 40 ml nata
+m 10s - v7: Tritura la almendra con el azúcar glas para que quede muy fina; tamízala.
+m 4m - v4 mariposa: Lava y seca la jarra y monta las claras, añadiendo el azúcar poco a poco hasta un merengue firme; añade el colorante.
+t 5m: Mezcla con la almendra con una espátula hasta que la masa caiga como una cinta.
+t 10m: Con una manga, forma 20 círculos de 3 cm sobre papel y golpea la bandeja contra la mesa.
+w 30m: Deja que se forme una costra.
+f 32m 140: Hornea en 2 tandas de 16 minutos.
+m 8m 100 v2: Lava la jarra y cuece las frambuesas con el azúcar.
+m 1m 50 v2: Añade el chocolate blanco y la nata y mezcla.
+w 30m: Deja enfriar el relleno.
+t 5m: Rellena y junta los macarons de dos en dos.
+* Saben mejor al día siguiente.
+
+## Bollo de crema japonés
+@ chefs postre 8p 3h 292k 8/46/9 mf gluten,lacteos,huevo ~ El kurimu pan de las panaderías japonesas, con forma de guante
+> 300 ml leche para la crema | 3 yemas | 60 g azúcar para la crema | 25 g maicena | 1 cdta vainilla | 300 g harina de fuerza | 150 ml leche para la masa | 40 g azúcar | 5 g levadura seca de panadería | 1 huevo | 30 g mantequilla | 1 pizca de sal | 1 huevo para pintar
+m 8m 90 v4: Cuece la leche, las yemas, el azúcar, la maicena y la vainilla hasta que espese; pásala a un bol tapada con film y enfría.
+m 2m 37 v2: Lava la jarra y templa 150 ml de leche con el azúcar y la levadura.
+m 4m - v3 mambomix: Añade la harina, el huevo, la mantequilla y la sal y amasa.
+w 1h: Deja levar.
+t 15m: Divide en 8, estira óvalos, pon una cucharada de crema, dobla y haz 4 cortes en el borde.
+w 40m: Deja levar otra vez.
+t 1m: Pinta con huevo batido.
+f 24m 170: Hornea en dos tandas de 12 minutos.
+
+## Pan de leche Hokkaido
+@ chefs masa 8p 3h 205k 5/34/6 mf gluten,lacteos,huevo ~ El pan de molde japonés más esponjoso, con la técnica tangzhong
+> 20 g harina para el tangzhong | 100 ml leche para el tangzhong | 280 g harina de fuerza | 100 ml leche | 1 huevo | 40 g azúcar | 5 g levadura seca de panadería | 5 g sal | 30 g mantequilla
+m 3m 65 v2: Cuece 20 g de harina con 100 ml de leche hasta que espese como un engrudo; deja templar.
+m 7m - v3 mambomix: Añade el resto de ingredientes menos la mantequilla y amasa; a mitad, añade la mantequilla.
+w 1h: Deja levar.
+t 10m: Divide en 3, estira cada trozo, enróllalo y colócalos juntos en un molde alargado o de 18 cm.
+w 50m: Deja levar otra vez.
+f 30m 160: Hornea; tapa con papel si se dora demasiado.
+w 20m: Deja enfriar antes de cortar.
+
+## Mochi de fresa
+@ chefs postre 6p 45m 162k 0.2/37/3 o - ~ El ichigo daifuku de las pastelerías japonesas
+> 100 g harina de arroz glutinoso | 50 g azúcar | 150 ml agua | 6 fresas | 150 g pasta de judía roja dulce | maicena
+t 5m: Envuelve cada fresa con una capa fina de pasta de judía roja.
+t 2m: Mezcla en un bol apto la harina de arroz, el azúcar y el agua.
+o 3m P100: Calienta 1 minuto, remueve; otro minuto, remueve, y 1 más hasta que quede traslúcida y elástica.
+t 15m: Sobre maicena, divide la masa en 6, estira cada trozo y envuelve una fresa cerrando por abajo.
+* El arroz glutinoso no lleva gluten: se llama así por lo pegajoso.
+
+## Tarta de chocolate y aceite
+@ chefs postre 10p 2h 369k 25/31/5 mf gluten,huevo ~ Postre moderno de restaurante español, sin mantequilla
+> 200 g chocolate negro | 150 ml aceite de oliva suave | 150 g azúcar | 4 huevos | 80 g harina | 30 g cacao puro | 1 cdta levadura química | 1 pizca de sal | escamas de sal
+m 3m 50 v2: Funde el chocolate con el aceite.
+m 40s - v4: Añade el azúcar y los huevos y mezcla.
+m 15s - v3: Añade la harina, el cacao, la levadura y la sal.
+f 35m 160: Hornea en un molde de 18 cm.
+w 1h: Deja enfriar y sirve con escamas de sal.
+
+## Bizcocho de aceite de oliva
+@ chefs postre 10p 1h20 337k 17/41/5 mf huevo,lacteos,gluten ~ Bizcocho de naranja de las pastelerías mediterráneas
+> 3 huevos | 200 g azúcar | 150 ml aceite de oliva virgen extra | 150 ml leche | 1 naranja | 250 g harina | 16 g levadura química
+m 4m 37 v4 mariposa: Bate los huevos con el azúcar hasta que blanqueen.
+m 20s - v3: Quita la mariposa y añade el aceite, la leche, la ralladura y el zumo de la naranja.
+m 15s - v3: Añade la harina y la levadura.
+f 40m 160: Hornea en un molde de 18 cm.
+w 20m: Deja templar.
+
+## Gazpacho de fresa
+@ chefs sopa 4p 2h15 203k 15/15/2 m sulfitos ~ Versión de primavera del gazpacho andaluz
+> 600 g tomates maduros | 300 g fresas | 1/2 pepino | 1/2 pimiento rojo | 1/4 de cebolleta | 1 diente de ajo pequeño | 60 g aceite de oliva | 1 cda vinagre de Jerez | 200 ml agua fría | albahaca | sal
+m 1m - v10: Tritura todo menos el aceite.
+m 30s - v5: Añade el aceite por la boca para que emulsione.
+w 2h: Enfría en la nevera.
+t 1m: Sirve con fresa en dados y albahaca.
+
+## Gazpacho verde
+@ chefs sopa 4p 2h15 238k 18/16/3 m - ~ Gazpacho sin tomate de la cocina moderna andaluza
+> 2 pepinos | 1 pimiento verde italiano | 1 aguacate | 100 g espinacas baby | 1 manzana verde | 1 diente de ajo | 1 lima | 50 g aceite de oliva | 1 cda vinagre de manzana | 300 ml agua fría | albahaca | menta | sal
+m 1m - v10: Tritura todo menos el aceite.
+m 30s - v5: Añade el aceite por la boca para que emulsione.
+w 2h: Enfría en la nevera.
+
+## Huevo a baja temperatura con setas
+@ chefs verdura 4p 1h05 270k 14/24/12 mfg huevo,lacteos,gluten ~ El huevo de textura sedosa de los restaurantes modernos
+> 4 huevos | 1,5 l agua | 400 g setas variadas | 1 chalota | 1 diente de ajo | 20 g mantequilla | 15 g aceite de oliva | tomillo | sal en escamas | 4 rebanadas de pan
+m 50m 65 v1 cestillo: Pon el agua y los huevos en el cestillo y cocina a 65 °C.
+t 3m: Corta las setas y la chalota; mézclalas con el aceite, el ajo picado, el tomillo y sal.
+f 10m 200: Ásalas removiendo a mitad; añade la mantequilla al final.
+g 3m max cerrada: Tuesta el pan.
+t 2m: Casca cada huevo sobre las setas; la clara queda sedosa y la yema líquida. Pon escamas de sal.
+
+## Pollo a baja temperatura
+@ chefs carne 4p 1h50 279k 13/0.5/40 mg lacteos ~ La pechuga más jugosa, con la técnica de los cocineros
+> 4 pechugas de pollo | 1,5 l agua | 4 bolsas de cierre zip | 2 dientes de ajo | tomillo | romero | 20 g aceite de oliva | sal | pimienta | 20 g mantequilla
+t 5m: Sala las pechugas y mételas en las bolsas con el aceite, el ajo y las hierbas; saca el aire sumergiéndolas en agua antes de cerrar.
+m 1h30 65 v1 cestillo: Pon el agua y las bolsas en el cestillo y cocina a 65 °C.
+g 3m max cerrada: Sécalas y márcalas en la plancha con la mantequilla.
+t 1m: Córtalas en lonchas y sirve.
+* A 65 °C durante este tiempo la pechuga queda segura y muy jugosa.
+
+## Salmón confitado
+@ chefs pescado 4p 50m 347k 25/0.5/30 m pescado ~ Salmón a baja temperatura, de textura casi cremosa
+> 4 lomos de salmón (600 g) | 1,5 l agua | 4 bolsas de cierre zip | 60 ml aceite de oliva | 1 limón | eneldo | sal en escamas
+t 5m: Sala los lomos y mételos en las bolsas con el aceite, la ralladura de limón y el eneldo; saca el aire.
+m 35m 50 v1 cestillo: Pon el agua y las bolsas en el cestillo y cocina a 50 °C.
+t 2m: Sirve con escamas de sal y un hilo del aceite de la bolsa.
+* A 50 °C el anisakis no muere: usa salmón congelado antes al menos 5 días a -20 °C.

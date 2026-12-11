@@ -1,0 +1,418 @@
+## Jambalaya
+@ inter arroz 4p 50m 561k 21/57/36 m marisco,apio
+> 250 g arroz largo | 300 g contramuslos de pollo en dados | 150 g salchicha ahumada | 200 g gambas peladas | 1 cebolla | 1 pimiento verde | 2 ramas de apio | 2 dientes de ajo | 400 g tomate triturado | 500 ml caldo de pollo | 1 cdta pimentón | 1/2 cdta cayena | 1 cdta tomillo | 20 g aceite de girasol
+m 5s - v5: Pica cebolla, pimiento, apio y ajo.
+m 6m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mariposa: Añade el pollo, la salchicha en rodajas y las especias.
+m 18m 100 v1 mariposa: Añade el arroz, el tomate y el caldo.
+m 4m 100 v1 mariposa: Añade las gambas.
+w 5m: Deja reposar tapado.
+
+## Gumbo
+@ inter sopa 4p 1h30 405k 25/16/29 m gluten,apio,marisco
+> 40 g harina | 40 g aceite de girasol | 1 cebolla | 1 pimiento verde | 2 ramas de apio | 2 dientes de ajo | 300 g contramuslos de pollo en dados | 150 g salchicha ahumada | 150 g quingombó (okra) | 800 ml caldo de pollo | 1 cdta pimentón | 1/2 cdta cayena | 1 cdta tomillo | 1 hoja de laurel | 150 g gambas peladas | 2 cebolletas
+m 25m 120 v2: Tuesta la harina con el aceite, sin cubilete, hasta que tenga color de chocolate con leche.
+m 5s - v5: Añade cebolla, pimiento, apio y ajo y pica.
+m 6m 110 v1: Sofríe.
+m 40m 100 v1 mariposa: Añade el caldo, el pollo, la salchicha en rodajas, el quingombó en rodajas y las especias.
+m 5m 95 v1 mariposa: Añade las gambas.
+t 1m: Sirve con cebolleta picada y, si quieres, arroz blanco.
+* El roux oscuro es el secreto: tenle paciencia.
+
+## Pulled pork
+@ inter carne 8p 7h 481k 21/40/33 mf gluten,mostaza,sulfitos
+> 1,2 kg paletilla de cerdo deshuesada en 4 trozos | 1 cda pimentón ahumado | 1 cda azúcar moreno | 1 cdta ajo en polvo | 1 cdta comino | sal | 1 cebolla | 200 ml agua | 150 g salsa barbacoa | 2 cdas vinagre de manzana | 8 panecillos de hamburguesa | col en tiras finas
+t 5m: Frota la carne con pimentón, azúcar, ajo, comino y sal.
+w 4h: Déjala en la nevera, mejor toda la noche.
+m 2h30 100 v1 mariposa: Cuece la carne con la cebolla en trozos y el agua.
+t 5m: Saca la carne, desmenúzala con dos tenedores y mézclala con la salsa barbacoa, el vinagre y un poco del jugo.
+f 8m 200: Tuesta la carne extendida en un molde para que tenga puntas crujientes.
+t 3m: Sirve en los panecillos con la col.
+
+## Costillas BBQ americanas
+@ inter carne 4p 1h45 507k 35/18/30 mf mostaza,sulfitos
+> 1,2 kg costillas de cerdo en tiras de 3 o 4 huesos | 1 cda pimentón ahumado | 1 cda azúcar moreno | 1 cdta ajo en polvo | 1 cdta mostaza en polvo | sal | 1 l agua | 150 g salsa barbacoa
+t 5m: Frota las costillas con las especias, el azúcar y la sal.
+m 1h 120 v1 vaporera: Pon el agua y cuece las costillas al vapor.
+t 2m: Píntalas con la salsa barbacoa.
+f 20m 190: Ásalas en tandas, pintando otra vez a mitad, hasta que la salsa caramelice.
+* El vapor las deja tiernas y la freidora les da el toque de parrilla.
+
+## Cornbread
+@ inter masa 8p 45m 228k 8/33/6 mf gluten,lacteos,huevo
+> 150 g harina de maíz fina | 120 g harina de trigo | 50 g azúcar | 1 cdta levadura química | 1/2 cdta bicarbonato | sal | 250 ml suero de leche | 2 huevos | 60 g mantequilla
+m 1m 60 v2: Funde la mantequilla.
+m 20s - v4: Añade el suero, los huevos y el azúcar y mezcla.
+m 15s - v3: Añade las harinas, la levadura, el bicarbonato y la sal y mezcla lo justo.
+f 25m 165: Hornea en un molde de 18 cm hasta que al pinchar salga limpio.
+w 10m: Deja templar.
+
+## Pancakes de arándanos
+@ inter postre 4p 35m 366k 10/60/9 mf gluten,lacteos,huevo
+> 200 g harina | 2 cdas azúcar | 2 cdtas levadura química | 1 pizca de sal | 250 ml leche | 1 huevo | 30 g mantequilla | 125 g arándanos | sirope de arce
+m 1m 60 v2: Funde la mantequilla.
+m 20s - v4: Añade leche, huevo, harina, azúcar, levadura y sal y mezcla.
+w 5m: Deja reposar.
+t 1m: Añade los arándanos a mano.
+f 16m 180: Hazlos en moldes pequeños engrasados, en tandas de 4, unos 8 minutos cada tanda.
+t 1m: Sirve con sirope de arce.
+* La plancha tiene rayas: por eso se hacen en moldes en la freidora.
+
+## Cheesecake de Nueva York
+@ inter postre 8p 8h 523k 39/35/8 mf gluten,lacteos,huevo
+> 120 g galletas digestive | 50 g mantequilla | 600 g queso crema | 150 g azúcar | 3 huevos | 150 g nata agria | 20 g harina | 1 cdta vainilla | 1 limón
+m 10s - v7: Tritura las galletas.
+m 2m 60 v2: Añade la mantequilla y mezcla hasta que se funda.
+t 3m: Cubre la base de un molde de 18 cm apretando bien.
+m 40s - v4: Lava la jarra y mezcla queso crema, azúcar, harina, vainilla y ralladura de limón.
+m 30s - v3: Añade los huevos y la nata agria y mezcla lo justo.
+f 40m 140: Hornea; tapa con papel de aluminio si se dora demasiado.
+w 1h: Déjala dentro de la freidora apagada.
+w 6h: Enfría en la nevera.
+
+## Key lime pie
+@ inter postre 8p 4h45 413k 25/41/6 mf gluten,lacteos,huevo
+> 150 g galletas digestive | 60 g mantequilla | 400 g leche condensada | 4 yemas | 120 ml zumo de lima | ralladura de 2 limas | 200 ml nata para montar
+m 10s - v7: Tritura las galletas.
+m 2m 60 v2: Añade la mantequilla y mezcla hasta que se funda.
+t 3m: Forra un molde de 18 cm apretando bien.
+f 8m 170: Hornea la base.
+m 30s - v4: Lava la jarra y mezcla leche condensada, yemas, zumo y ralladura.
+t 1m: Viértelo sobre la base.
+f 15m 150: Hornea hasta que cuaje con un ligero temblor en el centro.
+w 4h: Enfría en la nevera.
+m 2m - v4 mariposa: Lava y enfría la jarra y monta la nata para decorar.
+
+## Pastel de calabaza americano
+@ inter postre 8p 5h 287k 11/41/6 mf gluten,lacteos,huevo
+> 1 lámina de masa quebrada | 600 g calabaza | 600 ml agua | 150 g azúcar moreno | 2 huevos | 200 ml leche evaporada | 1 cdta canela | 1/2 cdta jengibre molido | 1/4 cdta nuez moscada | 1 pizca de clavo molido | sal
+m 25m 120 v1 vaporera: Pon el agua y cuece la calabaza en trozos en la vaporera.
+m 30s - v7: Vacía la jarra y tritura la calabaza escurrida con el azúcar y las especias.
+m 20s - v4: Añade los huevos, la leche evaporada y sal.
+t 5m: Forra un molde de 18 cm con la masa y pínchala.
+f 10m 170: Hornea la base sola con garbanzos secos encima como peso.
+t 1m: Quita el peso y vierte el relleno.
+f 35m 155: Hornea hasta que cuaje con un ligero temblor en el centro.
+w 3h: Deja enfriar.
+
+## Biscuits and gravy
+@ inter carne 4p 45m 635k 35/59/21 mf gluten,lacteos
+> 250 g harina | 2 cdtas levadura química | 1/2 cdta bicarbonato | sal | 70 g mantequilla fría | 180 ml suero de leche | 250 g carne de salchicha fresca de cerdo | 25 g harina para la salsa | 400 ml leche | pimienta negra
+m 15s - v5: Mezcla harina, levadura, bicarbonato, sal y la mantequilla en dados hasta tener textura de arena.
+m 10s - v3: Añade el suero y mezcla lo justo.
+t 5m: Estira a 2 cm, dobla dos veces y corta 8 círculos.
+f 14m 180: Hornea hasta que doren.
+m 6m 120 v1 mariposa: Lava la jarra y dora la carne de salchicha desmenuzada.
+m 2m 100 v1 mariposa: Añade la harina.
+m 6m 90 v2 mariposa: Añade la leche y mucha pimienta y cuece hasta que espese.
+t 1m: Abre los biscuits y cúbrelos con la salsa.
+
+## Sopa de pollo con fideos americana
+@ inter sopa 4p 45m 290k 10/25/25 m gluten,huevo,apio
+> 400 g contramuslos de pollo | 1 cebolla | 2 zanahorias | 2 ramas de apio | 1 diente de ajo | 1 l caldo de pollo | 1 hoja de laurel | tomillo | 100 g fideos de huevo anchos | perejil | 15 g aceite de oliva | sal
+m 5s - v5: Pica cebolla, zanahoria, apio y ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 20m 100 v1: Añade el caldo, el pollo entero, el laurel y el tomillo.
+t 3m: Saca el pollo y desmenúzalo.
+m 8m 100 v1 mariposa: Añade los fideos y el pollo.
+t 1m: Sirve con perejil.
+
+## Bobotie
+@ inter carne 6p 1h20 363k 23/15/24 mf gluten,lacteos,huevo,frutos_secos
+> 600 g carne picada de ternera | 1 cebolla | 2 dientes de ajo | 1 rebanada de pan | 250 ml leche | 1 cda curri en polvo | 1 cdta cúrcuma | 40 g chutney de mango | 30 g pasas | 20 g almendras | 1 cda zumo de limón | 3 huevos | 3 hojas de laurel | 15 g aceite de girasol | sal
+t 2m: Remoja el pan en la leche.
+m 5s - v5: Pica cebolla y ajo.
+m 6m 120 v1: Sofríe con el aceite, el curri y la cúrcuma.
+m 8m 110 v1 mariposa: Añade la carne.
+m 3m 100 v1 mariposa: Añade el pan escurrido (guarda la leche), el chutney, las pasas, las almendras picadas, el limón y sal.
+t 3m: Pásalo a un molde de 18 cm y aplana.
+m 20s - v4: Lava la jarra y bate los huevos con la leche reservada.
+t 1m: Viértelo por encima y pon las hojas de laurel.
+f 30m 160: Hornea hasta que la capa de huevo cuaje y dore.
+
+## Pollo yassa
+@ inter carne 4p 4h 484k 28/20/38 mg mostaza,sulfitos
+> 8 contramuslos de pollo | 4 cebollas grandes | 3 limones | 2 dientes de ajo | 1 cda mostaza de Dijon | 1 chile | 2 hojas de laurel | 30 g aceite de girasol | 200 ml caldo de pollo | sal | pimienta | 60 g aceitunas verdes
+t 8m: Corta las cebollas en juliana.
+t 2m: Mezcla el pollo y la cebolla con el zumo de limón, el ajo machacado, la mostaza, el chile, sal y pimienta.
+w 3h: Marina en la nevera.
+g 10m max cerrada: Escurre el pollo y márcalo a la plancha en tandas.
+m 15m 120 v1 mariposa: Sofríe la cebolla escurrida con el aceite hasta que esté blanda y dorada.
+m 20m 100 v1 mariposa: Añade la marinada, el caldo, el laurel, el pollo y las aceitunas.
+* Se sirve con arroz blanco.
+
+## Mafé de ternera
+@ inter carne 4p 1h45 516k 28/26/40 m cacahuete
+> 600 g ternera para guisar en dados | 1 cebolla | 2 dientes de ajo | 1 trozo de jengibre | 1 chile | 2 cdas tomate concentrado | 2 tomates | 100 g crema de cacahuete | 2 zanahorias | 1 boniato | 600 ml agua | 20 g aceite de girasol | sal
+m 5s - v5: Pica cebolla, ajo, jengibre y chile.
+m 6m 120 v1: Sofríe con el aceite.
+m 5m 120 v1 mariposa: Añade la carne y el tomate concentrado.
+m 1h 100 v1 mariposa: Añade los tomates troceados, el agua, sal y la crema de cacahuete disuelta en un poco de agua.
+m 25m 100 v1 mariposa: Añade la zanahoria y el boniato en trozos.
+
+## Jollof rice
+@ inter arroz 4p 1h 415k 11/72/7 m -
+> 300 g arroz largo vaporizado | 2 pimientos rojos | 3 tomates | 1/2 cebolla | 1 chile habanero (opcional) | 2 dientes de ajo | 1 trozo de jengibre | 2 cdas tomate concentrado | 1 cdta curri en polvo | 1 cdta tomillo | 2 hojas de laurel | 500 ml caldo de pollo | 40 g aceite de girasol | sal
+m 30s - v8: Tritura pimientos, tomates, cebolla, chile, ajo y jengibre.
+m 15m 110 v2: Añade el aceite, el tomate concentrado, el curri, el tomillo y el laurel y cuece sin cubilete hasta que reduzca.
+m 20m 100 v1 mariposa: Añade el arroz lavado, el caldo y sal.
+w 10m: Deja reposar tapado para que termine de secarse.
+* En Nigeria, la capa tostada del fondo es la parte más buscada.
+
+## Bunny chow
+@ inter carne 4p 1h15 600k 20/70/35 m gluten
+> 500 g contramuslos de pollo en dados | 1 cebolla | 2 dientes de ajo | 1 trozo de jengibre | 2 tomates | 2 patatas | 2 cdas curri en polvo | 1 cdta garam masala | 1 rama de canela | 4 vainas de cardamomo | 300 ml agua | 30 g aceite de girasol | 4 panecillos grandes | cilantro | sal
+m 5s - v5: Pica cebolla, ajo y jengibre.
+m 6m 120 v1: Sofríe con el aceite, la canela y el cardamomo.
+m 2m 110 v1: Añade el curri, el garam masala y los tomates troceados.
+m 20m 100 v1 mariposa: Añade el pollo, el agua y sal.
+m 20m 100 v1 mariposa: Añade la patata en dados hasta que esté tierna.
+t 5m: Vacía los panecillos por arriba dejando una pared gruesa, rellénalos con el curri y tápalos con la miga.
+* Viene de Durban (Sudáfrica): se come con las manos.
+
+## Injera con lentejas rojas
+@ inter legumbre 4p 2d 524k 12/81/23 mo lacteos
+> 200 g harina de teff | 350 ml agua templada | 1/4 cdta levadura seca de panadería | sal | 250 g lentejas rojas | 2 cebollas | 3 dientes de ajo | 1 trozo de jengibre | 2 cdas berbere (o pimentón picante con especias) | 2 cdas tomate concentrado | 40 g mantequilla clarificada | 700 ml agua | aceite
+m 20s - v4: Mezcla la harina de teff, el agua templada y la levadura.
+w 2d: Deja fermentar tapado a temperatura ambiente hasta que huela ácido y tenga burbujas.
+m 5s - v5: Lava la jarra y pica cebollas, ajo y jengibre.
+m 12m 120 v1: Sofríe con la mantequilla hasta que esté muy blando; añade el berbere y el tomate el último minuto.
+m 25m 100 v1 mariposa: Añade las lentejas lavadas, el agua y sal hasta que se deshagan.
+t 1m: Añade sal a la masa de injera.
+o 8m P100: Haz las injeras de una en una: extiende un cucharón fino en un plato llano engrasado, tápalo y calienta 1 o 2 minutos hasta que salgan agujeros.
+* La injera auténtica se hace en una plancha lisa; esta versión de micro queda más blanda pero sirve.
+
+## Pastel de Pavlova
+@ inter postre 6p 2h45 303k 15/39/3 mf huevo,lacteos
+> 4 claras | 200 g azúcar | 1 cdta maicena | 1 cdta vinagre blanco | 1 cdta vainilla | 250 ml nata para montar | 300 g fruta variada (fresas, kiwi, maracuyá)
+m 6m - v4 mariposa: Monta las claras y añade el azúcar poco a poco por la boca hasta tener un merengue brillante.
+m 10s - v2 mariposa: Añade la maicena, el vinagre y la vainilla.
+t 5m: Forma un disco de 16 cm sobre papel, con el centro un poco hundido.
+f 1h 110: Hornea a baja temperatura.
+w 1h: Déjalo enfriar dentro de la freidora apagada.
+m 2m - v4 mariposa: Lava y enfría la jarra y monta la nata.
+t 5m: Rellena con la nata y la fruta justo antes de servir.
+
+## Lamingtons
+@ inter postre 12p 2h 286k 14/36/4 mf gluten,lacteos,huevo
+> 3 huevos | 120 g azúcar | 120 g harina | 1 cdta levadura química | 40 g mantequilla | 60 ml leche | 200 g azúcar glas | 30 g cacao puro | 20 g mantequilla para la cobertura | 80 ml leche para la cobertura | 150 g coco rallado
+m 1m 50 v2: Funde 40 g de mantequilla con 60 ml de leche; reserva.
+m 6m 37 v4 mariposa: Bate huevos y azúcar hasta que blanqueen.
+m 20s - v2: Quita la mariposa y añade harina, levadura y la mantequilla con leche, con cuidado.
+f 28m 160: Hornea en un molde cuadrado de 18 cm.
+w 30m: Deja enfriar y corta 12 cubos.
+m 3m 60 v3: Lava la jarra y calienta azúcar glas, cacao, mantequilla y leche hasta tener una salsa lisa.
+t 15m: Pasa cada cubo por la salsa y después por el coco.
+w 30m: Deja que cuaje.
+
+## Poke de salmón
+@ inter pescado 4p 40m 534k 22/56/28 m pescado,soja,gluten,sesamo
+> 250 g arroz para sushi | 1 l agua | 2 cdas vinagre de arroz | 1 cda azúcar | sal | 400 g salmón fresco | 3 cdas salsa de soja | 1 cdta aceite de sésamo | 1 aguacate | 1 pepino | 100 g edamame | 2 cebolletas | 1 cda sésamo | 1 lámina de alga nori
+m 8m 100 v1: Hierve el agua.
+m 14m 100 v4 cestillo: Cuece el arroz lavado en el cestillo y escúrrelo.
+t 2m: Mezcla el arroz caliente con vinagre, azúcar y sal y deja templar.
+t 10m: Corta el salmón en dados y mézclalo con soja, aceite de sésamo y cebolleta.
+t 5m: Monta los boles con arroz, salmón, aguacate, pepino, edamame, sésamo y nori en tiras.
+* Usa salmón congelado antes al menos 5 días a -20 °C, por el anisakis.
+
+## Laksa de pollo
+@ inter sopa 4p 45m 581k 29/47/33 m pescado,marisco,huevo,soja
+> 3 cdas pasta de laksa (o pasta de curri rojo) | 400 ml leche de coco | 600 ml caldo de pollo | 400 g pechuga de pollo en tiras | 200 g fideos de arroz | 150 g brotes de soja | 2 huevos | 500 ml agua | 1 lima | cilantro | menta | 1 cda salsa de pescado | 1 cdta azúcar | 15 g aceite de girasol
+m 12m 120 v1 vaporera: Pon el agua y cuece los huevos en la vaporera; vacía la jarra.
+t 3m: Remoja los fideos en agua muy caliente 10 minutos y escúrrelos.
+m 4m 110 v1: Sofríe la pasta de laksa con el aceite.
+m 10m 100 v1: Añade leche de coco, caldo, salsa de pescado y azúcar.
+m 8m 95 v1 mariposa: Añade el pollo en tiras.
+t 3m: Reparte fideos y brotes en boles, vierte la sopa y pon medio huevo, lima y hierbas.
+* Muchas pastas de laksa llevan gamba seca: revisa la etiqueta.
+
+## Nasi goreng
+@ inter arroz 4p 30m 454k 14/50/32 mf soja,gluten,marisco,huevo
+> 600 g arroz cocido frío | 250 g pollo en dados | 150 g gambas peladas | 2 chalotas | 2 dientes de ajo | 1 chile rojo | 1 cdta pasta de gambas (opcional) | 3 cdas kecap manis (soja dulce) | 1 cda salsa de soja | 4 huevos | 30 g aceite de girasol | pepino | tomate | cebolla frita
+m 10s - v6: Tritura chalotas, ajo, chile y pasta de gambas con una cucharada de aceite.
+m 5m 120 v1: Sofríe la pasta con otra cucharada de aceite.
+m 6m 120 v1 mariposa: Añade el pollo y las gambas.
+m 5m 120 v1 mariposa: Añade el arroz, el kecap manis y la soja.
+f 6m 180: Haz los huevos en un molde con el resto del aceite, con la yema jugosa.
+t 2m: Sirve el arroz con un huevo encima, pepino, tomate y cebolla frita.
+
+## Rendang de ternera
+@ inter carne 4p 3h 532k 36/12/40 mf -
+> 700 g morcillo o aguja de ternera en dados | 400 ml leche de coco | 4 chalotas | 4 dientes de ajo | 1 trozo de jengibre | 1 trozo de galanga (o más jengibre) | 2 tallos de hierba limón | 4 chiles rojos secos | 1 cdta cúrcuma | 1 cdta cilantro molido | 2 hojas de lima kaffir | 1 rama de canela | 40 g coco rallado | 1 cda azúcar moreno | sal
+m 30s - v8: Tritura chalotas, ajo, jengibre, galanga, hierba limón, chiles y especias con un poco de la leche de coco.
+f 5m 160: Tuesta el coco rallado en un molde, removiendo a mitad.
+m 5m 120 v1: Sofríe la pasta.
+m 2h 100 v1 mariposa: Añade la carne, el resto de la leche de coco, la canela, las hojas de lima y sal.
+m 30m 110 v1 mariposa: Añade el coco tostado y el azúcar y cuece sin cubilete hasta que la salsa se seque y se pegue a la carne.
+* El rendang de verdad es casi seco: no lo saques antes de tiempo.
+
+## Satay de pollo
+@ inter carne 4p 2h40 517k 37/12/34 mg soja,gluten,cacahuete
+> 600 g contramuslos de pollo en tiras | 2 cdas salsa de soja | 1 cdta cúrcuma | 1 cdta cilantro molido | 1 cdta comino | 1 cda azúcar moreno | 1 diente de ajo | 1 tallo de hierba limón | 15 g aceite de girasol | 100 g crema de cacahuete | 200 ml leche de coco | 1 cda salsa de soja para la salsa | 1 cda zumo de lima | 1 cdta azúcar | 1 chile | brochetas
+m 10s - v7: Tritura ajo, hierba limón, soja, especias, azúcar y aceite.
+w 2h: Marina el pollo.
+t 8m: Ensártalo en brochetas.
+g 10m 200 cerrada: Haz las brochetas en dos tandas.
+m 5m 90 v3: Lava la jarra y cuece la crema de cacahuete, la leche de coco, la soja, la lima, el azúcar y el chile picado hasta tener una salsa lisa.
+
+## Adobo filipino
+@ inter carne 4p 1h20 392k 24/6/38 mf soja,gluten
+> 8 contramuslos de pollo | 120 ml vinagre de caña o de manzana | 80 ml salsa de soja | 6 dientes de ajo | 3 hojas de laurel | 1 cdta pimienta negra en grano | 1 cda azúcar moreno | 150 ml agua | 15 g aceite de girasol
+t 2m: Mezcla el pollo con el vinagre, la soja, el ajo machacado, el laurel y la pimienta.
+w 30m: Deja marinar.
+m 30m 100 v1 mariposa: Cuece el pollo con la marinada, el agua y el azúcar.
+f 10m 200: Saca el pollo, píntalo con el aceite y dóralo.
+m 8m 110 v1: Mientras, reduce la salsa sin cubilete.
+t 1m: Sirve el pollo con la salsa por encima.
+
+## Sinigang
+@ inter sopa 4p 1h20 276k 16/16/17 m pescado
+> 500 g costilla de cerdo en trozos | 2 tomates | 1 cebolla | 200 g rábano blanco (daikon) | 150 g judías verdes | 1 berenjena pequeña | 100 g espinacas | 2 chiles verdes | 40 g pasta de tamarindo | 2 cdas salsa de pescado | 800 ml agua
+m 50m 100 v1 mariposa: Cuece la costilla con el agua, los tomates y la cebolla en cuartos; quita la espuma al principio.
+m 10m 100 v1 mariposa: Añade el rábano en rodajas, el tamarindo y la salsa de pescado.
+m 8m 100 v1 mariposa: Añade las judías, la berenjena en trozos y los chiles.
+m 2m 100 v1 mariposa: Añade las espinacas.
+* Tiene que quedar bien ácida: ajusta con más tamarindo.
+
+## Pollo tandoori
+@ inter carne 4p 4h40 328k 16/6/40 mfo lacteos
+> 8 muslos de pollo sin piel | 200 g yogur natural | 1 limón | 3 dientes de ajo | 1 trozo de jengibre | 1 cda pimentón | 1 cdta comino | 1 cdta cilantro molido | 1 cdta garam masala | 1/2 cdta cúrcuma | 1/2 cdta cayena | sal | 15 g aceite de girasol | 1 cebolla roja | 1 lima
+m 15s - v6: Tritura ajo, jengibre, yogur, zumo de limón, especias, sal y aceite.
+w 4h: Haz unos cortes al pollo y marínalo en la nevera, mejor toda la noche.
+f 25m 200: Cocínalo en tandas, girando a mitad.
+o 4m G: Pásalo por el grill para que se tuesten los bordes.
+t 2m: Sirve con cebolla roja en aros y lima.
+
+## Khachapuri
+@ inter masa 4p 2h 690k 38/59/28 mf gluten,lacteos,huevo
+> 300 g harina | 170 ml leche | 5 g levadura seca de panadería | 1 cdta azúcar | 1 cdta sal | 15 g aceite de oliva | 200 g mozzarella | 150 g queso feta | 4 yemas | 40 g mantequilla
+m 2m 37 v2: Templa la leche con el azúcar y la levadura.
+m 3m - v3 mambomix: Añade harina, sal y aceite y amasa.
+w 1h: Deja levar tapada.
+m 5s - v5: Lava la jarra y desmenuza los quesos.
+t 10m: Divide en 4, estira óvalos, enrolla los bordes para formar barcas y rellena con el queso.
+f 28m 190: Hornea en tandas de 2, unos 14 minutos.
+t 2m: Al sacarlas, pon una yema y un trozo de mantequilla en cada una y mezcla en la mesa.
+
+## Plov uzbeko
+@ inter arroz 6p 1h30 459k 19/53/19 m -
+> 500 g paletilla de cordero en dados | 300 g arroz largo | 2 cebollas | 3 zanahorias | 1 cabeza de ajos entera | 1 cdta comino | 1 cdta cilantro molido | 30 g pasas | 40 g aceite de girasol | 600 ml agua | sal
+t 5m: Corta la cebolla en juliana y la zanahoria en bastones finos.
+m 8m 120 v1 mariposa: Dora el cordero con el aceite.
+m 8m 120 v1 mariposa: Añade la cebolla y la zanahoria.
+m 25m 100 v1 mariposa: Añade comino, cilantro, pasas, 300 ml de agua y sal.
+m 20m 100 v1 mariposa: Añade el arroz lavado, el resto del agua y la cabeza de ajos.
+w 10m: Deja reposar tapado.
+
+## Manti
+@ inter masa 4p 1h40 560k 24/62/24 mo gluten,huevo,lacteos
+> 300 g harina | 1 huevo | 110 ml agua | sal | 250 g carne picada de cordero o ternera | 1 cebolla pequeña | perejil | 400 g yogur natural | 1 diente de ajo | 40 g mantequilla | 1 cdta pimentón picante | menta seca | 1,5 l agua para cocer
+m 2m - v3 mambomix: Amasa harina, huevo, agua y sal; reserva tapada.
+w 20m: Deja reposar.
+m 20s - v4: Lava la jarra, pica la cebolla y el perejil y mezcla con la carne y sal.
+t 30m: Estira la masa muy fina, corta cuadrados de 3 cm, pon un poco de relleno y cierra en saquito.
+m 10m 100 v1: Lava la jarra y hierve el agua con sal.
+m 8m 100 v0 cestillo: Cuece los manti en el cestillo en dos tandas.
+t 2m: Mezcla el yogur con el ajo machacado, extiéndelo en los platos y pon los manti encima.
+o 1m P100: Funde la mantequilla con el pimentón y la menta en un cuenco y riega por encima.
+
+## Pasta e fagioli
+@ inter legumbre 4p 40m 370k 10/53/17 m gluten,apio,lacteos
+> 400 g alubias borlotti cocidas | 150 g pasta corta (ditalini) | 1 cebolla | 1 zanahoria | 1 rama de apio | 2 dientes de ajo | 200 g tomate triturado | 1 rama de romero | 800 ml caldo de verduras | 30 g aceite de oliva | 30 g parmesano | sal | guindilla
+m 5s - v5: Pica cebolla, zanahoria, apio y ajo.
+m 6m 120 v1: Sofríe con el aceite.
+m 10m 100 v1 mariposa: Añade el tomate, el romero, la mitad de las alubias, el caldo y sal.
+m 10s - v5: Quita el romero y tritura un poco para que espese.
+m 12m 100 v1 mariposa: Añade la pasta y el resto de alubias.
+t 1m: Sirve con parmesano, guindilla y un hilo de aceite.
+
+## Pollo piri piri
+@ inter carne 4p 2h40 400k 28/3/34 mf sulfitos
+> 8 contramuslos de pollo | 4 chiles rojos | 4 dientes de ajo | 1 limón | 1 cdta pimentón | 1 cdta orégano | 2 cdas vinagre de vino | 40 g aceite de oliva | sal
+m 20s - v8: Tritura chiles, ajo, zumo de limón, pimentón, orégano, vinagre, aceite y sal.
+w 2h: Marina el pollo, guardando un poco de salsa aparte.
+f 25m 190 pollo: Cocina en tandas, girando a mitad.
+t 1m: Pinta con la salsa reservada.
+
+## Ćevapi
+@ inter carne 4p 1h30 590k 34/40/31 mg gluten,lacteos
+> 300 g carne picada de ternera | 200 g carne picada de cordero | 2 dientes de ajo | 1 cdta pimentón | 1 pizca de bicarbonato | sal | pimienta | 50 ml agua con gas | 4 panes de pita | 1 cebolla | 150 g ajvar (crema de pimiento) | 100 g queso crema
+m 5s - v7: Pica el ajo.
+m 30s - v3 mambomix: Añade las carnes, pimentón, sal, pimienta, bicarbonato y el agua con gas y mezcla.
+w 1h: Deja reposar en la nevera.
+t 8m: Forma 20 cilindros del tamaño de un dedo.
+g 8m 200 cerrada: Hazlos en dos tandas.
+g 2m 200 cerrada: Calienta los panes.
+t 2m: Sirve en el pan con cebolla picada, ajvar y queso crema.
+
+## Saag aloo
+@ inter verdura 4p 40m 208k 8/28/6 m -
+> 500 g patatas | 400 g espinacas | 1 cebolla | 2 dientes de ajo | 1 trozo de jengibre | 1 chile verde | 1 cdta comino en grano | 1 cdta cúrcuma | 1 cdta garam masala | 1 tomate | 30 g aceite de girasol | 100 ml agua | sal
+m 5s - v5: Pica cebolla, ajo, jengibre y chile.
+m 6m 120 v1: Sofríe con el aceite y el comino.
+m 1m 110 v1: Añade la cúrcuma, el garam masala y el tomate troceado.
+m 15m 100 v1 mariposa: Añade la patata en dados, el agua y sal.
+m 5m 100 v1 mariposa: Añade las espinacas en dos veces.
+
+## Kotopoulo lemonato
+@ inter carne 4p 1h 574k 30/36/40 mf mostaza,sulfitos
+> 8 contramuslos de pollo | 800 g patatas en gajos | 2 limones | 4 dientes de ajo | 1 cda orégano | 40 g aceite de oliva | 150 ml caldo de pollo | 1 cdta mostaza | sal
+m 10s - v6: Tritura ajo, zumo de limón, orégano, mostaza, aceite y sal.
+t 3m: Mezcla el pollo y las patatas con la salsa.
+f 40m 190: Ásalo en dos tandas de 20 minutos, removiendo a mitad.
+m 3m 100 v2: Calienta el caldo con lo que quede de la salsa.
+t 1m: Riega el pollo y las patatas con el caldo de limón.
+
+## Fasolada
+@ inter legumbre 4p 40m 334k 14/38/14 m apio
+> 600 g alubias blancas cocidas | 1 cebolla | 2 zanahorias | 2 ramas de apio | 2 dientes de ajo | 200 g tomate triturado | 1 cda tomate concentrado | 600 ml agua | 50 g aceite de oliva | 1 hoja de laurel | perejil | sal
+m 5s - v5: Pica cebolla, zanahoria, apio y ajo.
+m 6m 120 v1: Sofríe con la mitad del aceite.
+m 25m 100 v1 mariposa: Añade las alubias, el tomate, el concentrado, el agua, el laurel y sal.
+t 1m: Sirve con perejil y el resto del aceite en crudo.
+
+## Pastitsio
+@ inter carne 6p 1h50 594k 30/51/30 mo gluten,lacteos,huevo
+> 300 g macarrones | 1,5 l agua | 500 g carne picada de ternera | 1 cebolla | 2 dientes de ajo | 200 g tomate triturado | 1 cdta canela | 1/2 cdta clavo molido | 15 g aceite de oliva | 50 g mantequilla | 50 g harina | 600 ml leche | 1 huevo | 60 g queso rallado | nuez moscada | sal
+m 10m 100 v1: Hierve el agua con sal.
+m 10m 100 v0 cestillo: Cuece la pasta en el cestillo y escúrrela.
+m 5s - v5: Vacía la jarra y pica cebolla y ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mariposa: Añade la carne.
+m 10m 100 v1 mariposa: Añade el tomate, la canela, el clavo y sal; reserva.
+m 8m 90 v4: Lava la jarra y haz la bechamel con mantequilla, harina, leche y nuez moscada.
+m 10s - v3: Deja templar 5 minutos y añade el huevo y la mitad del queso.
+t 8m: En una fuente apta para micro, pon la pasta, la carne y la bechamel; termina con el resto del queso.
+o 20m C-2: Hornea hasta que dore.
+w 10m: Deja reposar antes de cortar.
+
+## Bigos
+@ inter carne 6p 2h15 326k 22/15/17 m sulfitos
+> 500 g chucrut escurrido | 300 g col | 300 g paleta de cerdo en dados | 200 g kielbasa (salchicha ahumada) | 100 g panceta ahumada | 1 cebolla | 20 g setas secas | 6 ciruelas pasas | 1 hoja de laurel | 4 bayas de enebro | 1 cda tomate concentrado | 150 ml vino tinto | 200 ml agua templada
+t 1m: Remoja las setas en el agua templada.
+m 5s - v5: Pica la cebolla.
+m 8m 120 v1: Sofríela con la panceta en dados.
+m 6m 120 v1 mariposa: Añade el cerdo.
+m 2m 120 v1 mariposa: Añade el vino.
+m 1h30 100 v1 mariposa: Añade el chucrut, la col en tiras, la kielbasa en rodajas, las setas con su agua, las ciruelas, el laurel, el enebro y el tomate.
+* Está aún mejor al día siguiente: en Polonia se recalienta varios días.
+
+## Erwtensoep
+@ inter sopa 4p 1h40 420k 20/36/24 m apio
+> 200 g guisantes partidos secos | 800 ml agua | 150 g costilla de cerdo ahumada | 1 salchicha ahumada (150 g) | 1 puerro | 1 zanahoria | 100 g apio nabo | sal
+m 5s - v5: Pica el puerro, la zanahoria y el apio nabo.
+m 1h 100 v1 mariposa: Añade los guisantes lavados, el agua y la costilla.
+m 20m 100 v1 mariposa: Añade la salchicha entera.
+t 3m: Saca la costilla y la salchicha; deshuesa y corta en trozos.
+m 20s - v5: Tritura un poco para que quede espesa.
+m 3m 90 v1 mariposa: Devuelve la carne y la salchicha en rodajas.
+* En Holanda dicen que debe quedar tan espesa que la cuchara se sostenga de pie.
+
+## Chili sin carne
+@ inter legumbre 4p 50m 382k 14/49/15 m -
+> 400 g alubias rojas cocidas | 200 g alubias negras cocidas | 150 g maíz dulce | 1 cebolla | 1 pimiento rojo | 1 pimiento verde | 2 dientes de ajo | 1 chile | 400 g tomate triturado | 1 cda comino | 1 cda pimentón ahumado | 1 cdta orégano | 1 cdta cacao puro | 200 ml caldo de verduras | 30 g aceite de oliva | sal | 1 aguacate | cilantro | 1 lima
+m 5s - v5: Pica cebolla, pimientos, ajo y chile.
+m 8m 120 v1: Sofríe con el aceite.
+m 1m 110 v1: Añade el comino, el pimentón, el orégano y el cacao.
+m 25m 100 v1 mariposa: Añade el tomate, las alubias, el maíz, el caldo y sal.
+t 2m: Sirve con aguacate, cilantro y lima.

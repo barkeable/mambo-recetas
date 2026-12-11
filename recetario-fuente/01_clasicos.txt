@@ -1,0 +1,215 @@
+## Crema de calabacín
+@ clasicos sopa 4p 30m 165k 9/16/4 m lacteos
+> 700 g calabacín | 1 cebolla | 1 patata | 30 g aceite de oliva | 400 ml caldo de verduras | 2 quesitos | sal | pimienta
+t 5m: Trocea el calabacín y la patata; pela la cebolla.
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe la cebolla con el aceite.
+m 20m 100 v1: Añade calabacín, patata, caldo, sal y pimienta y cuece.
+m 1m - v8: Añade los quesitos y tritura subiendo poco a poco a vel 8.
+
+## Salmorejo
+@ clasicos verdura 4p 10m 290k 18/24/8 m gluten,huevo
+> 1 kg tomate pera maduro | 120 g pan del día anterior | 1 diente de ajo | 100 g aceite de oliva virgen extra | 1 cdta sal | 2 huevos cocidos | 60 g jamón serrano en taquitos
+t 3m: Trocea los tomates y el pan.
+m 1m - v10: Tritura tomate, ajo y sal.
+m 1m - v5: Añade el pan y deja que se empape 5 minutos con la máquina parada; luego tritura.
+m 1m - v5: Echa el aceite poco a poco por la tapa para que emulsione.
+w 1h: Enfría en la nevera y sirve con huevo picado y jamón.
+
+## Risotto de setas
+@ clasicos arroz 4p 35m 520k 18/70/15 m lacteos,sulfitos
+> 300 g arroz arborio | 300 g setas variadas | 1 cebolla | 1 diente de ajo | 40 g aceite de oliva | 100 ml vino blanco | 900 ml caldo de verduras caliente | 50 g parmesano | 20 g mantequilla | sal
+m 5s - v5: Pica cebolla y ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 5m 120 v1 mariposa: Añade las setas en láminas y rehoga.
+m 2m 120 v1 mariposa: Añade el arroz y nácaralo.
+m 2m 120 v1 mariposa: Echa el vino y deja que se evapore.
+m 16m 100 v1 mariposa: Añade el caldo y la sal y cuece.
+m 1m - v1 mariposa: Añade parmesano y mantequilla y mezcla.
+w 2m: Deja reposar tapado y sirve.
+
+## Croquetas de jamón
+@ clasicos carne 4p 50m 380k 22/30/14 mf gluten,lacteos,huevo
+> 120 g jamón serrano | 60 g mantequilla | 70 g harina | 600 ml leche entera | nuez moscada | 2 huevos | 100 g pan rallado | aceite en espray
+m 5s - v5: Pica el jamón y resérvalo.
+m 3m 100 v1 mariposa: Derrite la mantequilla y tuesta la harina.
+m 10m 100 v4 mariposa: Añade la leche y la nuez moscada y cuece la bechamel.
+m 30s - v3 mariposa: Mezcla el jamón con la bechamel.
+w 2h: Enfría la masa tapada en la nevera.
+t 15m: Forma las croquetas y pásalas por huevo y pan rallado.
+f 10m 190: Pulveriza aceite y fríe en tandas; dales la vuelta a mitad.
+
+## Hummus
+@ clasicos legumbre 4p 10m 230k 14/18/7 m sesamo
+> 400 g garbanzos cocidos | 40 g tahini | 1 diente de ajo | 40 ml zumo de limón | 40 g aceite de oliva | 1 cdta comino | 50 ml agua fría | sal | pimentón
+t 2m: Escurre y enjuaga los garbanzos.
+m 10s - v5: Pica el ajo.
+m 1m - v7: Añade el resto menos el pimentón y tritura; baja lo de las paredes y repite.
+t 1m: Sirve con un chorrito de aceite y pimentón.
+
+## Pan de molde
+@ clasicos masa 8p 2h 210k 5/34/7 mf gluten,lacteos
+> 500 g harina de fuerza | 250 ml leche templada | 50 g mantequilla | 15 g levadura fresca | 20 g azúcar | 10 g sal
+m 2m 37 v2: Templa la leche con la levadura y el azúcar.
+m 4m - v3 mambomix: Añade harina, mantequilla y sal y amasa.
+m 1h 50 v0: Deja fermentar dentro de la jarra hasta que doble.
+t 5m: Forma un rulo y mételo en un molde que quepa en la cesta.
+w 30m: Segunda fermentación tapado.
+f 30m 160: Hornea; si se dora mucho, cúbrelo con papel de aluminio.
+
+## Flan de huevo al vapor
+@ clasicos postre 6p 35m 210k 7/30/7 m huevo,lacteos
+> 4 huevos | 500 ml leche entera | 100 g azúcar | 1 cdta vainilla | 60 g caramelo líquido
+t 3m: Reparte el caramelo en flaneras que quepan en la vaporera.
+m 20s - v4: Mezcla huevos, leche, azúcar y vainilla.
+t 2m: Llena las flaneras y tápalas con papel de aluminio.
+m 25m 120 v1 vaporera: Pon 500 ml de agua en la jarra y cuece al vapor.
+w 3h: Enfría en la nevera antes de desmoldar.
+
+## Helado de plátano en 1 minuto
+@ clasicos postre 4p 2m 140k 2/30/2 m -
+> 4 plátanos maduros congelados en rodajas | 1 cda miel | 50 ml bebida de avena
+m 40s - v6: Tritura todo; ayuda con la espátula si se atasca.
+m 20s - v4: Termina de mezclar hasta que quede cremoso.
+
+## Crema de verduras
+@ clasicos sopa 4p 35m 150k 8/16/4 m apio
+> 1 puerro | 2 zanahorias | 1 calabacín | 1 patata | 1 rama de apio | 30 g aceite de oliva | 600 ml agua | sal
+t 5m: Lava y trocea las verduras.
+m 5m 120 v1: Rehoga puerro y apio con el aceite.
+m 25m 100 v1: Añade el resto y el agua y cuece.
+m 1m - v8: Tritura subiendo poco a poco.
+
+## Crema de calabaza
+@ clasicos sopa 4p 32m 190k 9/24/4 m -
+> 800 g calabaza | 2 zanahorias | 1 patata | 1 cebolla | 1 trozo de jengibre | 30 g aceite de oliva | 500 ml caldo de verduras | sal
+t 6m: Pela y trocea todo.
+m 5s - v5: Pica cebolla y jengibre.
+m 5m 120 v1: Sofríe con el aceite.
+m 22m 100 v1: Añade el resto y cuece.
+m 1m - v8: Tritura hasta que quede fina.
+
+## Crema de champiñones
+@ clasicos sopa 4p 30m 200k 15/12/5 m lacteos
+> 500 g champiñones | 1 cebolla | 1 diente de ajo | 30 g mantequilla | 1 patata pequeña | 500 ml caldo de pollo | 100 ml nata para cocinar | sal | pimienta
+m 5s - v5: Pica cebolla y ajo.
+m 5m 120 v1: Sofríe con la mantequilla.
+m 5m 120 v1: Añade los champiñones y rehoga.
+m 15m 100 v1: Añade patata y caldo y cuece.
+m 1m - v8: Añade la nata y tritura.
+
+## Crema de puerros
+@ clasicos sopa 4p 30m 180k 10/18/4 m lacteos
+> 3 puerros | 1 patata | 30 g aceite de oliva | 600 ml caldo de verduras | 2 quesitos | sal | pimienta
+t 4m: Lava bien los puerros y córtalos en trozos.
+m 6m 120 v1: Rehoga los puerros con el aceite.
+m 20m 100 v1: Añade la patata y el caldo y cuece.
+m 1m - v8: Añade los quesitos y tritura.
+
+## Vichyssoise
+@ clasicos sopa 4p 35m 260k 18/20/5 m lacteos
+> 3 puerros (solo la parte blanca) | 300 g patata | 30 g mantequilla | 600 ml caldo de pollo | 150 ml nata para cocinar | sal | cebollino
+m 6m 120 v1: Rehoga el puerro con la mantequilla.
+m 20m 100 v1: Añade patata y caldo y cuece.
+m 1m - v8: Añade la nata y tritura.
+w 2h: Sírvela muy fría con cebollino picado.
+
+## Mayonesa
+@ clasicos salsa 8p 3m 210k 23/0/1 m huevo
+> 1 huevo | 200 ml aceite de girasol | 1 cda zumo de limón | sal
+m 1m - v4 mariposa: Pon huevo, limón y sal; con la mariposa girando, echa el aceite en hilo sobre la tapa.
+m 10s - v4 mariposa: Mezcla unos segundos más hasta que espese.
+
+## Alioli
+@ clasicos salsa 8p 3m 205k 22/1/1 m huevo
+> 1 huevo | 2 dientes de ajo | 200 ml aceite de oliva suave | 1 cdta zumo de limón | sal
+m 5s - v7: Pica los ajos.
+m 1m - v4 mariposa: Añade huevo, limón y sal; echa el aceite en hilo sobre la tapa.
+m 10s - v4 mariposa: Mezcla hasta que espese.
+
+## Salsa de tomate casera
+@ clasicos salsa 6p 35m 80k 5/7/1 m -
+> 800 g tomate triturado | 1 cebolla | 1 diente de ajo | 40 g aceite de oliva | 1 cdta azúcar | sal | 1 hoja de laurel
+m 5s - v5: Pica cebolla y ajo.
+m 6m 120 v1: Sofríe con el aceite.
+m 25m 100 v1: Añade el tomate, el azúcar, la sal y el laurel y cuece sin el vaso medidor, con el cestillo encima para que no salpique.
+m 30s - v6: Quita el laurel y tritura si la quieres fina.
+
+## Bechamel
+@ clasicos salsa 6p 12m 150k 10/9/4 m gluten,lacteos
+> 40 g mantequilla | 40 g harina | 500 ml leche entera | nuez moscada | sal | pimienta
+m 3m 100 v1 mariposa: Derrite la mantequilla y tuesta la harina.
+m 8m 100 v4 mariposa: Añade leche, nuez moscada, sal y pimienta y cuece hasta que espese.
+
+## Masa de pizza
+@ clasicos masa 4p 1h20 330k 6/58/10 mf gluten
+> 400 g harina de fuerza | 240 ml agua templada | 10 g levadura fresca | 30 g aceite de oliva | 8 g sal
+m 1m 37 v2: Templa el agua con la levadura.
+m 3m - v3 mambomix: Añade harina, aceite y sal y amasa.
+m 1h 50 v0: Fermenta en la jarra hasta que doble.
+t 5m: Divide en 4 bolas y estira bases que quepan en la cesta.
+f 8m 200 pizza: Hornea cada pizza con el topping que quieras.
+
+## Arroz con leche
+@ clasicos postre 6p 55m 260k 6/42/8 m lacteos
+> 1 l leche entera | 130 g arroz redondo | 100 g azúcar | 1 rama de canela | piel de 1 limón | canela molida
+m 10m 90 v1 mariposa: Calienta la leche con la canela y la piel de limón.
+m 40m 90 v1 mariposa: Añade el arroz y cuece removiendo.
+m 3m 90 v1 mariposa: Añade el azúcar y cuece un poco más.
+w 2h: Quita canela y limón, reparte y enfría; espolvorea canela.
+
+## Natillas
+@ clasicos postre 6p 15m 220k 8/30/7 m gluten,huevo,lacteos
+> 750 ml leche entera | 4 yemas de huevo | 100 g azúcar | 25 g maicena | 1 rama de canela | piel de 1 limón | 6 galletas María
+m 30s - v4: Mezcla leche, yemas, azúcar y maicena.
+m 10m 90 v3: Añade canela y limón y cuece hasta que espese.
+w 2h: Retira canela y limón, reparte en cuencos con una galleta y enfría.
+
+## Bizcocho de yogur
+@ clasicos postre 8p 50m 300k 13/40/5 mf gluten,huevo,lacteos
+> 1 yogur natural | 3 huevos | 200 g azúcar | 100 ml aceite de girasol | 220 g harina | 1 sobre de levadura química | ralladura de 1 limón
+m 3m 37 v4 mariposa: Bate huevos y azúcar hasta que blanqueen.
+m 20s - v3: Añade yogur, aceite y ralladura.
+m 15s - v3: Añade harina y levadura y mezcla lo justo.
+t 2m: Vierte en un molde de 18 cm engrasado que quepa en la cesta.
+f 30m 160: Hornea; pincha con un palillo para ver si está hecho.
+
+## Tarta de queso fría
+@ clasicos postre 8p 20m 360k 26/26/6 m gluten,lacteos
+> 150 g galletas | 70 g mantequilla | 400 g queso crema | 200 ml nata para montar | 100 g azúcar | 6 hojas de gelatina | 200 ml leche | 200 g mermelada de fresa
+m 10s - v7: Tritura las galletas.
+m 1m 60 v2: Añade la mantequilla y mezcla; forra la base de un molde.
+t 5m: Hidrata la gelatina en agua fría.
+m 3m 60 v2: Calienta la leche con el azúcar; añade la gelatina escurrida.
+m 30s - v4: Añade queso y nata y mezcla.
+w 4h: Vierte sobre la base y enfría; cubre con la mermelada.
+
+## Puré de patata
+@ clasicos verdura 4p 30m 230k 9/32/5 m lacteos
+> 800 g patata | 500 ml agua | 150 ml leche entera | 30 g mantequilla | nuez moscada | sal
+t 4m: Pela y trocea las patatas.
+m 20m 100 v1 mambomix: Cuece las patatas con el agua y la sal.
+t 2m: Escurre el agua y vuelve a poner las patatas.
+m 40s 80 v2 mariposa: Añade leche caliente, mantequilla y nuez moscada y mezcla sin pasar de vel 2.
+
+## Sorbete de limón
+@ clasicos postre 6p 5m 110k 0/28/0 m -
+> 3 limones | 150 g azúcar | 500 g hielo
+m 10s - v9: Pulveriza el azúcar con la piel de un limón.
+t 2m: Pela los limones y quita las pepitas.
+m 1m - v8: Añade limones y hielo y tritura hasta que quede como nieve.
+
+## Sorbete de mango
+@ clasicos postre 4p 3m 120k 0/30/1 m -
+> 400 g mango congelado en trozos | 1 lima | 40 g azúcar | 80 ml agua fría
+m 10s - v9: Pulveriza el azúcar con la piel de la lima.
+m 1m - v7: Añade el mango, el zumo de la lima y el agua y tritura.
+
+## Tomate frito para guardar
+@ clasicos salsa 10p 50m 70k 4/7/1 m -
+> 1,5 kg tomate maduro | 1 cebolla | 2 dientes de ajo | 60 g aceite de oliva | 2 cdtas azúcar | sal
+t 5m: Trocea los tomates.
+m 5s - v5: Pica cebolla y ajo.
+m 6m 120 v1: Sofríe con el aceite.
+m 40m 110 v1: Añade tomate, azúcar y sal y cuece sin vaso medidor, con el cestillo sobre la tapa.
+m 1m - v8: Tritura y guarda en tarros limpios.

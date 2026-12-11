@@ -1,0 +1,318 @@
+## Purrusalda con bacalao
+@ espana sopa 4p 40m 307k 11/34/18 m pescado
+> 4 puerros | 3 patatas | 1 zanahoria | 250 g bacalao desalado | 2 dientes de ajo | 40 g aceite de oliva | 1,2 l agua | sal
+m 5s - v4: Trocea los ajos.
+m 6m 120 v1: Rehoga ajos y puerro en rodajas con el aceite.
+m 25m 100 v1 mambomix: Añade patatas chascadas, zanahoria y agua.
+m 6m 98 v1 mambomix: Añade el bacalao desmigado y ajusta de sal.
+
+## Zarangollo
+@ espana verdura 4p 35m 219k 15/12/9 mf huevo
+> 3 calabacines | 2 cebollas | 4 huevos | 40 g aceite de oliva | sal
+t 5m: Corta calabacín y cebolla en láminas finas.
+m 22m 110 v1 mambomix: Pocha con el aceite y la sal.
+f 6m 170: Pásalo a una fuente, añade los huevos batidos y cuaja sin que se seque.
+
+## Pipirrana
+@ espana verdura 4p 20m 214k 14/10/12 m pescado,huevo,sulfitos
+> 3 tomates | 1 pimiento verde | 1 pepino | 1 cebolla | 1 lata de atún | 2 huevos | 40 g aceite de oliva | 1 cda vinagre de vino | 500 ml agua | sal
+m 15m 120 v1 vaporera: Cuece los huevos al vapor.
+t 8m: Pica la verdura en daditos y mezcla con atún, huevo, aceite, vinagre y sal.
+w 30m: Enfría antes de servir.
+
+## Marmitako
+@ espana pescado 4p 45m 406k 14/36/34 m pescado
+> 500 g bonito | 800 g patatas | 1 cebolla | 1 pimiento verde | 1 cda carne de pimiento choricero | 1 tomate | 40 g aceite de oliva | 800 ml caldo de pescado | sal
+m 5s - v5: Pica cebolla, pimiento y tomate.
+m 8m 120 v1: Sofríe con el aceite y la carne de choricero.
+m 25m 100 v1 mambomix: Añade patatas chascadas y caldo.
+m 4m 90 v1 mambomix: Añade el bonito en dados y deja reposar 5 minutos fuera del fuego.
+
+## Bacalao al pil pil
+@ espana pescado 4p 35m 330k 22/1/32 m pescado
+> 4 lomos de bacalao desalado | 6 dientes de ajo | 1 guindilla | 200 ml aceite de oliva suave
+m 5m 100 v1: Confita ajos laminados y guindilla en el aceite; resérvalos.
+w 10m: Deja que el aceite baje de temperatura.
+m 10m 70 v0 cestillo: Confita el bacalao en el cestillo, piel arriba, dentro del aceite templado.
+t 2m: Saca el bacalao y deja el aceite con la gelatina en la jarra.
+m 3m - v4 mariposa: Emulsiona el aceite y los jugos hasta que ligue el pil pil.
+t 1m: Napa el bacalao y pon ajos y guindilla.
+
+## Bacalao a la vizcaína
+@ espana pescado 4p 50m 310k 14/12/34 m pescado,gluten
+> 700 g lomos de bacalao desalado | 6 pimientos choriceros hidratados | 2 cebollas | 2 dientes de ajo | 40 g aceite de oliva | 1 rebanada de pan | 200 ml caldo de pescado
+m 5s - v5: Pica cebolla y ajo.
+m 20m 110 v1: Pocha con el aceite y el pan.
+m 1m - v8: Añade la carne de los choriceros y el caldo y tritura.
+m 12m 120 v1 vaporera: Pon el bacalao en la vaporera sobre la salsa.
+t 1m: Sirve el bacalao sobre la salsa.
+
+## Bacalao al ajoarriero
+@ espana pescado 4p 35m 243k 11/10/26 m pescado
+> 400 g bacalao desalado y desmigado | 1 cebolla | 1 pimiento rojo | 1 pimiento verde | 2 tomates | 2 dientes de ajo | 40 g aceite de oliva | sal
+m 5s - v4: Trocea las verduras.
+m 15m 120 v1: Pocha con el aceite.
+m 6m 110 v1 mambomix: Añade el tomate rallado.
+m 5m 100 v1 mambomix: Añade el bacalao.
+
+## Merluza a la koskera
+@ espana pescado 4p 35m 318k 14/12/36 m pescado,moluscos,huevo,gluten,sulfitos
+> 700 g merluza en rodajas | 300 g almejas | 100 g guisantes | 4 espárragos blancos | 2 huevos | 4 dientes de ajo | 40 g aceite de oliva | 1 cda harina | 50 ml vino blanco | 300 ml caldo de pescado | perejil | sal
+m 4m 100 v1: Sofríe ajo picado y perejil con el aceite y la harina.
+m 6m 100 v2: Añade vino, caldo y guisantes.
+m 12m 120 v1 vaporera: Pon merluza, almejas y huevos en la vaporera sobre la salsa.
+t 3m: Junta todo en una fuente con los espárragos y el huevo partido.
+
+## Merluza a la gallega
+@ espana pescado 4p 40m 339k 11/28/32 m pescado
+> 700 g merluza en rodajas | 600 g patatas | 1 cebolla | 3 dientes de ajo | 40 g aceite de oliva | 1 cdta pimentón | 900 ml agua | sal
+m 20m 100 v1 cestillo: Cuece patatas y cebolla en el cestillo con el agua y sal.
+m 12m 120 v1 vaporera: Pon la merluza en la vaporera.
+m 3m 110 v1: Vacía la jarra y haz el refrito de ajo con el aceite; añade el pimentón al final.
+t 1m: Riega pescado y patatas con el refrito.
+
+## Suquet de peix
+@ espana pescado 4p 45m 400k 16/26/38 m pescado,marisco,frutos_secos,gluten
+> 700 g rape y merluza | 200 g gambas | 400 g patatas | 1 tomate | 2 dientes de ajo | 30 g almendras tostadas | 1 rebanada de pan | 40 g aceite de oliva | 800 ml caldo de pescado | sal
+m 4m 110 v1: Fríe ajo y pan con el aceite.
+m 15s - v8: Añade las almendras y haz la picada; reserva.
+m 5m 120 v1: Sofríe el tomate rallado.
+m 20m 100 v1 mambomix: Añade patatas y caldo.
+m 6m 95 v1 mambomix: Añade pescado, gambas y la picada.
+
+## Zarzuela de pescado
+@ espana pescado 4p 50m 360k 16/10/44 m pescado,marisco,moluscos,frutos_secos,sulfitos
+> 400 g rape | 300 g merluza | 200 g gambas | 300 g mejillones | 200 g calamar | 1 cebolla | 2 tomates | 2 dientes de ajo | 40 ml brandy | 30 g almendras | 40 g aceite de oliva | 400 ml caldo de pescado | sal
+m 5s - v5: Pica cebolla, tomate, ajo y almendras.
+m 10m 120 v1: Sofríe con el aceite.
+m 2m 120 v1: Añade el brandy.
+m 10m 100 v1: Añade el caldo y el calamar.
+m 15m 120 v1 vaporera: Pon rape, merluza, gambas y mejillones en la vaporera.
+t 2m: Junta todo en una fuente.
+
+## Sardinas en escabeche
+@ espana pescado 4p 30m 284k 20/2/24 mf pescado,sulfitos
+> 12 sardinas limpias | 100 ml aceite de oliva | 100 ml vinagre de vino | 50 ml vino blanco | 4 dientes de ajo | 2 hojas de laurel | 1 cdta pimentón | pimienta en grano | sal
+f 8m 200: Haz las sardinas saladas en tandas.
+m 4m 110 v1: Dora los ajos con el aceite.
+m 5m 100 v1: Añade vinagre, vino, laurel, pimentón y pimienta.
+w 12h: Cubre las sardinas con el escabeche y deja en la nevera.
+
+## Boquerones en vinagre
+@ espana pescado 4p 15m 246k 18/1/20 m pescado,sulfitos
+> 500 g boquerones congelados al menos 5 días | 250 ml vinagre de vino | 100 ml agua | 2 dientes de ajo | perejil | 60 ml aceite de oliva | sal
+t 10m: Descongela, limpia y abre los boquerones en lomos.
+w 6h: Cúbrelos con vinagre, agua y sal en la nevera hasta que blanqueen.
+m 5s - v5: Pica ajo y perejil.
+t 2m: Escurre y cubre con aceite, ajo y perejil.
+
+## Chipirones en su tinta
+@ espana pescado 4p 50m 284k 12/14/30 m moluscos,gluten,sulfitos
+> 800 g chipirones limpios | 2 cebollas | 1 pimiento verde | 1 tomate | 2 sobres de tinta | 100 ml vino blanco | 40 g aceite de oliva | 1 rebanada de pan
+m 5s - v5: Pica las verduras.
+m 15m 110 v1: Pocha con el aceite y el pan.
+m 1m - v8: Añade vino y tinta y tritura la salsa.
+m 25m 95 v1 mambomix: Añade los chipirones y cuece.
+
+## Calamares en su tinta
+@ espana pescado 4p 1h 388k 12/40/30 m moluscos,sulfitos
+> 800 g calamares en trozos | 2 cebollas | 1 pimiento verde | 1 tomate | 2 sobres de tinta | 100 ml vino blanco | 40 g aceite de oliva | 200 g arroz | 1 l agua | sal
+m 8m 100 v1: Hierve el agua con sal.
+m 15m 100 v4 cestillo: Cuece el arroz y resérvalo; vacía la jarra.
+m 5s - v5: Pica las verduras.
+m 15m 110 v1: Pocha con el aceite.
+m 1m - v8: Añade vino y tinta y tritura.
+m 30m 95 v1 mambomix: Añade los calamares y cuece; sirve con el arroz.
+
+## Almejas a la marinera
+@ espana pescado 4p 25m 203k 11/8/18 m moluscos,gluten,sulfitos,pescado
+> 1 kg almejas | 1 cebolla | 3 dientes de ajo | 1 cda harina | 100 ml vino blanco | 100 ml caldo de pescado | 1/2 guindilla | perejil | 40 g aceite de oliva
+t 30m: Deja las almejas en agua con sal para que suelten la arena.
+m 5s - v5: Pica cebolla, ajo y guindilla.
+m 8m 110 v1: Sofríe con el aceite.
+m 1m 110 v1: Añade la harina.
+m 4m 100 v2: Añade vino y caldo.
+m 6m 120 v1 vaporera: Abre las almejas en la vaporera y júntalas con la salsa y perejil.
+
+## Mejillones a la marinera
+@ espana pescado 4p 30m 209k 9/12/20 m moluscos,gluten,sulfitos
+> 1,2 kg mejillones limpios | 1 cebolla | 2 dientes de ajo | 200 g tomate triturado | 100 ml vino blanco | 1 cda harina | 1 cdta pimentón | 30 g aceite de oliva
+m 5s - v5: Pica cebolla y ajo.
+m 8m 110 v1: Sofríe con el aceite.
+m 1m 110 v1: Añade harina y pimentón.
+m 8m 100 v2: Añade tomate y vino.
+m 8m 120 v1 vaporera: Abre los mejillones en la vaporera; quita media concha y napa con la salsa.
+
+## Gambas al pil pil
+@ espana pescado 4p 15m 296k 24/2/18 f marisco
+> 400 g gambas peladas | 6 dientes de ajo | 1 guindilla | 100 ml aceite de oliva | 1/2 cdta pimentón | sal
+t 4m: Reparte aceite, ajo laminado y guindilla en 4 cazuelitas que quepan en la cesta.
+f 4m 200: Calienta hasta que el aceite chisporrotee.
+f 4m 200: Añade gambas, sal y pimentón y sirve burbujeando.
+
+## Pescaíto frito
+@ espana pescado 4p 30m 282k 10/20/28 f pescado,moluscos,gluten
+> 600 g pescado variado (boquerones, calamares, salmonetes) | 100 g harina especial para freír | sal | aceite en espray | 1 limón
+t 8m: Limpia, seca y sala el pescado; pásalo por harina y sacude.
+f 10m 200: Pulveriza aceite y hazlo en tandas sin amontonar, vuelta a mitad.
+
+## Cazón en adobo
+@ espana pescado 4p 12h30 289k 9/18/34 mf pescado,gluten,sulfitos
+> 700 g cazón en dados | 100 ml vinagre de jerez | 4 dientes de ajo | 1 cdta comino | 1 cdta orégano | 1 cda pimentón | 100 ml agua | 80 g harina | sal | aceite en espray
+m 10s - v6: Tritura ajo, especias, vinagre, agua y sal.
+w 12h: Marina el cazón en la nevera.
+t 5m: Escúrrelo y enharínalo.
+f 10m 200: Pulveriza aceite y hazlo en tandas.
+
+## Atún con tomate
+@ espana pescado 4p 40m 360k 16/16/38 m pescado
+> 600 g atún fresco en dados | 600 g tomate triturado | 2 cebollas | 1 pimiento verde | 40 g aceite de oliva | 1 cdta azúcar | sal
+m 5s - v5: Pica cebolla y pimiento.
+m 12m 120 v1: Sofríe con el aceite.
+m 15m 100 v1: Añade tomate, azúcar y sal.
+m 6m 90 v1 mambomix: Añade el atún y deja reposar 5 minutos.
+
+## Bonito en escabeche
+@ espana pescado 4p 30m 358k 22/6/34 m pescado,sulfitos
+> 600 g bonito en tacos | 100 ml aceite de oliva | 100 ml vinagre de vino | 100 ml vino blanco | 1 cebolla | 1 zanahoria | 3 dientes de ajo | 2 hojas de laurel | pimienta en grano | sal
+m 5s - v4: Corta cebolla, zanahoria y ajo.
+m 8m 110 v1: Sofríe con el aceite.
+m 5m 100 v1: Añade vinagre, vino, laurel, pimienta y sal.
+m 8m 90 v0: Añade el bonito y cuece suave.
+w 12h: Deja en la nevera; mejora de un día para otro.
+
+## Truchas a la navarra
+@ espana pescado 4p 25m 320k 16/6/38 f pescado,gluten
+> 4 truchas limpias | 4 lonchas de jamón serrano | 2 dientes de ajo | 30 g harina | aceite en espray | sal
+t 5m: Rellena cada trucha con una loncha de jamón y ajo laminado; enharina.
+f 12m 200: Pulveriza aceite y hazlas en dos tandas, vuelta a mitad.
+
+## Lubina a la bilbaína
+@ espana pescado 4p 25m 294k 18/1/32 mf pescado,sulfitos
+> 700 g lomos de lubina | 4 dientes de ajo | 1 guindilla | 60 ml aceite de oliva | 1 cda vinagre de vino | perejil | sal
+f 12m 200: Haz los lomos salados, piel abajo.
+m 4m 110 v1: Dora ajo laminado y guindilla en el aceite.
+t 1m: Riega el pescado con el refrito y el vinagre y espolvorea perejil.
+
+## Rodaballo con refrito
+@ espana pescado 4p 20m 268k 16/1/30 mf pescado,sulfitos
+> 4 lomos de rodaballo | 4 dientes de ajo | 1 guindilla | 50 ml aceite de oliva | 1 cda vinagre de vino | perejil | sal
+f 10m 200: Haz los lomos salados.
+m 4m 110 v1: Haz el refrito de ajo y guindilla.
+t 1m: Riega con refrito, vinagre y perejil.
+
+## Dorada a la espalda
+@ espana pescado 4p 25m 260k 16/1/28 mf pescado,sulfitos
+> 2 doradas abiertas a la espalda | 4 dientes de ajo | 1 guindilla | 50 ml aceite de oliva | 1 cda vinagre de vino | perejil | sal
+f 14m 200: Haz las doradas saladas, una cada vez, piel abajo.
+m 4m 110 v1: Haz el refrito de ajo y guindilla.
+t 1m: Riega con refrito, vinagre y perejil.
+
+## Zamburiñas a la plancha
+@ espana pescado 4p 15m 140k 8/3/14 mg moluscos
+> 24 zamburiñas | 2 dientes de ajo | perejil | 30 g aceite de oliva | 1/2 limón | sal
+m 5s - v6: Pica ajo y perejil con el aceite.
+g 3m max abierta: Pon las zamburiñas en su concha sobre la plancha abierta con un poco de la mezcla.
+t 1m: Termina con limón.
+
+## Rabo de toro
+@ espana carne 4p 3h30 478k 30/12/40 m gluten,sulfitos
+> 1,2 kg rabo de toro troceado | 1 cebolla | 1 zanahoria | 1 puerro | 1 pimiento rojo | 300 ml vino tinto | 200 ml caldo de carne | 40 g aceite de oliva | 1 cda harina | 1 hoja de laurel | sal
+m 10m 120 v1 mambomix: Dora el rabo enharinado con el aceite.
+m 8m 120 v1 mambomix: Añade las verduras troceadas.
+m 3h 98 v1 mambomix: Añade vino, caldo, laurel y sal y cuece.
+m 1m - v6: Saca la carne y tritura la salsa.
+
+## Carrillada ibérica
+@ espana carne 4p 2h 466k 26/18/40 m sulfitos
+> 1 kg carrilleras ibéricas | 1 cebolla | 1 zanahoria | 2 dientes de ajo | 150 ml vino Pedro Ximénez | 150 ml caldo de carne | 40 g aceite de oliva | sal
+m 8m 120 v1 mambomix: Dora las carrilleras con el aceite.
+m 6m 120 v1 mambomix: Añade las verduras troceadas.
+m 1h40 98 v1 mambomix: Añade el Pedro Ximénez, el caldo y la sal y cuece.
+m 1m - v6: Saca la carne y tritura la salsa.
+
+## Cochinillo asado
+@ espana carne 4p 1h30 478k 38/0/34 f -
+> 1 paletilla de cochinillo | 20 g manteca de cerdo | 100 ml agua | sal
+t 5m: Sala la paletilla y úntala con la manteca.
+f 55m 160: Ásala con la piel hacia abajo sobre una bandeja con el agua.
+f 15m 200: Dale la vuelta y dora la piel hasta que cruja.
+
+## Cordero al chilindrón
+@ espana carne 4p 1h30 454k 30/8/38 m sulfitos
+> 1 kg cordero troceado | 2 pimientos choriceros hidratados | 1 cebolla | 3 dientes de ajo | 2 tomates | 100 ml vino blanco | 40 g aceite de oliva | sal
+m 10m 120 v1 mambomix: Dora el cordero salado con el aceite.
+m 8m 120 v1 mambomix: Añade cebolla y ajo picados.
+m 1h10 98 v1 mambomix: Añade tomate, carne de choricero y vino y cuece.
+
+## Pollo al chilindrón
+@ espana carne 4p 55m 398k 22/10/40 m sulfitos
+> 1 kg pollo troceado | 2 pimientos rojos | 1 cebolla | 2 dientes de ajo | 2 tomates | 80 g jamón | 100 ml vino blanco | 40 g aceite de oliva | sal
+m 8m 120 v1 mambomix: Dora el pollo salado con el aceite.
+m 10m 120 v1 mambomix: Añade cebolla, ajo, pimientos y jamón.
+m 35m 98 v1 mambomix: Añade tomate y vino y cuece.
+
+## Ternera en salsa
+@ espana carne 4p 1h15 336k 16/10/38 m gluten,sulfitos
+> 700 g filetes de aguja de ternera | 1 cebolla | 1 zanahoria | 2 dientes de ajo | 150 ml vino blanco | 200 ml caldo de carne | 1 cda harina | 30 g aceite de oliva | sal
+m 5s - v5: Pica las verduras.
+m 8m 120 v1: Sofríe con el aceite y la harina.
+m 1m - v8: Añade vino y caldo y tritura la salsa.
+m 1h 98 v1 mambomix: Añade los filetes en trozos y cuece.
+
+## Estofado de ternera
+@ espana carne 4p 1h30 376k 16/18/40 m sulfitos
+> 700 g ternera para guisar | 1 cebolla | 2 zanahorias | 200 g champiñones | 150 g guisantes | 1 tomate | 150 ml vino tinto | 200 ml caldo de carne | 30 g aceite de oliva | 1 hoja de laurel | sal
+m 5s - v5: Pica cebolla y tomate.
+m 8m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mambomix: Añade la carne.
+m 1h 98 v1 mambomix: Añade vino, caldo, laurel y zanahoria y cuece.
+m 15m 98 v1 mambomix: Añade champiñones y guisantes.
+
+## Caldereta de cordero
+@ espana carne 4p 1h40 454k 30/10/36 m gluten,sulfitos
+> 1 kg cordero troceado | 1 pimiento rojo | 1 cebolla | 3 dientes de ajo | 1 tomate | 1 cdta pimentón | 1 hoja de laurel | 100 ml vino blanco | 1 rebanada de pan frito | 40 g aceite de oliva | 300 ml agua | sal
+m 10m 120 v1 mambomix: Dora el cordero salado.
+m 8m 120 v1 mambomix: Añade pimiento, cebolla, ajo y tomate.
+m 1h15 98 v1 mambomix: Añade vino, agua, laurel y pimentón y cuece.
+m 3m 98 v1 mambomix: Añade el pan majado para espesar.
+
+## Fricandó
+@ espana carne 4p 1h20 346k 18/10/36 m gluten,frutos_secos,sulfitos
+> 600 g filetes finos de ternera | 30 g setas secas hidratadas | 1 cebolla | 1 tomate | 100 ml vino rancio | 20 g almendras | 1 diente de ajo | perejil | 1 cda harina | 30 g aceite de oliva | 300 ml caldo | sal
+m 10s - v8: Haz la picada con almendras, ajo y perejil; reserva.
+m 8m 120 v1 mambomix: Dora la ternera enharinada con el aceite.
+m 8m 120 v1 mambomix: Añade cebolla y tomate picados.
+m 50m 98 v1 mambomix: Añade vino, caldo y setas y cuece.
+m 5m 98 v1 mambomix: Añade la picada.
+
+## Pollo en escabeche
+@ espana carne 4p 1h 410k 26/6/38 m sulfitos
+> 1 kg pollo troceado | 100 ml aceite de oliva | 150 ml vinagre de vino | 150 ml vino blanco | 1 cebolla | 1 zanahoria | 4 dientes de ajo | 2 hojas de laurel | pimienta en grano | sal
+m 10m 120 v1 mambomix: Dora el pollo salado con el aceite.
+m 6m 120 v1 mambomix: Añade verduras y ajo.
+m 40m 98 v1 mambomix: Añade vinagre, vino, laurel y pimienta y cuece.
+w 12h: Mejor al día siguiente, frío o templado.
+
+## Conejo en salmorejo
+@ espana carne 4p 12h50 312k 16/4/38 mf sulfitos
+> 1 conejo troceado | 4 dientes de ajo | 1 pimienta palmera | 1 cdta comino | orégano | tomillo | 50 ml vinagre de vino | 100 ml vino blanco | 40 g aceite de oliva | sal
+m 15s - v7: Tritura ajo, pimienta, especias, vinagre, vino, aceite y sal.
+w 12h: Marina el conejo en la nevera.
+f 20m 190: Escurre y dora el conejo en tandas.
+m 20m 98 v1 mambomix: Cuece el conejo en el adobo.
+
+## Perdiz escabechada
+@ espana carne 4p 1h10 358k 22/6/34 m sulfitos
+> 2 perdices limpias | 100 ml aceite de oliva | 150 ml vinagre de vino | 150 ml vino blanco | 1 cebolla | 1 zanahoria | 4 dientes de ajo | 2 hojas de laurel | pimienta en grano | sal
+m 10m 120 v1 mambomix: Dora las perdices partidas por la mitad.
+m 6m 120 v1 mambomix: Añade verduras y ajo.
+m 50m 98 v1 mambomix: Añade vinagre, vino, laurel, pimienta y sal y cuece.
+w 24h: Deja reposar en el escabeche.
+
+## Codornices estofadas
+@ espana carne 4p 50m 366k 22/8/34 m sulfitos
+> 8 codornices | 1 cebolla | 1 zanahoria | 3 dientes de ajo | 150 ml vino blanco | 200 ml caldo de pollo | 1 hoja de laurel | 40 g aceite de oliva | sal
+m 8m 120 v1 mambomix: Dora las codornices saladas.
+m 6m 120 v1 mambomix: Añade verduras picadas.
+m 30m 98 v1 mambomix: Añade vino, caldo y laurel y cuece.

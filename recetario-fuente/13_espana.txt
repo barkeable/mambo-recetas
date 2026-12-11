@@ -1,0 +1,316 @@
+## Empedrat
+@ espana legumbre 4p 15m 292k 12/26/20 m pescado,sulfitos
+> 400 g alubias blancas cocidas | 200 g bacalao desalado | 1 tomate | 1/2 pimiento rojo | 1/2 pimiento verde | 1/2 cebolla | 60 g aceitunas negras | 40 g aceite de oliva | 1 cda vinagre de vino | sal
+m 5s - v4: Pica pimientos y cebolla.
+t 8m: Mezcla con alubias, bacalao desmigado, tomate en dados, aceitunas y aliño.
+
+## Huevos rotos con jamón
+@ espana verdura 4p 40m 378k 18/36/18 f huevo
+> 800 g patatas | 4 huevos | 100 g jamón serrano | aceite en espray | sal
+t 5m: Corta las patatas en bastones finos.
+f 25m 200: Pulveriza aceite y hazlas, agitando dos veces.
+t 2m: Reparte en 4 cazuelitas, casca un huevo en cada una y pon jamón.
+f 7m 180: Hornea hasta que cuaje la clara; rompe los huevos al servir.
+
+## Revuelto de setas
+@ espana verdura 4p 20m 212k 16/4/13 m huevo
+> 400 g setas | 6 huevos | 2 dientes de ajo | 30 g aceite de oliva | perejil | sal
+m 5s - v5: Pica ajo y perejil.
+m 3m 120 v1: Sofríe con el aceite.
+m 8m 120 v1 mambomix: Añade las setas.
+m 3m 90 v1 mariposa: Añade los huevos batidos con sal y saca cuando estén cremosos.
+
+## Huevos al plato
+@ espana verdura 4p 25m 292k 20/8/20 mf huevo
+> 8 huevos | 200 g tomate frito | 100 g guisantes | 60 g jamón | 8 espárragos trigueros
+m 6m 110 v1: Calienta tomate, guisantes y jamón.
+t 3m: Reparte en 4 cazuelitas, casca 2 huevos en cada una y pon los espárragos.
+f 9m 180: Hornea en tandas hasta que cuaje la clara.
+
+## Duelos y quebrantos
+@ espana verdura 4p 15m 384k 32/2/22 m huevo
+> 6 huevos | 150 g chorizo | 100 g panceta | 20 g aceite de oliva | sal
+m 5s - v4: Trocea chorizo y panceta.
+m 6m 120 v1 mambomix: Dóralos con el aceite.
+m 3m 90 v1 mariposa: Añade los huevos batidos y saca cremosos.
+
+## Migas de pastor
+@ espana masa 4p 1h 542k 30/50/18 m gluten
+> 400 g pan de hogaza duro | 150 g chorizo | 100 g panceta | 6 dientes de ajo | 60 g aceite de oliva | 1 cdta pimentón | 150 ml agua | uvas | sal
+t 5m: Corta el pan en dados pequeños y humedécelo con el agua y la sal.
+w 30m: Deja reposar tapado.
+m 8m 120 v1 mambomix: Dora ajos, chorizo y panceta con el aceite.
+m 15m 120 v1 mambomix: Añade el pan y el pimentón y remueve hasta que estén sueltas.
+t 1m: Sirve con uvas.
+
+## Gachas manchegas
+@ espana masa 4p 30m 352k 24/22/12 m -
+> 100 g harina de almortas | 100 g panceta | 1 chorizo | 3 dientes de ajo | 1 cdta pimentón | 1/2 cdta comino | 40 g aceite de oliva | 800 ml agua | sal
+m 8m 120 v1 mambomix: Dora panceta, chorizo y ajos con el aceite; resérvalos.
+m 2m 110 v1: Tuesta la harina y el pimentón en la grasa.
+m 15m 100 v3: Añade agua, comino y sal y cuece hasta que espesen.
+t 1m: Sirve con los tropezones por encima.
+
+## Tortilla de camarones
+@ espana pescado 4p 35m 197k 5/26/12 mf marisco,gluten
+> 150 g camarones o quisquillas | 120 g harina de garbanzo | 30 g harina de trigo | 1 cebolleta | perejil | 250 ml agua fría | sal | aceite en espray
+m 5s - v5: Pica cebolleta y perejil.
+m 20s - v3: Añade harinas, agua y sal.
+w 15m: Deja reposar en la nevera y añade los camarones.
+f 8m 200: Pon cucharadas finas sobre papel aceitado y hazlas en tandas, vuelta a mitad.
+
+## Tortillitas de bacalao
+@ espana pescado 4p 30m 246k 6/30/18 mf pescado,gluten,huevo
+> 250 g bacalao desalado y desmigado | 150 g harina | 1 huevo | 1/2 cebolla | perejil | 150 ml agua | 1 cdta levadura química | aceite en espray
+m 5s - v5: Pica cebolla y perejil.
+m 20s - v3: Añade harina, huevo, agua y levadura.
+t 2m: Añade el bacalao.
+f 8m 200: Haz cucharadas en tandas, vuelta a mitad.
+
+## Croquetas de cocido
+@ espana carne 4p 3h 398k 22/32/18 mf gluten,lacteos,huevo
+> 300 g carne de cocido (pollo, morcillo y tocino) | 60 g mantequilla | 70 g harina | 300 ml leche | 300 ml caldo de cocido | 2 huevos | 100 g pan rallado | aceite en espray
+m 5s - v5: Pica la carne y resérvala.
+m 3m 100 v1 mariposa: Derrite la mantequilla y tuesta la harina.
+m 10m 100 v4 mariposa: Añade leche y caldo y cuece.
+m 30s - v3 mariposa: Añade la carne.
+w 2h: Enfría la masa.
+t 15m: Forma y empana.
+f 10m 190: Pulveriza aceite y hazlas en tandas.
+
+## Croquetas de bacalao
+@ espana pescado 4p 3h 364k 20/30/16 mf gluten,lacteos,huevo,pescado
+> 250 g bacalao desalado | 1/2 cebolla | 60 g mantequilla | 70 g harina | 600 ml leche | 2 huevos | 100 g pan rallado | aceite en espray
+m 5s - v5: Pica la cebolla.
+m 5m 100 v1: Pocha con la mantequilla.
+m 2m 100 v1 mariposa: Añade la harina.
+m 10m 100 v4 mariposa: Añade la leche y cuece.
+m 30s - v3 mariposa: Añade el bacalao desmigado.
+w 2h: Enfría.
+t 15m: Forma y empana.
+f 10m 190: Hazlas en tandas.
+
+## Croquetas de setas
+@ espana verdura 4p 3h 344k 20/32/9 mf gluten,lacteos,huevo
+> 300 g setas | 1/2 cebolla | 60 g mantequilla | 70 g harina | 600 ml leche | 2 huevos | 100 g pan rallado | aceite en espray
+m 5s - v5: Pica cebolla y setas.
+m 8m 120 v1: Rehoga con la mantequilla.
+m 2m 100 v1 mariposa: Añade la harina.
+m 10m 100 v4 mariposa: Añade la leche y cuece.
+w 2h: Enfría.
+t 15m: Forma y empana.
+f 10m 190: Hazlas en tandas.
+
+## Buñuelos de bacalao
+@ espana pescado 4p 40m 255k 7/30/18 mf pescado,gluten,huevo
+> 250 g bacalao desalado | 150 g harina | 1 huevo | 1 cdta levadura química | 1 diente de ajo | perejil | 200 ml agua | aceite en espray
+m 5s - v6: Pica ajo y perejil.
+m 30s - v3: Añade harina, huevo, levadura y agua.
+w 20m: Deja reposar y añade el bacalao desmigado.
+f 10m 200: Haz bolitas sobre papel aceitado y hazlas en tandas.
+
+## Pan con tomate
+@ espana masa 4p 10m 315k 11/46/8 mg gluten
+> 1 barra de pan de cristal | 3 tomates maduros | 1 diente de ajo | 40 g aceite de oliva virgen extra | sal
+m 10s - v5: Tritura los tomates.
+g 3m max cerrada: Tuesta el pan abierto en la plancha.
+t 2m: Frota con ajo, cubre con tomate, aceite y sal.
+
+## Montadito de lomo
+@ espana carne 4p 20m 298k 10/30/22 g gluten
+> 8 rebanadas de pan | 300 g lomo de cerdo en filetes finos | 1 cdta pimentón | 1 diente de ajo | 10 g aceite de oliva | sal
+t 3m: Aliña el lomo con ajo, pimentón, aceite y sal.
+g 3m max cerrada: Haz el lomo en la plancha.
+g 2m max cerrada: Tuesta el pan.
+t 2m: Monta los montaditos.
+
+## Bocadillo de calamares
+@ espana pescado 4p 30m 510k 14/68/28 f gluten,moluscos,huevo
+> 4 panes de bocadillo | 500 g calamares en anillas | 60 g harina | aceite en espray | 4 cdas mayonesa | sal
+t 4m: Seca y sala los calamares y enharínalos.
+f 10m 200: Pulveriza aceite y hazlos en tandas.
+t 2m: Rellena los panes con calamares y mayonesa.
+
+## Pincho de tortilla
+@ espana verdura 8p 50m 262k 14/26/8 mf huevo,gluten
+> 600 g patatas | 1 cebolla | 6 huevos | 150 ml aceite de oliva | 8 rebanadas de pan | sal
+m 20m 120 v1 mambomix: Confita patatas en láminas y cebolla en el aceite con sal.
+t 3m: Escurre y mezcla con los huevos batidos.
+f 14m 170: Cuaja en un molde de 18 cm.
+t 3m: Corta en 8 trozos y sirve sobre el pan.
+
+## Banderillas
+@ espana verdura 6p 10m 56k 4/3/2 - pescado,sulfitos
+> 18 aceitunas sin hueso | 6 pepinillos | 12 cebolletas en vinagre | 12 guindillas en vinagre | 6 anchoas
+t 10m: Ensarta en palillos alternando los encurtidos y la anchoa.
+
+## Gildas
+@ espana verdura 4p 10m 70k 6/1/3 - pescado,sulfitos
+> 12 aceitunas manzanilla | 12 anchoas | 12 guindillas en vinagre | aceite de oliva virgen extra
+t 10m: Ensarta aceituna, anchoa doblada y guindilla y riega con un hilo de aceite.
+
+## Ensaladilla de marisco
+@ espana pescado 6p 45m 368k 24/26/12 m huevo,marisco,pescado,gluten
+> 800 g patatas | 2 zanahorias | 200 g gambas cocidas peladas | 150 g palitos de surimi | 200 g mayonesa (receta) | 700 ml agua | sal
+m 25m 120 v1 vaporera: Cuece patatas y zanahorias en dados al vapor.
+w 30m: Deja enfriar.
+t 8m: Mezcla con gambas, surimi y mayonesa.
+* El surimi suele llevar trigo y huevo: revisa la etiqueta.
+
+## Boquerones fritos
+@ espana pescado 4p 25m 258k 10/16/26 f pescado,gluten
+> 600 g boquerones limpios | 60 g harina | aceite en espray | sal | 1 limón
+t 5m: Sala y enharina los boquerones en abanicos.
+f 8m 200: Pulveriza aceite y hazlos en tandas.
+
+## Empanada gallega
+@ espana carne 8p 1h30 452k 20/50/18 mf gluten,huevo,sulfitos
+> 1 masa de empanada (receta) | 300 g lomo adobado | 2 cebollas | 2 pimientos rojos | 1 huevo para pintar | 20 g aceite de oliva | sal
+m 5s - v4: Trocea cebolla y pimiento.
+m 20m 120 v1: Pocha con el aceite.
+m 5m 110 v1 mambomix: Añade el lomo en tiras.
+t 15m: Haz dos empanadas pequeñas, rellénalas y píntalas.
+f 25m 170: Hornea una cada vez.
+
+## Empanadillas de atún
+@ espana pescado 4p 40m 360k 16/36/18 mf gluten,pescado,huevo
+> 16 obleas de empanadilla | 2 latas de atún | 2 huevos | 200 g tomate frito | aceite en espray
+m 15m 120 v1 vaporera: Cuece los huevos al vapor.
+m 10s - v3: Mezcla atún, huevo picado y tomate.
+t 12m: Rellena y cierra las obleas con un tenedor.
+f 10m 190: Pulveriza aceite y hazlas en tandas.
+
+## Coca de recapte
+@ espana masa 6p 2h 312k 12/42/9 mf gluten,pescado
+> 300 g harina | 170 ml agua | 30 g aceite de oliva | 10 g levadura fresca | sal | 1 pimiento rojo | 1 berenjena | 1 cebolla | 12 anchoas | 20 g aceite de oliva para regar
+m 4m - v3 mambomix: Amasa harina, agua, aceite, levadura y sal.
+m 1h 50 v0: Fermenta.
+f 30m 200: Mientras, asa las verduras y córtalas en tiras.
+t 6m: Estira dos cocas finas que quepan en la cesta y cubre con verdura y anchoas.
+f 14m 190: Hornea una cada vez.
+
+## Coca de trempó
+@ espana masa 6p 2h 286k 10/42/7 mf gluten
+> 300 g harina | 170 ml agua | 30 g aceite de oliva | 10 g levadura fresca | sal | 2 tomates | 1 pimiento verde | 1 cebolla | 20 g aceite de oliva para regar
+m 4m - v3 mambomix: Amasa harina, agua, aceite, levadura y sal.
+m 1h 50 v0: Fermenta.
+m 5s - v4: Lava la jarra y pica tomate, pimiento y cebolla; escurre.
+t 6m: Estira dos cocas y cubre con el trempó y el aceite.
+f 16m 190: Hornea una cada vez.
+
+## Hornazo
+@ espana carne 8p 2h30 502k 22/50/26 mf gluten,huevo,sulfitos
+> 500 g harina | 3 huevos | 100 ml aceite de oliva | 150 ml vino blanco | 15 g levadura fresca | sal | 200 g lomo adobado | 150 g chorizo | 100 g jamón | 2 huevos más
+m 15m 120 v1 vaporera: Cuece los 2 huevos al vapor.
+m 1m 37 v2: Templa aceite, vino y levadura.
+m 4m - v3 mambomix: Añade harina, 2 huevos y sal y amasa.
+m 1h 50 v0: Fermenta.
+t 15m: Haz dos hornazos rellenos de lomo, chorizo, jamón y huevo; pinta con el huevo que queda.
+f 30m 170: Hornea uno cada vez.
+
+## Bollo preñao
+@ espana masa 8p 2h 392k 16/48/14 mf gluten
+> 500 g harina de fuerza | 300 ml agua | 15 g levadura fresca | 20 g aceite de oliva | 10 g sal | 8 chorizos pequeños
+m 4m - v3 mambomix: Amasa todo menos los chorizos.
+m 1h 50 v0: Fermenta.
+t 10m: Divide en 8 y envuelve un chorizo en cada trozo.
+w 30m: Segunda fermentación.
+f 18m 180: Hornea en tandas.
+
+## Sobrasada con miel
+@ espana carne 4p 10m 410k 26/34/10 g gluten
+> 200 g sobrasada | 4 rebanadas de pan | 40 g miel
+t 2m: Unta la sobrasada en el pan.
+g 3m 180 abierta: Calienta en la plancha abierta hasta que la sobrasada se ablande.
+t 1m: Riega con miel.
+
+## Queso frito con mermelada
+@ espana verdura 4p 20m 392k 24/22/22 f gluten,huevo,lacteos
+> 300 g queso semicurado en cuñas | 1 huevo | 60 g pan rallado | 80 g mermelada de tomate (receta) | aceite en espray
+t 5m: Pasa el queso por huevo y pan rallado dos veces.
+w 30m: Congélalo 30 minutos para que no se derrita.
+f 6m 200: Pulveriza aceite y hazlo; sirve con la mermelada.
+
+## Tosta de anchoas
+@ espana pescado 4p 10m 224k 8/26/12 mg gluten,pescado
+> 4 rebanadas de pan | 2 tomates | 16 anchoas | 20 g aceite de oliva virgen extra
+m 10s - v5: Tritura los tomates.
+g 3m max cerrada: Tuesta el pan.
+t 2m: Cubre con tomate, anchoas y aceite.
+
+## Champiñones rellenos
+@ espana verdura 4p 25m 149k 9/8/9 mf gluten
+> 16 champiñones grandes | 100 g jamón | 1 diente de ajo | perejil | 30 g pan rallado | 30 g aceite de oliva | sal
+t 3m: Quita los pies a los champiñones.
+m 5s - v5: Pica pies, jamón, ajo y perejil.
+m 4m 120 v1: Sofríe con el aceite y el pan rallado.
+f 10m 190: Rellena los sombreros y ásalos.
+
+## Menjar blanc
+@ espana postre 6p 15m 177k 5/30/3 m frutos_secos
+> 600 ml leche de almendras (receta) | 50 g maicena | 100 g azúcar | 1 rama de canela | piel de 1 limón
+m 20s - v4: Mezcla leche, maicena y azúcar.
+m 9m 90 v3: Añade canela y limón y cuece hasta que espese.
+w 3h: Reparte y enfría.
+
+## Tarta de whisky
+@ espana postre 8p 20m 352k 24/30/4 m gluten,lacteos
+> 400 ml nata para montar | 100 g azúcar | 100 g chocolate negro | 8 bizcochos de soletilla | 40 ml whisky | 1 cdta vainilla
+m 3m 50 v2: Funde el chocolate con 100 ml de nata y reserva.
+m 1m - v4 mariposa: Monta el resto de la nata con el azúcar y la vainilla.
+t 6m: Moja los bizcochos en whisky, ponlos en un molde y alterna nata y chocolate.
+w 6h: Congela y saca 10 minutos antes de servir.
+
+## Tarta de queso de Burgos
+@ espana postre 8p 50m 280k 16/24/10 mf huevo,lacteos
+> 400 g queso fresco de Burgos | 3 huevos | 150 g azúcar | 200 ml nata | 40 g maicena | ralladura de 1 limón
+m 30s - v5: Tritura todo.
+f 35m 160: Hornea en un molde de 18 cm.
+w 4h: Enfría.
+
+## Tortas de aceite
+@ espana postre 10p 1h20 226k 10/30/4 mf gluten
+> 300 g harina | 100 ml aceite de oliva | 80 ml agua | 10 g levadura fresca | 1 cda anís en grano | 40 g azúcar
+m 3m 60 v1: Infusiona el anís en el aceite y deja templar.
+m 3m - v3 mambomix: Añade harina, agua y levadura y amasa.
+m 45m 50 v0: Fermenta.
+t 10m: Estira tortas muy finas y espolvorea azúcar.
+f 8m 190: Hornea en tandas hasta que estén crujientes.
+
+## Torrijas de vino
+@ espana postre 6p 30m 265k 5/48/7 mf gluten,huevo,sulfitos
+> 1 barra de pan del día anterior | 300 ml vino tinto | 200 ml agua | 100 g azúcar | 1 rama de canela | 2 huevos | aceite en espray
+m 8m 90 v1: Calienta vino, agua, azúcar y canela.
+t 10m: Empapa las rebanadas y pásalas por huevo.
+f 10m 190: Pulveriza aceite y dóralas en tandas.
+
+## Arroz con leche asturiano
+@ espana postre 6p 1h10 325k 9/52/9 mo lacteos
+> 1,2 l leche entera | 150 g arroz redondo | 120 g azúcar | 20 g mantequilla | 1 rama de canela | piel de 1 limón | azúcar para quemar
+m 10m 90 v1 mariposa: Calienta la leche con canela y limón.
+m 50m 90 v1 mariposa: Añade el arroz y cuece.
+m 5m 90 v1 mariposa: Añade azúcar y mantequilla.
+o 3m G: Reparte en cazuelitas aptas, cubre con azúcar y requema con el grill.
+
+## Leche asada
+@ espana postre 6p 45m 236k 8/32/9 mf huevo,lacteos
+> 750 ml leche entera | 4 huevos | 150 g azúcar | 1 rama de canela | piel de 1 limón
+m 8m 90 v1: Infusiona la leche con canela y limón; deja templar.
+m 20s - v3: Añade huevos y azúcar.
+f 25m 160: Reparte en cazuelitas y hornea hasta que se dore la superficie.
+w 2h: Enfría.
+
+## Pan de Calatrava
+@ espana postre 8p 50m 277k 9/40/9 m gluten,huevo,lacteos
+> 300 g magdalenas o bizcocho duro | 750 ml leche | 5 huevos | 150 g azúcar | 80 g caramelo líquido
+m 30s - v5: Tritura leche, huevos y azúcar.
+t 4m: Pon caramelo y trozos de bizcocho en moldes que quepan en la vaporera y cubre con la mezcla.
+m 30m 120 v1 vaporera: Con 600 ml de agua en la jarra, cuece al vapor.
+w 4h: Enfría.
+
+## Filloas
+@ espana postre 4p 35m 202k 6/28/9 mo gluten,huevo,lacteos
+> 2 huevos | 250 ml leche | 250 ml agua | 150 g harina | 20 g mantequilla | sal
+m 20s - v5: Mezcla todo.
+w 20m: Deja reposar.
+o 10m P100: Haz las filloas una a una sobre un plato con papel engrasado, 1 minuto cada una.

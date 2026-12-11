@@ -1,0 +1,279 @@
+## Pan de hamburguesa
+@ clasicos masa 8p 2h 294k 6/50/10 mf gluten,lacteos,huevo,sesamo
+> 500 g harina de fuerza | 250 ml leche | 1 huevo | 40 g mantequilla | 30 g azúcar | 15 g levadura fresca | 8 g sal | 2 cdas sésamo
+m 2m 37 v2: Templa la leche con la levadura y el azúcar.
+m 4m - v3 mambomix: Añade harina, huevo, mantequilla y sal y amasa.
+m 1h 50 v0: Fermenta.
+t 8m: Haz 8 bolas, aplástalas un poco, píntalas con leche y pon sésamo.
+w 40m: Segunda fermentación.
+f 15m 170: Hornea en dos tandas.
+
+## Pan de leche con chocolate
+@ clasicos masa 10p 2h20 277k 9/42/7 mf gluten,lacteos,huevo
+> 450 g harina de fuerza | 200 ml leche | 1 huevo | 60 g mantequilla | 60 g azúcar | 15 g levadura fresca | 5 g sal | 100 g pepitas de chocolate
+m 2m 37 v2: Templa la leche con la levadura y el azúcar.
+m 4m - v3 mambomix: Añade harina, huevo, mantequilla y sal y amasa.
+m 30s - v2 mambomix: Añade las pepitas.
+m 1h 50 v0: Fermenta.
+t 6m: Forma 10 bollitos alargados.
+w 40m: Segunda fermentación.
+f 14m 165: Hornea en dos tandas.
+
+## Roscón de Reyes
+@ clasicos masa 10p 4h 363k 11/58/8 mf gluten,huevo,lacteos
+> 500 g harina de fuerza | 2 huevos | 120 ml leche | 100 g mantequilla | 120 g azúcar | 25 g levadura fresca | 2 cdas agua de azahar | ralladura de 1 naranja | ralladura de 1 limón | fruta escarchada | azúcar perlado
+m 2m 37 v2: Templa leche, levadura y ralladuras.
+m 5m - v3 mambomix: Añade harina, huevos, azúcar, azahar y mantequilla y amasa.
+m 2h 50 v0: Fermenta.
+t 10m: Haz dos roscones pequeños que quepan en la cesta.
+w 1h: Segunda fermentación; pinta con huevo y decora.
+f 20m 165: Hornea uno cada vez.
+
+## Bollos suizos
+@ clasicos masa 8p 2h 280k 8/44/8 mf gluten,lacteos,huevo
+> 400 g harina de fuerza | 200 ml leche | 1 huevo | 60 g mantequilla | 60 g azúcar | 15 g levadura fresca | 4 g sal | azúcar para decorar
+m 2m 37 v2: Templa la leche con la levadura.
+m 4m - v3 mambomix: Añade el resto y amasa.
+m 1h 50 v0: Fermenta.
+t 6m: Forma 8 bollos alargados.
+w 30m: Segunda fermentación; pinta y pon una raya de mantequilla con azúcar.
+f 13m 170: Hornea en dos tandas.
+
+## Ensaimada pequeña
+@ clasicos masa 8p 5h 284k 12/38/6 mf gluten,huevo
+> 350 g harina de fuerza | 1 huevo | 120 ml agua | 60 g azúcar | 12 g levadura fresca | 80 g manteca de cerdo | azúcar glas
+m 4m - v3 mambomix: Amasa todo menos la manteca.
+m 1h 50 v0: Fermenta.
+t 20m: Estira muy fino, unta la manteca, enrolla y forma 8 espirales.
+w 3h: Deja que crezcan mucho, tapadas.
+f 12m 170: Hornea en tandas y espolvorea azúcar glas.
+
+## Rosquillas de anís
+@ clasicos postre 10p 40m 199k 7/30/4 mf gluten,huevo
+> 300 g harina | 2 huevos | 80 g azúcar | 50 ml aceite de oliva suave | 30 ml anís | 1 sobre de levadura química | ralladura de 1 limón | aceite en espray
+m 20s - v4: Mezcla huevos, azúcar, aceite, anís y ralladura.
+m 1m - v3 mambomix: Añade harina y levadura y amasa.
+t 10m: Forma rosquillas con las manos untadas en aceite.
+f 8m 180: Pulveriza aceite y hazlas en tandas, vuelta a mitad.
+
+## Magdalenas
+@ clasicos postre 12p 40m 242k 14/25/4 mf gluten,huevo,lacteos
+> 3 huevos | 150 g azúcar | 150 ml aceite de girasol | 100 ml leche | 200 g harina | 1 sobre de levadura química | ralladura de 1 limón
+m 3m 37 v4 mariposa: Bate huevos y azúcar hasta que blanqueen.
+m 20s - v3: Añade aceite, leche y ralladura.
+m 15s - v3: Añade harina y levadura y mezcla lo justo.
+w 30m: Deja reposar la masa en la nevera.
+f 12m 160: Llena moldes de papel hasta 3/4 y hornea en tandas.
+
+## Muffins de arándanos
+@ clasicos postre 10p 35m 231k 9/33/4.5 mf gluten,huevo,lacteos
+> 250 g harina | 120 g azúcar | 2 huevos | 120 ml leche | 90 g mantequilla derretida | 150 g arándanos | 1 sobre de levadura química | pizca de sal
+m 20s - v4: Mezcla huevos, azúcar, leche y mantequilla.
+m 10s - v3: Añade harina, levadura y sal y mezcla lo justo.
+t 2m: Añade los arándanos con una espátula y reparte en moldes.
+f 16m 160: Hornea en tandas.
+
+## Cookies con pepitas de chocolate
+@ clasicos postre 16p 35m 195k 9/26/2.5 mf gluten,lacteos,huevo
+> 125 g mantequilla blanda | 100 g azúcar moreno | 50 g azúcar | 1 huevo | 220 g harina | 1/2 cdta bicarbonato | pizca de sal | 150 g pepitas de chocolate
+m 1m - v4: Bate mantequilla y azúcares.
+m 20s - v4: Añade el huevo.
+m 20s - v3 mambomix: Añade harina, bicarbonato y sal.
+m 10s - v2 mambomix: Añade las pepitas.
+t 5m: Haz bolas y aplástalas un poco sobre papel.
+f 9m 170: Hornea en tandas; salen blandas y endurecen al enfriar.
+
+## Galletas de mantequilla
+@ clasicos postre 20p 50m 157k 9/17/2 mf gluten,lacteos,huevo
+> 200 g mantequilla blanda | 100 g azúcar glas | 1 huevo | 300 g harina | 1 cdta vainilla
+m 1m - v4: Bate mantequilla y azúcar.
+m 20s - v4: Añade huevo y vainilla.
+m 30s - v3 mambomix: Añade la harina.
+w 30m: Enfría la masa.
+t 8m: Estira y corta las galletas.
+f 8m 160: Hornea en tandas.
+
+## Galletas de avena
+@ clasicos postre 16p 30m 150k 6.5/20/3 mf gluten,lacteos,huevo
+> 150 g copos de avena | 100 g harina | 100 g mantequilla blanda | 80 g azúcar moreno | 1 huevo | 60 g pasas | 1 cdta canela | 1/2 cdta bicarbonato
+m 1m - v4: Bate mantequilla y azúcar.
+m 20s - v4: Añade el huevo.
+m 30s - v2 mambomix: Añade el resto y mezcla.
+t 5m: Haz montoncitos sobre papel.
+f 10m 165: Hornea en tandas.
+
+## Bizcocho de chocolate
+@ clasicos postre 8p 50m 374k 18/46/7 mf gluten,huevo,lacteos
+> 3 huevos | 180 g azúcar | 120 ml aceite de girasol | 150 ml leche | 180 g harina | 40 g cacao puro | 1 sobre de levadura química
+m 3m 37 v4 mariposa: Bate huevos y azúcar.
+m 20s - v3: Añade aceite y leche.
+m 15s - v3: Añade harina, cacao y levadura.
+t 2m: Vierte en un molde de 18 cm que quepa en la cesta.
+f 32m 160: Hornea; comprueba con un palillo.
+
+## Bizcocho de naranja
+@ clasicos postre 8p 50m 319k 13/45/5.5 mf gluten,huevo
+> 1 naranja entera | 3 huevos | 200 g azúcar | 100 ml aceite de girasol | 220 g harina | 1 sobre de levadura química
+m 30s - v8: Tritura la naranja con piel, sin pepitas.
+m 1m - v4: Añade huevos, azúcar y aceite.
+m 15s - v3: Añade harina y levadura.
+f 32m 160: Hornea en un molde de 18 cm.
+
+## Bizcocho de calabacín y limón
+@ clasicos postre 8p 50m 291k 13/38/5.5 mf gluten,huevo
+> 250 g calabacín | 3 huevos | 160 g azúcar | 100 ml aceite de girasol | 220 g harina | 1 sobre de levadura química | ralladura de 1 limón
+m 5s - v5: Ralla el calabacín.
+m 1m - v4: Añade huevos, azúcar, aceite y ralladura.
+m 15s - v3: Añade harina y levadura.
+f 34m 160: Hornea en un molde de 18 cm.
+
+## Bizcocho de limón y amapola
+@ clasicos postre 8p 50m 322k 14/43/6 mf gluten,huevo,lacteos
+> 3 huevos | 180 g azúcar | 1 yogur natural | 100 ml aceite de girasol | 220 g harina | 2 cdas semillas de amapola | 1 sobre de levadura química | ralladura de 2 limones
+m 3m 37 v4 mariposa: Bate huevos y azúcar.
+m 20s - v3: Añade yogur, aceite y ralladura.
+m 15s - v3: Añade harina, levadura y amapola.
+f 32m 160: Hornea en un molde de 18 cm.
+
+## Bizcocho marmolado
+@ clasicos postre 8p 50m 326k 14/44/6 mf gluten,huevo,lacteos
+> 3 huevos | 180 g azúcar | 1 yogur natural | 100 ml aceite de girasol | 220 g harina | 1 sobre de levadura química | 2 cdas cacao puro | 2 cdas leche
+m 3m 37 v4 mariposa: Bate huevos y azúcar.
+m 20s - v3: Añade yogur y aceite.
+m 15s - v3: Añade harina y levadura; pon la mitad en el molde.
+m 10s - v3: Añade cacao y leche a lo que queda y mezcla.
+t 1m: Vierte encima y haz remolinos con un palillo.
+f 32m 160: Hornea en un molde de 18 cm.
+
+## Bizcocho de plátano
+@ clasicos postre 8p 55m 290k 10/45/5 mf gluten,huevo
+> 3 plátanos muy maduros | 2 huevos | 100 g azúcar moreno | 80 ml aceite de girasol | 220 g harina | 1 cdta bicarbonato | 1 cdta canela
+m 10s - v4: Tritura los plátanos.
+m 20s - v4: Añade huevos, azúcar y aceite.
+m 15s - v3: Añade harina, bicarbonato y canela.
+f 38m 155: Hornea en un molde alargado que quepa en la cesta.
+
+## Brownie
+@ clasicos postre 9p 40m 344k 22/31/5.5 mf gluten,lacteos,huevo,frutos_secos
+> 150 g chocolate negro | 120 g mantequilla | 3 huevos | 150 g azúcar | 70 g harina | 80 g nueces
+m 3m 50 v2: Funde chocolate y mantequilla.
+m 30s - v4: Añade huevos y azúcar.
+m 15s - v3: Añade la harina.
+m 5s - v2: Añade las nueces troceadas.
+f 22m 160: Hornea en un molde cuadrado de 18 cm; el centro debe quedar húmedo.
+
+## Coulant de chocolate
+@ clasicos postre 4p 25m 404k 28/32/6 mf gluten,lacteos,huevo
+> 100 g chocolate negro | 80 g mantequilla | 2 huevos | 50 g azúcar | 30 g harina
+m 3m 50 v2: Funde chocolate y mantequilla.
+m 30s - v4: Añade huevos, azúcar y harina.
+t 2m: Reparte en 4 moldes engrasados.
+f 9m 190: Hornea y desmolda enseguida.
+
+## Tarta de queso al horno
+@ clasicos postre 8p 1h10 449k 33/30/8 mf gluten,lacteos,huevo
+> 150 g galletas | 60 g mantequilla | 500 g queso crema | 3 huevos | 150 g azúcar | 200 ml nata | 1 cda harina
+m 10s - v7: Tritura las galletas.
+m 1m 60 v2: Añade la mantequilla; forra la base de un molde de 18 cm.
+m 30s - v4: Mezcla queso, huevos, azúcar, nata y harina.
+f 40m 150: Hornea; deja dentro 10 minutos más al apagar.
+w 4h: Enfría en la nevera.
+
+## Tarta de manzana
+@ clasicos postre 8p 1h 301k 13/42/4 mf gluten,lacteos,huevo
+> 1 masa quebrada | 300 ml crema pastelera | 3 manzanas | 2 cdas mermelada de albaricoque
+t 10m: Forra un molde de 18 cm con la masa, pon la crema y cubre con manzana en láminas.
+f 30m 170: Hornea.
+m 1m 60 v1: Calienta la mermelada con una cucharada de agua y pinta la tarta.
+
+## Tarta de Santiago
+@ clasicos postre 8p 50m 329k 17/34/10 mf huevo,frutos_secos
+> 250 g almendra cruda | 250 g azúcar | 4 huevos | ralladura de 1 limón | 1/2 cdta canela | azúcar glas
+m 15s - v8: Muele la almendra.
+m 30s - v4: Añade azúcar, huevos, ralladura y canela.
+f 30m 160: Hornea en un molde de 18 cm.
+t 2m: Cuando enfríe, pon la cruz de Santiago y espolvorea azúcar glas.
+
+## Tarta de la abuela
+@ clasicos postre 10p 30m 301k 13/40/6 m gluten,lacteos,huevo
+> 250 g galletas María | 500 ml leche | 2 yemas de huevo | 80 g azúcar | 30 g maicena | 200 g chocolate negro | 100 ml nata | leche para mojar
+m 8m 90 v4: Cuece leche, yemas, azúcar y maicena hasta que espese; reserva la crema.
+m 4m 50 v2: Funde chocolate con nata.
+t 10m: Monta capas de galletas mojadas en leche y crema y termina con chocolate.
+w 4h: Enfría en la nevera.
+
+## Tarta de tres chocolates
+@ clasicos postre 10p 45m 426k 30/33/6 m gluten,lacteos
+> 150 g galletas | 60 g mantequilla | 150 g chocolate negro | 150 g chocolate con leche | 150 g chocolate blanco | 750 ml nata | 750 ml leche | 3 sobres de cuajada
+m 10s - v7: Tritura las galletas.
+m 1m 60 v2: Añade la mantequilla y forra la base de un molde.
+m 7m 90 v3: Cuece chocolate negro con 250 ml de nata, 250 ml de leche y 1 sobre de cuajada; vierte y enfría 15 minutos.
+m 7m 90 v3: Repite con el chocolate con leche y vierte con cuidado encima.
+m 7m 90 v3: Repite con el chocolate blanco.
+w 4h: Enfría en la nevera.
+
+## Tarta de limón y merengue
+@ clasicos postre 8p 1h 320k 12/48/5 mo gluten,huevo,lacteos
+> 150 g galletas | 60 g mantequilla | 4 yemas de huevo | 150 g azúcar | 120 ml zumo de limón | 40 g maicena | 250 ml agua | 3 claras de huevo | 120 g azúcar para el merengue
+m 10s - v7: Tritura galletas y mezcla con la mantequilla; forra un molde apto para el horno-micro.
+m 8m 90 v4: Cuece yemas, azúcar, zumo, maicena y agua hasta que espese; vierte sobre la base.
+m 4m - v4 mariposa: Lava la jarra y monta las claras con el azúcar.
+o 3m G: Cubre con el merengue y dóralo con el grill, sin metal.
+w 3h: Enfría en la nevera.
+
+## Tiramisú
+@ clasicos postre 8p 30m 342k 22/30/6 m gluten,lacteos,huevo
+> 250 g mascarpone | 3 yemas de huevo | 100 g azúcar | 200 ml nata para montar | 200 g bizcochos de soletilla | 250 ml café frío | cacao puro
+m 6m 70 v3: Calienta yemas y azúcar hasta que espesen.
+m 30s - v3: Añade el mascarpone.
+m 1m - v4 mariposa: Lava la jarra, monta la nata y mézclala con la crema a mano.
+t 10m: Alterna bizcochos mojados en café y crema.
+w 4h: Enfría y espolvorea cacao al servir.
+
+## Panna cotta
+@ clasicos postre 6p 15m 318k 26/18/3 m lacteos
+> 500 ml nata | 100 ml leche | 70 g azúcar | 3 hojas de gelatina | 1 cdta vainilla | 200 g frutos rojos
+t 5m: Hidrata la gelatina en agua fría.
+m 6m 80 v2: Calienta nata, leche, azúcar y vainilla.
+m 20s - v2: Añade la gelatina escurrida.
+w 4h: Reparte en vasitos y enfría; sirve con frutos rojos.
+
+## Mousse de chocolate rápida
+@ clasicos postre 6p 15m 374k 30/22/4 m lacteos
+> 200 g chocolate negro | 300 ml nata para montar fría | 1 cda azúcar
+m 3m 50 v2: Funde el chocolate con 100 ml de nata y deja templar.
+m 1m - v4 mariposa: Lava y enfría la jarra; monta los 200 ml de nata con el azúcar.
+t 3m: Mezcla con cuidado las dos cosas.
+w 2h: Enfría en vasitos.
+
+## Mousse de limón
+@ clasicos postre 6p 10m 307k 15/37/6 m lacteos
+> 370 g leche condensada | 200 ml nata para montar | 3 limones (zumo y ralladura)
+m 30s - v4: Mezcla leche condensada y zumo; espesa sola.
+m 1m - v4 mariposa: Añade la nata y bate hasta que esté esponjosa.
+w 2h: Reparte, pon ralladura y enfría.
+
+## Mousse de fresa
+@ clasicos postre 6p 15m 215k 15/18/2 m lacteos
+> 400 g fresas | 300 ml nata para montar fría | 80 g azúcar | 4 hojas de gelatina
+t 5m: Hidrata la gelatina.
+m 30s - v8: Tritura fresas y azúcar.
+m 2m 60 v2: Calienta un poco y añade la gelatina; deja templar.
+m 1m - v4 mariposa: Añade la nata y bate.
+w 3h: Reparte y enfría.
+
+## Flan de queso
+@ clasicos postre 8p 40m 310k 14/36/10 m huevo,lacteos
+> 250 g queso crema | 4 huevos | 370 g leche condensada | 400 ml leche | 80 g caramelo líquido
+m 30s - v5: Mezcla todo menos el caramelo.
+t 3m: Reparte el caramelo y la mezcla en flaneras que quepan en la vaporera y tápalas.
+m 30m 120 v1 vaporera: Con 500 ml de agua en la jarra, cuece al vapor.
+w 4h: Enfría antes de desmoldar.
+
+## Flan de café
+@ clasicos postre 6p 35m 194k 6/28/7 m huevo,lacteos
+> 4 huevos | 400 ml leche | 100 ml café fuerte | 100 g azúcar | 60 g caramelo líquido
+m 20s - v4: Mezcla huevos, leche, café y azúcar.
+t 3m: Reparte caramelo y mezcla en flaneras y tápalas.
+m 25m 120 v1 vaporera: Con 500 ml de agua en la jarra, cuece al vapor.
+w 3h: Enfría antes de desmoldar.

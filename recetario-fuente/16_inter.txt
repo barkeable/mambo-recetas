@@ -1,0 +1,326 @@
+## Cơm tấm
+@ inter carne 4p 12h40 554k 18/66/32 mg pescado
+> 300 g arroz jazmín | 4 chuletas finas de cerdo | 3 cdas salsa de pescado | 2 cdas azúcar | 2 dientes de ajo | 1 tallo de hierba limón | 1 pepino | 2 tomates | 1 lima | 1 chile | 1 l agua
+m 10s - v6: Tritura ajo, hierba limón, 2 cucharadas de salsa de pescado y el azúcar.
+w 12h: Marina las chuletas en la nevera.
+m 8m 100 v1: Hierve el agua.
+m 14m 100 v4 cestillo: Cuece el arroz y escurre.
+g 6m max cerrada: Haz las chuletas en la plancha.
+t 3m: Sirve con pepino, tomate y una salsa de lima, chile y el resto de la salsa de pescado.
+
+## Gỏi cuốn de gambas
+@ inter pescado 4p 30m 278k 6/40/16 m marisco,cacahuete,soja,gluten
+> 12 hojas de papel de arroz | 200 g gambas cocidas | 100 g fideos de arroz finos | lechuga | menta | cilantro | 2 cdas salsa hoisin | 2 cdas crema de cacahuete | 50 ml agua | 1 l agua para los fideos
+m 8m 100 v1: Hierve el agua.
+m 3m 98 v0 cestillo: Cuece los fideos en el cestillo y enfríalos.
+m 2m 60 v3: Lava la jarra y calienta hoisin, crema de cacahuete y agua para la salsa.
+t 15m: Moja cada hoja de arroz, rellena con lechuga, fideos, hierbas y gambas y enrolla.
+
+## Pollo kung pao
+@ inter carne 4p 30m 362k 18/12/38 m cacahuete,soja,gluten,sulfitos
+> 600 g pechuga de pollo en dados | 60 g cacahuetes | 6 chiles secos | 1 cdta pimienta de Sichuan | 2 dientes de ajo | 1 trozo de jengibre | 3 cebolletas | 2 cdas salsa de soja | 1 cda vinagre negro | 1 cda vino de Shaoxing | 1 cda azúcar | 1 cdta maicena | 30 g aceite de girasol
+m 3m 120 v1: Fríe chiles y pimienta de Sichuan en el aceite.
+m 6m 120 v1 mariposa: Añade el pollo, ajo y jengibre.
+m 3m 110 v1 mariposa: Añade la salsa (soja, vinagre, vino, azúcar y maicena disuelta), cacahuetes y cebolleta.
+
+## Cerdo agridulce cantonés
+@ inter carne 4p 35m 382k 14/36/28 mf huevo,soja,gluten
+> 500 g lomo de cerdo en dados | 40 g maicena | 1 huevo | 1 pimiento rojo | 1 pimiento verde | 1 cebolla | 150 g piña | 3 cdas kétchup | 3 cdas vinagre de arroz | 3 cdas azúcar | 1 cda salsa de soja | aceite en espray
+t 5m: Reboza el cerdo en huevo y maicena.
+f 12m 200: Pulveriza aceite y hazlo en tandas.
+m 5m 120 v1 mariposa: Saltea pimientos y cebolla con un poco de aceite.
+m 4m 100 v1 mariposa: Añade piña y la salsa y cuece hasta que brille.
+t 1m: Mezcla con el cerdo justo al servir.
+
+## Mapo tofu
+@ inter verdura 4p 25m 282k 18/8/22 m soja,gluten
+> 400 g tofu sedoso | 200 g carne picada de cerdo | 2 cdas pasta de habas picante (doubanjiang) | 2 dientes de ajo | 1 trozo de jengibre | 1 cdta pimienta de Sichuan molida | 250 ml caldo de pollo | 1 cdta maicena | 1 cda salsa de soja | 2 cebolletas | 20 g aceite de girasol
+m 5s - v6: Pica ajo y jengibre.
+m 6m 120 v1 mariposa: Sofríe con el aceite, la carne y la pasta de habas.
+m 5m 100 v1 mariposa: Añade caldo, soja y maicena disuelta.
+m 4m 90 v1 mariposa: Añade el tofu en dados con cuidado; termina con pimienta y cebolleta.
+
+## Ternera con brócoli
+@ inter carne 4p 30m 302k 14/12/32 m moluscos,soja,gluten
+> 500 g ternera en tiras | 1 brócoli | 2 dientes de ajo | 1 trozo de jengibre | 2 cdas salsa de ostras | 2 cdas salsa de soja | 1 cdta maicena | 1 cdta azúcar | 20 g aceite de girasol | 600 ml agua
+m 8m 120 v1 vaporera: Cuece el brócoli al vapor 8 minutos; vacía la jarra.
+m 6m 120 v1 mariposa: Saltea la ternera con aceite, ajo y jengibre.
+m 3m 100 v1 mariposa: Añade salsas, azúcar, maicena disuelta y el brócoli.
+
+## Pollo general Tso
+@ inter carne 4p 35m 382k 14/30/34 mf huevo,soja,gluten
+> 600 g contramuslos de pollo en dados | 1 huevo | 50 g maicena | 3 cdas salsa de soja | 2 cdas vinagre de arroz | 2 cdas azúcar | 1 cda salsa hoisin | 4 chiles secos | 2 dientes de ajo | 1 trozo de jengibre | aceite en espray
+t 5m: Reboza el pollo en huevo y maicena.
+f 14m 200: Pulveriza aceite y hazlo en tandas.
+m 3m 110 v1: Fríe chiles, ajo y jengibre con un poco de aceite.
+m 4m 100 v2: Añade soja, vinagre, azúcar, hoisin y 1 cucharadita de maicena disuelta.
+t 1m: Mezcla con el pollo.
+
+## Dumplings al vapor
+@ inter masa 4p 1h10 420k 12/56/22 m gluten,soja,sesamo
+> 300 g harina | 150 ml agua caliente | 300 g carne picada de cerdo | 200 g col china | 2 cebolletas | 1 trozo de jengibre | 2 cdas salsa de soja | 1 cda aceite de sésamo | 700 ml agua para el vapor
+m 2m - v3 mambomix: Amasa harina y agua caliente.
+w 30m: Deja reposar tapada.
+m 10s - v5: Lava la jarra y pica col, cebolleta y jengibre; mezcla con carne, soja y sésamo.
+t 20m: Estira 24 discos y cierra los dumplings.
+m 12m 120 v1 vaporera: Cuécelos al vapor sobre papel en tandas.
+
+## Wonton en caldo
+@ inter sopa 4p 45m 322k 10/34/24 m gluten,marisco,soja,huevo
+> 24 obleas de wonton | 250 g carne picada de cerdo | 100 g gambas | 2 cebolletas | 1 trozo de jengibre | 2 cdas salsa de soja | 1,2 l caldo de pollo | 2 bok choy
+m 10s - v5: Pica gambas, cebolleta y jengibre; mezcla con la carne y la soja.
+t 15m: Rellena y cierra los wonton.
+m 12m 100 v1: Calienta el caldo.
+m 6m 98 v0 cestillo: Cuece los wonton en el cestillo dentro del caldo.
+m 2m 98 v0: Añade el bok choy y sirve.
+
+## Fideos dan dan
+@ inter arroz 4p 30m 558k 22/66/24 m gluten,sesamo,soja,cacahuete
+> 320 g fideos de trigo | 200 g carne picada de cerdo | 2 cdas pasta de sésamo | 2 cdas salsa de soja | 1 cda aceite de chile | 1 cda vinagre negro | 1/2 cdta pimienta de Sichuan | 30 g cacahuetes picados | 2 bok choy | 1,5 l agua
+m 10s - v3: Mezcla pasta de sésamo, soja, aceite de chile y vinagre; reparte en cuencos.
+m 6m 120 v1 mariposa: Dora la carne con un poco de aceite y la pimienta.
+m 10m 100 v1: Lava la jarra y hierve el agua.
+m 5m 100 v1 mambomix: Cuece fideos y bok choy.
+t 2m: Reparte sobre la salsa con la carne y los cacahuetes.
+
+## Sopa agripicante
+@ inter sopa 4p 25m 150k 6/12/12 m soja,gluten,huevo
+> 1 l caldo de pollo | 150 g tofu firme | 100 g setas shiitake | 100 g brotes de bambú | 2 huevos | 3 cdas vinagre negro | 2 cdas salsa de soja | 1 cdta pimienta blanca | 2 cdas maicena
+m 10m 100 v1: Calienta el caldo con setas y bambú en tiras.
+m 5m 98 v1 mambomix: Añade tofu, vinagre, soja, pimienta y maicena disuelta.
+m 1m 95 v1: Añade los huevos batidos en hilo.
+
+## Huevos al té
+@ inter verdura 6p 12h50 75k 5/1/6.5 m huevo,soja,gluten
+> 6 huevos | 2 cdas té negro | 3 cdas salsa de soja | 2 anises estrellados | 1 rama de canela | 800 ml agua
+m 10m 120 v1 vaporera: Cuece los huevos al vapor.
+t 3m: Golpéalos para agrietar la cáscara sin pelarlos.
+m 30m 90 v0: Cuécelos en agua con té, soja y especias.
+w 12h: Déjalos en el líquido y pélalos al servir.
+
+## Char siu
+@ inter carne 4p 12h40 422k 22/18/38 mf soja,gluten,sulfitos
+> 800 g presa o aguja de cerdo | 3 cdas salsa hoisin | 2 cdas salsa de soja | 2 cdas miel | 1 cda vino de Shaoxing | 1 cdta cinco especias | 2 dientes de ajo
+m 10s - v6: Tritura todo menos la carne.
+w 12h: Marina la carne en tiras gruesas.
+f 25m 180: Ásala pintándola con la marinada a mitad.
+m 3m 100 v1: Reduce el resto de marinada y glasea.
+
+## Pollo a la naranja
+@ inter carne 4p 35m 364k 12/30/34 mf huevo,soja,gluten
+> 600 g pechuga de pollo en dados | 1 huevo | 50 g maicena | 2 naranjas | 2 cdas salsa de soja | 2 cdas azúcar | 1 cda vinagre de arroz | 1 trozo de jengibre | aceite en espray
+t 5m: Reboza el pollo en huevo y maicena.
+f 14m 200: Pulveriza aceite y hazlo en tandas.
+m 6m 100 v2: Cuece zumo y ralladura de naranja, soja, azúcar, vinagre, jengibre y 1 cucharadita de maicena.
+t 1m: Mezcla con el pollo.
+
+## Salmón miso
+@ inter pescado 4p 24h15 340k 20/8/32 o pescado,soja
+> 4 lomos de salmón | 3 cdas miso blanco | 2 cdas mirin | 1 cda azúcar
+t 3m: Mezcla miso, mirin y azúcar y unta el salmón.
+w 24h: Marina en la nevera.
+o 9m G: Quita el exceso y hazlo con el grill en una fuente apta, sin metal.
+
+## Gyudon
+@ inter carne 4p 40m 560k 16/76/28 m soja,gluten,pescado
+> 300 g arroz japonés | 400 g ternera en lonchas muy finas | 1 cebolla | 250 ml caldo dashi | 3 cdas salsa de soja | 2 cdas mirin | 1 cda azúcar | jengibre encurtido | 400 ml agua
+m 18m 100 v0: Cuece el arroz lavado con el agua y deja reposar tapado.
+m 6m 100 v1 mambomix: Lava la jarra y cuece cebolla en juliana con dashi, soja, mirin y azúcar.
+m 3m 95 v1 mambomix: Añade la ternera.
+t 2m: Sirve sobre el arroz con jengibre.
+
+## Oyakodon
+@ inter carne 4p 40m 558k 14/74/34 m huevo,soja,gluten,pescado
+> 300 g arroz japonés | 400 g contramuslos de pollo | 1 cebolla | 4 huevos | 250 ml caldo dashi | 3 cdas salsa de soja | 2 cdas mirin | 1 cda azúcar | 2 cebolletas | 400 ml agua
+m 18m 100 v0: Cuece el arroz lavado con el agua y reposa.
+m 10m 100 v1 mambomix: Lava la jarra y cuece cebolla y pollo en dados con dashi, soja, mirin y azúcar.
+m 2m 85 v1 mariposa: Añade los huevos batidos sin mezclar mucho.
+t 1m: Sirve sobre el arroz con cebolleta.
+
+## Katsu curry
+@ inter carne 4p 50m 752k 24/96/38 mf gluten,huevo,lacteos
+> 4 filetes de cerdo o pollo | 30 g harina | 1 huevo | 80 g panko | 30 g mantequilla | 3 cdas harina para el curry | 2 cdas curry en polvo | 1 cebolla | 1 zanahoria | 1 patata | 600 ml caldo | 1 cda miel | 300 g arroz japonés | 400 ml agua | aceite en espray
+m 18m 100 v0: Cuece el arroz con el agua y reserva.
+m 5s - v4: Lava la jarra y trocea cebolla, zanahoria y patata.
+m 5m 120 v1: Sofríe con la mantequilla, la harina y el curry.
+m 20m 100 v1 mambomix: Añade caldo y miel y cuece.
+t 5m: Empana la carne con harina, huevo y panko.
+f 14m 200: Pulveriza aceite y hazla; corta y sirve con arroz y curry.
+
+## Yakisoba
+@ inter arroz 4p 25m 478k 14/64/24 m gluten,soja,pescado
+> 400 g fideos yakisoba | 300 g cerdo en tiras | 1/4 col | 1 zanahoria | 1 cebolla | 4 cdas salsa yakisoba | 20 g aceite de girasol
+m 5m 120 v1 mariposa: Saltea el cerdo con el aceite.
+m 5m 120 v1 mariposa: Añade col, zanahoria y cebolla en tiras.
+m 4m 110 v1 mambomix: Añade fideos y salsa.
+* La salsa yakisoba suele llevar soja, trigo y anchoa.
+
+## Miso ramen
+@ inter sopa 4p 35m 530k 18/66/26 m gluten,soja,lacteos
+> 1,5 l caldo de pollo | 4 cdas miso | 300 g fideos ramen | 200 g carne picada de cerdo | 150 g maíz dulce | 100 g brotes de judía mungo | 2 cebolletas | 2 dientes de ajo | 20 g mantequilla
+m 6m 120 v1 mariposa: Dora carne y ajo.
+m 12m 100 v1: Añade caldo y miso.
+m 4m 100 v1 mambomix: Añade los fideos.
+t 2m: Sirve con maíz, brotes, cebolleta y una nuez de mantequilla.
+
+## Okonomiyaki
+@ inter verdura 4p 35m 454k 22/46/18 mf gluten,huevo,pescado,soja
+> 200 g harina | 2 huevos | 200 ml caldo dashi | 1/4 col | 150 g panceta en lonchas | 2 cebolletas | 4 cdas salsa okonomiyaki | 2 cdas mayonesa | copos de bonito seco
+m 5s - v4: Pica col y cebolleta.
+m 20s - v3: Añade harina, huevos y dashi.
+f 15m 180: Pon la masa en moldes engrasados, cubre con panceta y hazlos en tandas.
+t 2m: Cubre con salsa, mayonesa y bonito.
+
+## Gyozas
+@ inter masa 4p 45m 324k 12/36/18 mf gluten,soja,sesamo
+> 24 obleas de gyoza | 250 g carne picada de cerdo | 150 g col china | 2 cebolletas | 1 diente de ajo | 1 trozo de jengibre | 2 cdas salsa de soja | 1 cda aceite de sésamo | 700 ml agua | aceite en espray
+m 10s - v5: Pica col, cebolleta, ajo y jengibre; mezcla con carne, soja y sésamo.
+t 15m: Rellena y pliega las gyozas.
+m 10m 120 v1 vaporera: Cuécelas al vapor sobre papel.
+f 6m 200: Pulveriza aceite y dora la base en tandas.
+
+## Sopa de miso
+@ inter sopa 4p 10m 75k 3/5/7 m soja,pescado
+> 800 ml caldo dashi | 3 cdas miso | 150 g tofu sedoso | 1 cda alga wakame | 2 cebolletas
+m 6m 90 v1: Calienta el dashi con la wakame.
+m 30s - v2: Añade el miso disuelto; no lo hiervas.
+t 1m: Sirve con tofu en dados y cebolleta.
+
+## Onigiri
+@ inter arroz 4p 45m 438k 6/84/12 m pescado,huevo
+> 400 g arroz japonés | 520 ml agua | 1 lata de atún | 2 cdas mayonesa | 2 hojas de alga nori | sal
+m 18m 100 v0: Cuece el arroz lavado con el agua.
+w 15m: Deja reposar tapado.
+t 15m: Con las manos mojadas y saladas, forma triángulos rellenos de atún con mayonesa y envuélvelos en nori.
+
+## Tamagoyaki
+@ inter verdura 4p 20m 146k 10/4/10 mf huevo,soja,gluten,pescado
+> 6 huevos | 2 cdas caldo dashi | 1 cda azúcar | 1 cda salsa de soja | 1 cda mirin
+m 15s - v3: Mezcla todo sin batir mucho.
+f 12m 160: Cuaja en un molde rectangular engrasado y enróllalo templado con film para darle forma.
+
+## Chawanmushi
+@ inter verdura 4p 25m 118k 6/4/12 m huevo,marisco,soja,gluten,pescado
+> 3 huevos | 400 ml caldo dashi | 1 cda salsa de soja | 1 cda mirin | 100 g gambas peladas | 2 setas shiitake | 600 ml agua
+m 15s - v3: Mezcla huevos, dashi, soja y mirin y cuela.
+t 3m: Reparte gambas y setas en 4 tazas y cubre con la mezcla; tápalas con papel de aluminio.
+m 12m 120 v1 vaporera: Cuece al vapor con la tapa del vaso medidor quitada; deben quedar temblorosos.
+
+## Bibimbap
+@ inter arroz 4p 1h 586k 18/76/30 mfg gluten,soja,sesamo,huevo
+> 300 g arroz | 300 g ternera en tiras | 3 cdas salsa de soja | 1 cda azúcar | 2 cdas aceite de sésamo | 200 g espinacas | 1 zanahoria | 1 calabacín | 100 g brotes de judía mungo | 100 g setas | 4 huevos | 4 cdas gochujang | 400 ml agua
+m 18m 100 v0: Cuece el arroz con el agua y reserva.
+m 12m 120 v1 vaporera: Lava la jarra y cuece la verdura al vapor por separado.
+g 4m max cerrada: Haz la ternera marinada con soja, azúcar y sésamo.
+f 6m 180: Haz los huevos en moldecitos con la yema líquida.
+t 4m: Monta cuencos con arroz, verduras, carne, huevo y gochujang.
+
+## Bulgogi
+@ inter carne 4p 12h20 328k 16/14/32 mg soja,gluten,sesamo
+> 600 g ternera en lonchas finas | 4 cdas salsa de soja | 1 pera | 1 cda azúcar | 3 dientes de ajo | 1 cda aceite de sésamo | 1 cda sésamo | 2 cebolletas
+m 20s - v7: Tritura pera, ajo, soja, azúcar y aceite de sésamo.
+w 12h: Marina la carne.
+g 4m max cerrada: Hazla en la plancha en tandas; termina con sésamo y cebolleta.
+
+## Japchae
+@ inter arroz 4p 35m 420k 12/62/16 m soja,gluten,sesamo
+> 250 g fideos de boniato | 200 g ternera en tiras | 150 g espinacas | 1 zanahoria | 1 cebolla | 100 g setas | 3 cdas salsa de soja | 1 cda azúcar | 2 cdas aceite de sésamo | 1 cda sésamo | 1,5 l agua
+m 10m 100 v1: Hierve el agua.
+m 6m 98 v0 cestillo: Cuece los fideos en el cestillo y enjuágalos.
+m 6m 120 v1 mariposa: Vacía la jarra y saltea ternera y verduras en tiras con un poco de aceite.
+m 3m 100 v1 mambomix: Añade fideos, soja, azúcar y sésamo.
+
+## Kimchi jjigae
+@ inter sopa 4p 40m 352k 24/12/22 m soja,gluten,pescado,marisco
+> 400 g kimchi | 300 g panceta de cerdo | 300 g tofu firme | 1 cebolla | 1 cda gochujang | 1 cda gochugaru | 800 ml agua | 2 cebolletas
+m 8m 120 v1 mambomix: Rehoga panceta y kimchi.
+m 25m 98 v1 mambomix: Añade cebolla, gochujang, gochugaru y agua.
+m 5m 98 v0: Añade el tofu y la cebolleta.
+* El kimchi suele llevar salsa de pescado y gamba.
+
+## Tteokbokki
+@ inter arroz 4p 25m 436k 4/90/10 m gluten,soja,pescado
+> 500 g tteok (pastelitos de arroz) | 3 cdas gochujang | 1 cda gochugaru | 1 cda salsa de soja | 1 cda azúcar | 2 láminas de pastel de pescado | 2 cebolletas | 500 ml caldo
+m 6m 100 v1: Calienta caldo con gochujang, gochugaru, soja y azúcar.
+m 10m 98 v1 mambomix: Añade el tteok y el pastel de pescado en tiras.
+m 3m 98 v1 mambomix: Añade la cebolleta y deja que espese.
+
+## Pollo coreano picante
+@ inter carne 4p 40m 384k 16/26/34 m gluten,soja,sesamo
+> 600 g contramuslos de pollo | 3 cdas gochujang | 2 cdas salsa de soja | 2 dientes de ajo | 1 trozo de jengibre | 1 cda miel | 1/4 col | 1 boniato | 1 cebolla | 1 cda aceite de sésamo
+m 10s - v6: Tritura gochujang, soja, ajo, jengibre, miel y sésamo.
+m 8m 120 v1 mambomix: Rehoga el pollo en trozos con la mitad de la salsa.
+m 20m 100 v1 mambomix: Añade boniato, col, cebolla y el resto de salsa con 100 ml de agua.
+
+## Kimchi casero
+@ inter verdura 12p 3d 35k 0.5/6/1.5 m pescado
+> 1 col china | 60 g sal | 3 cdas gochugaru | 4 dientes de ajo | 1 trozo de jengibre | 2 cdas salsa de pescado | 4 cebolletas | 1 zanahoria | 1 cda azúcar | 1 cda harina de arroz | 100 ml agua
+t 10m: Corta la col, sálala y déjala 2 horas; enjuaga y escurre.
+m 3m 90 v2: Cuece harina de arroz y agua hasta que espese; deja templar.
+m 15s - v6: Añade gochugaru, ajo, jengibre, salsa de pescado y azúcar.
+t 10m: Mezcla con la col, la cebolleta y la zanahoria y aprieta en un tarro.
+w 2d: Fermenta a temperatura ambiente y luego guarda en la nevera.
+
+## Dal makhani
+@ inter legumbre 4p 1h50 386k 18/40/16 m lacteos
+> 200 g lentejas negras remojadas | 50 g alubias rojas remojadas | 1 cebolla | 300 g tomate triturado | 2 dientes de ajo | 1 trozo de jengibre | 40 g mantequilla | 100 ml nata | 2 cdtas garam masala | 1 cdta chile en polvo | 900 ml agua | sal
+m 1h20 98 v0: Cuece lentejas y alubias con el agua.
+t 2m: Escurre guardando el caldo.
+m 5s - v5: Pica cebolla, ajo y jengibre.
+m 6m 120 v1: Sofríe con la mantequilla y las especias.
+m 20m 98 v1 mambomix: Añade tomate, legumbres, un poco de caldo y sal.
+m 2m 90 v1 mambomix: Añade la nata.
+
+## Chana masala
+@ inter legumbre 4p 35m 334k 10/46/15 m -
+> 600 g garbanzos cocidos | 1 cebolla | 400 g tomate triturado | 2 dientes de ajo | 1 trozo de jengibre | 1 chile verde | 2 cdtas chana masala | 1 cdta comino | 30 g aceite de girasol | cilantro | sal
+m 5s - v5: Pica cebolla, ajo, jengibre y chile.
+m 8m 120 v1: Sofríe con el aceite y las especias.
+m 12m 100 v1: Añade el tomate.
+m 12m 98 v1 mambomix: Añade garbanzos y sal; termina con cilantro.
+
+## Palak paneer
+@ inter verdura 4p 35m 354k 26/12/18 mf lacteos
+> 500 g espinacas | 250 g paneer | 1 cebolla | 1 tomate | 2 dientes de ajo | 1 trozo de jengibre | 30 g mantequilla | 100 ml nata | 1 cdta garam masala | 1 cdta comino | sal
+f 8m 200: Dora el paneer en dados.
+m 8m 120 v1 vaporera: Cuece las espinacas al vapor; vacía la jarra.
+m 5s - v5: Pica cebolla, ajo, jengibre y tomate.
+m 6m 120 v1: Sofríe con la mantequilla y las especias.
+m 30s - v8: Añade espinacas y nata y tritura.
+m 3m 90 v1 mambomix: Añade el paneer.
+
+## Pollo biryani
+@ inter arroz 4p 13h20 610k 18/72/40 mf lacteos
+> 300 g arroz basmati | 600 g pollo troceado | 150 g yogur natural | 2 cdtas garam masala | 1 cdta cúrcuma | 1 cdta chile en polvo | 2 cebollas | 30 g ghee | 1 pizca de azafrán | menta | cilantro | 1 l agua | sal
+t 5m: Marina el pollo con yogur, especias y sal.
+w 12h: Déjalo en la nevera.
+f 15m 180: Haz una cebolla en juliana fina hasta que esté crujiente.
+m 6m 120 v1: Sofríe la otra cebolla picada con el ghee.
+m 20m 100 v1 mambomix: Añade el pollo con su marinada y 150 ml de agua.
+m 14m 100 v1: Añade el resto del agua, el arroz, el azafrán y la sal y cuece sin mover más.
+t 2m: Sirve con cebolla frita, menta y cilantro.
+
+## Rogan josh
+@ inter carne 4p 1h40 444k 28/10/38 m lacteos
+> 700 g cordero en dados | 150 g yogur natural | 1 cebolla | 3 dientes de ajo | 1 trozo de jengibre | 200 g tomate triturado | 2 cdtas chile de Cachemira | 4 vainas de cardamomo | 3 clavos | 1 rama de canela | 30 g ghee | 300 ml agua | sal
+m 5s - v5: Pica cebolla, ajo y jengibre.
+m 6m 120 v1: Sofríe con el ghee y las especias enteras.
+m 8m 120 v1 mambomix: Añade el cordero.
+m 1h20 98 v1 mambomix: Añade yogur, tomate, chile, agua y sal y cuece.
+
+## Korma de pollo
+@ inter carne 4p 45m 452k 28/12/38 m frutos_secos,lacteos
+> 600 g pechuga de pollo | 1 cebolla | 2 dientes de ajo | 1 trozo de jengibre | 50 g anacardos | 150 g yogur natural | 100 ml nata | 1 cdta garam masala | 1 cdta cúrcuma | 4 vainas de cardamomo | 30 g ghee | 200 ml agua | sal
+m 10s - v8: Muele los anacardos con 100 ml de agua; reserva.
+m 5s - v5: Pica cebolla, ajo y jengibre.
+m 6m 120 v1: Sofríe con el ghee y las especias.
+m 25m 98 v1 mariposa: Añade pollo en dados, yogur, el resto del agua y sal.
+m 4m 90 v1 mariposa: Añade la crema de anacardos y la nata.
+
+## Aloo gobi
+@ inter verdura 4p 40m 224k 8/32/6 m -
+> 500 g patatas | 1 coliflor | 1 cebolla | 1 tomate | 2 dientes de ajo | 1 trozo de jengibre | 1 cdta cúrcuma | 1 cdta comino | 1 cdta garam masala | 30 g aceite de girasol | 100 ml agua | cilantro | sal
+m 5s - v5: Pica cebolla, ajo, jengibre y tomate.
+m 6m 120 v1: Sofríe con el aceite y las especias.
+m 25m 100 v1 mambomix: Añade patata, coliflor en ramitos, agua y sal.
+t 1m: Termina con cilantro.

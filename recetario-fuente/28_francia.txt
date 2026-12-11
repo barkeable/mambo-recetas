@@ -1,0 +1,318 @@
+## Carottes Vichy
+@ francia verdura 4p 30m 120k 6/15/1.5 m lacteos ~ Las zanahorias glaseadas que llevan el nombre de la ciudad balneario
+> 600 g zanahorias | 30 g mantequilla | 1 cdta azúcar | 200 ml agua (con gas si quieres) | sal | perejil
+t 3m: Corta las zanahorias en rodajas finas.
+m 20m 100 v1 mariposa: Cuécelas con el agua, la mantequilla, el azúcar y sal, sin cubilete, hasta que el agua se evapore y queden brillantes.
+t 1m: Sirve con perejil picado.
+
+## Salade niçoise
+@ francia pescado 4p 30m 388k 28/10/24 m huevo,pescado,sulfitos ~ La ensalada de Niza con atún, huevo y aceitunas
+> 4 huevos | 600 ml agua | 200 g judías verdes finas | 4 tomates | 1 pimiento verde | 4 cebolletas | 200 g atún en aceite | 8 anchoas | 80 g aceitunas negras | albahaca | 60 ml aceite de oliva | 1 cda vinagre de vino | 1 diente de ajo | sal
+m 15m 120 v1 vaporera: Pon el agua y cuece al vapor los huevos y las judías verdes; enfríalos.
+m 10s - v5: Vacía la jarra y emulsiona el aceite, el vinagre, el ajo y sal.
+t 8m: Monta los tomates en cuartos, el pimiento y la cebolleta en aros, las judías, el atún, los huevos en cuartos, las anchoas, las aceitunas y la albahaca; aliña.
+
+## Salade lyonnaise
+@ francia carne 4p 25m 378k 30/14/13 mf huevo,gluten,mostaza,sulfitos ~ La ensalada de escarola, panceta y huevo de los bouchons de Lyon
+> 1 escarola rizada | 150 g panceta en tiras gruesas | 2 rebanadas de pan | 4 huevos | 500 ml agua | 1 chalota | 1 cda mostaza | 2 cdas vinagre de vino | 40 ml aceite de oliva | sal
+m 8m 120 v1 vaporera: Pon el agua y cuece los huevos en saquitos de film aceitado en la vaporera.
+f 8m 190: Dora la panceta y el pan en dados en un molde.
+m 10s - v5: Vacía la jarra, pica la chalota y emulsiona con la mostaza, el vinagre, el aceite y sal.
+t 3m: Mezcla la escarola con la vinagreta, la panceta y los picatostes, y pon un huevo encima de cada plato.
+
+## Salade de chèvre chaud
+@ francia verdura 4p 20m 447k 31/27/15 mf gluten,lacteos,frutos_secos,mostaza,sulfitos ~ La ensalada de queso de cabra caliente de los cafés franceses
+> 8 rebanadas de baguette | 250 g rulo de queso de cabra | 1 cda miel | tomillo | 150 g lechugas variadas | 40 g nueces | 40 ml aceite de oliva | 1 cda vinagre balsámico | 1 cdta mostaza | sal
+t 2m: Pon una rodaja de queso sobre cada pan con unas gotas de miel y tomillo.
+f 6m 190: Hornea hasta que el queso se dore un poco.
+m 10s - v5: Emulsiona el aceite, el vinagre, la mostaza y sal.
+t 3m: Aliña la lechuga y pon las nueces y las tostas calientes encima.
+
+## Céleri rémoulade
+@ francia verdura 4p 50m 339k 31/12/3 m apio,huevo,mostaza,sulfitos ~ El apio nabo con mayonesa de mostaza de las charcuterías
+> 1 yema | 1 cda mostaza de Dijon | 1 cda vinagre | 120 ml aceite de girasol | sal | 1 apio nabo (500 g) | 1 limón | perejil
+m 1m - v4: Pon la yema, la mostaza, el vinagre y sal y añade el aceite en hilo hasta tener una mayonesa con mucha mostaza.
+t 8m: Pela el apio nabo, córtalo en tiras finas y riégalo con el zumo de limón.
+t 2m: Mézclalo con la salsa y el perejil picado.
+w 30m: Deja reposar en la nevera.
+
+## Vinaigrette de mostaza
+@ francia salsa 6p 5m 138k 15/0.5/0.3 m mostaza,sulfitos ~ El aliño básico de la cocina francesa
+> 1 chalota (opcional) | 1 cda mostaza de Dijon | 2 cdas vinagre de vino | 90 ml aceite de oliva | sal | pimienta
+m 3s - v5: Pica la chalota.
+m 20s - v4: Añade la mostaza, el vinagre, sal y pimienta y luego el aceite en hilo por la boca.
+* Aguanta una semana en un tarro en la nevera.
+
+## Sauce béarnaise
+@ francia salsa 4p 25m 318k 34/1/2 m huevo,lacteos,sulfitos ~ La salsa de mantequilla y estragón para la carne
+> 1 chalota | 2 cdas estragón | 50 ml vinagre de vino blanco | 50 ml vino blanco | pimienta | 3 yemas | 150 g mantequilla en dados | sal | perifollo
+m 3s - v5: Pica la chalota y la mitad del estragón.
+m 6m 100 v1: Añade el vinagre, el vino y pimienta y reduce sin cubilete hasta que quede una cucharada de líquido.
+w 5m: Deja templar.
+m 6m 80 v4: Añade las yemas, la mantequilla y sal y cuece hasta que espese como una mayonesa ligera.
+t 1m: Añade el resto del estragón picado y el perifollo.
+
+## Beurre blanc
+@ francia salsa 4p 15m 294k 32/1/0.5 m lacteos,sulfitos ~ La salsa de mantequilla del valle del Loira, para pescado
+> 2 chalotas | 60 ml vino blanco seco | 60 ml vinagre de vino blanco | 1 cda nata | 150 g mantequilla fría en dados | sal | pimienta blanca
+m 3s - v5: Pica las chalotas.
+m 8m 100 v1: Añade el vino y el vinagre y reduce sin cubilete hasta que casi no quede líquido.
+m 1m 80 v3: Añade la nata.
+m 4m 70 v3: Añade la mantequilla fría poco a poco por la boca hasta que emulsione; pon sal y pimienta.
+* No la dejes hervir o se corta.
+
+## Sauce gribiche
+@ francia salsa 6p 20m 257k 27/0.5/3 m huevo,mostaza,sulfitos ~ La salsa de huevo cocido y hierbas para pescado y verduras
+> 3 huevos | 600 ml agua | 1 cda mostaza | 1 cda vinagre | 150 ml aceite de girasol | 1 cda alcaparras | 3 pepinillos | perejil | estragón | cebollino | sal
+m 12m 120 v1 vaporera: Pon el agua y cuece los huevos al vapor; enfríalos y pélalos.
+m 10s - v4: Vacía y seca la jarra; pon las yemas cocidas, la mostaza, el vinagre y sal y mezcla.
+m 1m - v4: Añade el aceite en hilo hasta que emulsione.
+m 4s - v4: Añade las claras, las alcaparras, los pepinillos y las hierbas y pica en trozos.
+
+## Tarte tatin
+@ francia postre 8p 1h30 327k 15/46/2 of gluten,lacteos ~ La tarta de manzana al revés de las hermanas Tatin
+> 120 g azúcar | 2 cdas agua | 60 g mantequilla | 6 manzanas | 1 lámina de hojaldre
+o 4m P100: Haz un caramelo con el azúcar y el agua en un recipiente de vidrio apto, vigilando; viértelo con cuidado en un molde de 18 cm y añade la mantequilla en trozos.
+t 10m: Pela las manzanas, córtalas en cuartos y colócalas de pie, muy apretadas, sobre el caramelo.
+f 25m 180: Hornea para que las manzanas se ablanden y se empapen de caramelo.
+t 2m: Cubre con el hojaldre, metiendo los bordes por dentro, y pínchalo.
+f 20m 190: Hornea hasta que el hojaldre esté dorado.
+w 10m: Deja reposar y dale la vuelta sobre un plato con cuidado.
+
+## Tarte aux pommes fine
+@ francia postre 6p 50m 306k 16/38/2.5 mf gluten,lacteos ~ La tarta fina de manzana de las pastelerías francesas
+> 1 lámina de hojaldre | 3 manzanas | 30 g mantequilla | 40 g azúcar | 2 cdas mermelada de albaricoque
+t 3m: Corta un disco de hojaldre de 18 cm y pínchalo.
+t 8m: Corta las manzanas peladas en láminas muy finas y colócalas en espiral.
+m 1m 60 v1: Funde la mantequilla.
+t 1m: Pinta con la mantequilla y espolvorea el azúcar.
+f 22m 190: Hornea hasta que los bordes estén caramelizados.
+m 1m 80 v2: Lava la jarra y calienta la mermelada con una cucharada de agua; pinta la tarta.
+
+## Tarte au citron
+@ francia postre 8p 2h40 306k 18/32/4 mf gluten,lacteos,huevo ~ La tarta de limón de las pastelerías francesas
+> 1 lámina de masa quebrada dulce | 3 limones | 3 huevos | 120 g azúcar | 1 cdta maicena | 80 g mantequilla
+t 5m: Forra un molde de 18 cm con la masa y pínchala.
+f 20m 170: Hornea la base con peso los primeros 12 minutos y luego sin peso hasta que dore.
+m 8m 85 v4: Cuece el zumo y la ralladura de los limones, los huevos, el azúcar y la maicena hasta que espese.
+m 30s - v5: Añade la mantequilla en dados y mezcla hasta que brille.
+t 1m: Vierte en la base.
+w 2h: Enfría en la nevera.
+
+## Tarte aux fraises
+@ francia postre 8p 2h 271k 11/38/5 mf gluten,lacteos,huevo ~ La tarta de fresas con crema pastelera de primavera
+> 400 ml leche | 3 yemas | 70 g azúcar | 30 g maicena | 1 cdta vainilla | 1 lámina de masa quebrada dulce | 500 g fresas | 2 cdas mermelada de fresa
+m 8m 90 v4: Cuece la leche, las yemas, el azúcar, la maicena y la vainilla hasta que espese; pásala a un bol y tápala con film.
+t 5m: Forra un molde de 18 cm con la masa y pínchala.
+f 20m 170: Hornea la base sola, con peso los primeros 12 minutos.
+w 1h: Deja enfriar la base y la crema.
+t 10m: Rellena con la crema y coloca las fresas muy juntas.
+m 1m 80 v2: Lava la jarra y calienta la mermelada con una cucharada de agua; pinta las fresas para que brillen.
+
+## Clafoutis de cerezas
+@ francia postre 6p 1h 249k 9/36/6 mf huevo,gluten,lacteos ~ El flan con cerezas de la región de Limousin
+> 500 g cerezas | 3 huevos | 80 g azúcar | 60 g harina | 250 ml leche | 50 ml nata | 1 cdta vainilla | 15 g mantequilla | azúcar glas
+m 30s - v4: Mezcla los huevos, el azúcar, la harina, la leche, la nata y la vainilla.
+t 2m: Unta un molde de 18 cm con mantequilla y pon las cerezas.
+t 1m: Vierte la mezcla.
+f 35m 165: Hornea hasta que cuaje y se hinche.
+w 15m: Deja templar y espolvorea azúcar glas.
+* En el Limousin se dejan los huesos porque dan sabor a almendra: avisa a quien lo coma.
+
+## Far breton
+@ francia postre 8p 1h40 284k 8/46/7 mf huevo,gluten,lacteos ~ El flan espeso con ciruelas de Bretaña
+> 3 huevos | 100 g azúcar | 150 g harina | 1 pizca de sal | 500 ml leche | 40 g mantequilla | 200 g ciruelas pasas sin hueso
+m 30s - v4: Mezcla los huevos, el azúcar, la harina, la sal y la leche hasta que no haya grumos.
+w 30m: Deja reposar.
+t 2m: Unta un molde alto de 18 cm con trocitos de mantequilla, pon las ciruelas y vierte la masa.
+f 45m 170: Hornea hasta que esté dorado e hinchado; baja al enfriar.
+w 15m: Deja templar.
+
+## Kouign-amann
+@ francia postre 8p 3h45 324k 16/42/3 mf gluten,lacteos ~ El bollo de mantequilla y azúcar caramelizado de Douarnenez (Bretaña)
+> 250 g harina | 160 ml agua | 4 g levadura seca de panadería | 1 cdta sal | 150 g mantequilla fría con sal | 150 g azúcar
+m 3m - v3 mambomix: Amasa la harina, el agua, la levadura y la sal.
+w 1h: Deja levar en la nevera.
+t 15m: Estira un rectángulo, pon la mantequilla aplastada en el centro, ciérralo y haz un pliegue en tres; repite 3 veces, echando azúcar en los dos últimos pliegues.
+w 1h: Deja la masa 20 minutos en la nevera entre cada pliegue.
+t 10m: Estira a medio centímetro, corta 8 cuadrados, dobla las puntas al centro y ponlos en moldes de magdalena untados con mantequilla y azúcar.
+w 30m: Deja levar.
+f 50m 180: Hornea en dos tandas de 25 minutos hasta que estén muy caramelizados.
+t 2m: Desmóldalos enseguida, antes de que el caramelo se endurezca.
+
+## Galette des rois
+@ francia postre 8p 1h30 439k 31/33/7 mf gluten,lacteos,huevo,frutos_secos ~ El roscón francés de hojaldre y almendra del 6 de enero
+> 2 láminas de hojaldre redondas | 100 g almendra molida | 80 g azúcar | 80 g mantequilla blanda | 1 huevo | 1 cda ron (opcional) | 1 yema para pintar | 1 haba o figurita
+m 30s - v4: Mezcla la almendra, el azúcar, la mantequilla, el huevo y el ron.
+t 5m: Corta dos discos de 18 cm, extiende la crema en uno dejando 2 cm de borde, esconde el haba y tapa con el otro, sellando bien.
+t 3m: Pinta con la yema, dibuja rayas con un cuchillo y haz un agujerito en el centro.
+w 30m: Enfría en la nevera.
+f 30m 180: Hornea hasta que esté muy dorada.
+* Quien encuentra el haba es el rey del día.
+
+## Madeleines
+@ francia postre 8p 1h40 199k 11/22/3 mf huevo,gluten,lacteos ~ Los bizcochitos con joroba de Commercy
+> 100 g mantequilla | 1 cda miel | 2 huevos | 90 g azúcar | 1 limón | 100 g harina | 1 cdta levadura química
+m 2m 60 v1: Funde la mantequilla con la miel; reserva.
+m 4m 37 v4 mariposa: Lava la jarra y bate los huevos con el azúcar y la ralladura de limón hasta que blanqueen.
+m 15s - v2: Quita la mariposa y añade la harina, la levadura y la mantequilla fundida.
+w 1h: Deja reposar en la nevera; el frío hace la joroba.
+t 5m: Rellena moldes de magdalena engrasados hasta tres cuartos.
+f 24m 180: Hornea en tandas de unos 8 minutos.
+
+## Financiers
+@ francia postre 8p 1h 213k 13/20/4 mf lacteos,huevo,frutos_secos,gluten ~ Los pastelitos de almendra y mantequilla tostada de París
+> 100 g mantequilla | 4 claras | 120 g azúcar glas | 50 g almendra molida | 50 g harina
+m 6m 120 v1: Cuece la mantequilla sin cubilete hasta que huela a tostado y tome color avellana; pásala a un vaso y deja templar.
+m 20s - v3: Mezcla las claras, el azúcar glas, la almendra y la harina; añade la mantequilla en hilo.
+w 30m: Deja reposar en la nevera.
+f 24m 180: Hornea en moldes pequeños engrasados, en tandas de unos 12 minutos.
+
+## Crêpes Suzette
+@ francia postre 4p 50m 408k 20/49/8 mo gluten,huevo,lacteos ~ Las crepes flambeadas con naranja de los grandes restaurantes
+> 15 g mantequilla | 125 g harina | 2 huevos | 250 ml leche | 1 pizca de sal | 1 cda azúcar | 60 g mantequilla para la salsa | 60 g azúcar para la salsa | 2 naranjas | 40 ml licor de naranja
+m 1m 60 v1: Funde 15 g de mantequilla.
+m 20s - v5: Añade la harina, los huevos, la leche, la sal y el azúcar y mezcla.
+w 20m: Deja reposar.
+o 8m P100: Haz 8 crepes de una en una en un plato engrasado, 1 minuto cada una.
+m 6m 100 v2: Lava la jarra y cuece la mantequilla, el azúcar, el zumo y la ralladura de naranja hasta que se forme un almíbar.
+m 1m 100 v2: Añade el licor.
+t 3m: Dobla las crepes en cuatro, ponlas en una fuente y riégalas con la salsa caliente.
+
+## Île flottante
+@ francia postre 4p 1h30 345k 9/56/10 mo lacteos,huevo ~ Las islas de merengue sobre crema inglesa
+> 500 ml leche | 4 huevos | 100 g azúcar | 1 vaina de vainilla | 40 g azúcar para el merengue | 700 ml agua | 60 g azúcar para el caramelo | 2 cdas agua para el caramelo
+m 8m 85 v4: Cuece la leche, las yemas, 100 g de azúcar y la vainilla abierta hasta que espese un poco; pásala a una jarra y enfría.
+m 5m - v4 mariposa: Lava y seca la jarra y monta las claras con 40 g de azúcar a punto de nieve firme.
+t 3m: Forma 4 islas con dos cucharas sobre papel engrasado dentro de la vaporera.
+m 8m 120 v1 vaporera: Lava la jarra, pon el agua y cuece las islas al vapor.
+o 4m P100: Haz un caramelo con 60 g de azúcar y el agua en un recipiente de vidrio, vigilando.
+w 30m: Deja enfriar todo.
+t 2m: Sirve la crema fría con una isla encima y un hilo de caramelo.
+
+## Riz au lait
+@ francia postre 6p 3h 289k 9/45/7 m lacteos ~ El arroz con leche francés, con vainilla
+> 150 g arroz redondo | 1 l leche entera | 1 vaina de vainilla | 1 pizca de sal | 100 g azúcar | 20 g mantequilla
+m 50m 90 v1 mariposa: Cuece el arroz con la leche, la vainilla abierta y la sal hasta que esté muy cremoso.
+m 5m 90 v1 mariposa: Añade el azúcar y la mantequilla.
+w 2h: Deja enfriar.
+
+## Crème caramel
+@ francia postre 6p 4h45 230k 6/37/7 mo lacteos,huevo ~ Los flanes individuales de vainilla de los bistrós
+> 100 g azúcar para el caramelo | 2 cdas agua | 500 ml leche | 1 vaina de vainilla | 4 huevos | 100 g azúcar | 1 l agua para el vapor
+o 4m P100: Haz un caramelo con el azúcar y el agua en un recipiente de vidrio, vigilando; repártelo en 6 flaneras.
+m 5m 70 v2: Calienta la leche con la vainilla abierta.
+m 20s - v3: Retira la vaina, añade los huevos y el azúcar y mezcla sin hacer espuma.
+t 2m: Reparte en las flaneras y tápalas con papel de aluminio.
+m 25m 120 v1 vaporera: Lava la jarra, pon el agua y cuécelas al vapor en dos pisos.
+w 4h: Enfría en la nevera.
+
+## Pots de crème au chocolat
+@ francia postre 6p 4h40 368k 28/23/6 m lacteos,huevo ~ Las cremitas de chocolate en tarro de la cocina casera francesa
+> 250 ml nata | 200 ml leche | 150 g chocolate negro | 4 yemas | 50 g azúcar | 1 l agua
+m 5m 70 v2: Calienta la nata y la leche.
+m 30s - v3: Añade el chocolate troceado y mezcla hasta que se funda.
+m 20s - v3: Añade las yemas y el azúcar.
+t 2m: Reparte en 6 tarritos y tápalos con papel de aluminio.
+m 25m 120 v1 vaporera: Lava la jarra, pon el agua y cuécelos al vapor.
+w 4h: Enfría en la nevera.
+
+## Paris-Brest
+@ francia postre 8p 3h 380k 28/25/7 mf gluten,lacteos,huevo,frutos_secos ~ Creado en 1910 en honor a la carrera ciclista París-Brest-París: tiene forma de rueda
+> 300 ml leche | 3 yemas | 60 g azúcar | 25 g maicena | 125 ml agua | 60 g mantequilla | 1 pizca de sal | 75 g harina | 3 huevos | 30 g almendras laminadas | 100 g mantequilla blanda | 100 g praliné de avellana | azúcar glas
+m 8m 90 v4: Cuece la leche, las yemas, el azúcar y la maicena hasta que espese; pásala a un bol con film y enfría.
+m 4m 100 v2: Lava la jarra y hierve el agua con 60 g de mantequilla y la sal.
+m 30s - v4: Añade la harina de golpe.
+w 5m: Deja templar sin el cubilete.
+m 1m - v4: Añade 2 huevos, uno a uno.
+t 5m: Con una manga, forma un aro de 16 cm sobre papel (dos círculos pegados y uno encima), píntalo con el otro huevo y pon las almendras.
+f 35m 175: Hornea sin abrir y déjalo secar 10 minutos dentro.
+w 1h: Deja enfriar.
+m 2m - v4 mariposa: Lava la jarra y bate la mantequilla blanda con el praliné; añade la crema fría poco a poco hasta que esté esponjosa.
+t 5m: Corta el aro por la mitad, rellena con la crema con una manga, tapa y espolvorea azúcar glas.
+
+## Mille-feuille
+@ francia postre 8p 3h 341k 13/51/5 mfo gluten,lacteos,huevo ~ El milhojas de hojaldre y crema de las pastelerías de París
+> 500 ml leche | 4 yemas | 100 g azúcar | 40 g maicena | 1 cdta vainilla | 1 lámina de hojaldre rectangular | 150 g azúcar glas | 20 g chocolate negro
+m 9m 90 v4: Cuece la leche, las yemas, el azúcar, la maicena y la vainilla hasta que espese; pásala a un bol con film.
+w 1h: Deja enfriar la crema.
+t 5m: Corta el hojaldre en 3 rectángulos iguales de unos 18 x 10 cm y pínchalos.
+f 36m 190: Hornéalos de uno en uno, con un papel y un peso encima para que no suban demasiado, unos 12 minutos.
+w 30m: Deja enfriar.
+t 10m: Monta capas de hojaldre y crema, terminando en hojaldre.
+o 1m P50: Funde el chocolate.
+t 5m: Mezcla el azúcar glas con una o dos cucharadas de agua y cubre; dibuja líneas de chocolate y pasa un palillo para hacer el dibujo.
+w 1h: Deja reposar en la nevera antes de cortar con un cuchillo de sierra.
+
+## Fondant au chocolat
+@ francia postre 4p 45m 401k 29/29/6 mf lacteos,huevo,gluten ~ El volcán de chocolate de centro líquido de los bistrós
+> 100 g chocolate negro | 80 g mantequilla | 2 huevos | 1 yema | 50 g azúcar | 25 g harina | cacao para los moldes
+m 3m 50 v2: Funde el chocolate con la mantequilla.
+m 30s - v4: Añade los huevos, la yema y el azúcar.
+m 10s - v3: Añade la harina.
+t 2m: Reparte en 4 flaneras metálicas untadas con mantequilla y cacao.
+w 20m: Deja en la nevera.
+f 9m 190: Hornea hasta que el borde esté hecho y el centro tiemble.
+t 1m: Desmolda con cuidado y sirve al momento.
+
+## Gâteau basque
+@ francia postre 8p 3h 403k 19/51/7 mf gluten,lacteos,huevo,frutos_secos ~ El pastel vasco relleno de crema de Iparralde
+> 300 ml leche | 2 yemas | 60 g azúcar para la crema | 25 g maicena | 1 cda ron (opcional) | 125 g mantequilla blanda | 125 g azúcar | 1 huevo | 2 yemas más | 1 limón | 250 g harina | 30 g almendra molida | 1 cdta levadura química | 1 pizca de sal
+m 8m 90 v4: Cuece la leche, 2 yemas, el azúcar, la maicena y el ron hasta que espese; pásala a un bol con film.
+w 1h: Deja enfriar la crema.
+m 30s - v4: Lava la jarra y mezcla la mantequilla con el azúcar; añade el huevo, una yema y la ralladura de limón.
+m 20s - v3: Añade la harina, la almendra, la levadura y la sal.
+w 30m: Deja la masa en la nevera.
+t 10m: Forra un molde de 18 cm con dos tercios de la masa, rellena con la crema y tapa con el resto; pinta con la última yema y dibuja rayas cruzadas con un tenedor.
+f 40m 165: Hornea hasta que esté dorado.
+w 30m: Deja templar antes de desmoldar.
+
+## Cannelés
+@ francia postre 8p 26h30 235k 7/38/5 mf lacteos,huevo,gluten ~ Los pastelitos de Burdeos: corteza caramelizada y centro tierno
+> 500 ml leche | 25 g mantequilla | 1 vaina de vainilla | 2 huevos | 2 yemas | 200 g azúcar | 100 g harina | 40 ml ron
+m 6m 85 v2: Calienta la leche con la mantequilla y la vainilla abierta.
+w 10m: Deja templar.
+m 20s - v3: Añade los huevos, las yemas, el azúcar, la harina y el ron y mezcla lo justo.
+w 24h: Deja reposar en la nevera.
+t 3m: Remueve, retira la vainilla y llena moldes de canelé de silicona engrasados hasta 1 cm del borde.
+f 50m 180: Hornea la primera tanda hasta que estén muy oscuros por fuera.
+f 50m 180: Hornea la segunda tanda igual.
+
+## Pain perdu
+@ francia postre 4p 25m 338k 14/43/10 mg gluten,huevo,lacteos ~ La tostada francesa para aprovechar el pan del día anterior
+> 8 rebanadas de pan del día anterior | 2 huevos | 250 ml leche | 40 g azúcar | 1 cdta canela | 1 cdta vainilla | 30 g mantequilla | azúcar glas | fruta fresca
+m 20s - v3: Mezcla los huevos, la leche, el azúcar, la canela y la vainilla.
+t 3m: Empapa el pan en la mezcla.
+g 12m 200 cerrada: Pinta la plancha con mantequilla y haz las rebanadas en tandas de unos 3 minutos hasta que se doren.
+t 1m: Sirve con azúcar glas y fruta.
+
+## Charlotte aux fraises
+@ francia postre 8p 6h40 298k 14/39/4 m gluten,huevo,lacteos ~ La tarta fría de bizcochos y mousse de fresa
+> 100 ml agua | 30 g azúcar para el almíbar | 3 hojas de gelatina (6 g) | 500 g fresas | 80 g azúcar | 300 ml nata para montar | 24 bizcochos de soletilla
+m 3m 100 v2: Hierve el agua con 30 g de azúcar; deja enfriar.
+t 2m: Hidrata la gelatina en agua fría.
+m 20s - v7: Lava la jarra y tritura 300 g de fresas con 80 g de azúcar.
+m 2m 50 v2: Calienta un poco el puré y añade la gelatina escurrida; pásalo a un bol y deja templar.
+m 3m - v4 mariposa: Lava y enfría la jarra y monta la nata.
+t 3m: Mezcla la nata con el puré con movimientos envolventes.
+t 10m: Forra un molde de 18 cm con los bizcochos mojados en el almíbar, de pie alrededor y en el fondo; rellena con la mousse.
+w 6h: Enfría en la nevera.
+t 3m: Desmolda y decora con el resto de las fresas.
+
+## Moelleux au chocolat
+@ francia postre 8p 1h30 411k 27/36/6 mf lacteos,huevo,gluten ~ El bizcocho de chocolate húmedo de las casas francesas
+> 200 g chocolate negro | 150 g mantequilla | 150 g azúcar | 4 huevos | 50 g harina | 1 pizca de sal
+m 3m 50 v2: Funde el chocolate con la mantequilla.
+m 40s - v4: Añade el azúcar y los huevos.
+m 10s - v3: Añade la harina y la sal.
+f 25m 160: Hornea en un molde de 18 cm; el centro debe quedar húmedo.
+w 1h: Deja enfriar antes de desmoldar.
+
+## Pain d'épices
+@ francia postre 10p 25h30 223k 3/46/3 mf gluten,lacteos,huevo ~ El pan de miel y especias de Dijon y Alsacia
+> 250 g miel | 100 ml leche | 60 g azúcar moreno | 30 g mantequilla | 1 huevo | 250 g harina | 1 cdta bicarbonato | 1 cdta levadura química | 2 cdtas especias (canela, jengibre, anís, clavo y nuez moscada) | 1 naranja
+m 4m 60 v2: Calienta la miel, la leche, el azúcar y la mantequilla hasta que se fundan.
+w 10m: Deja templar.
+m 30s - v4: Añade el huevo, la harina, el bicarbonato, la levadura, las especias y la ralladura de naranja y mezcla.
+f 45m 155: Hornea en un molde alargado o de 18 cm forrado; tápalo con papel a mitad.
+w 24h: Envuélvelo en film y espera un día: está más rico y jugoso.

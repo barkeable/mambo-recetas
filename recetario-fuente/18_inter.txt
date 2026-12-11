@@ -1,0 +1,415 @@
+## Smørrebrød de salmón
+@ inter pescado 4p 15m 270k 14/21/15 m gluten,pescado,lacteos
+> 4 rebanadas de pan de centeno | 200 g salmón ahumado | 100 g queso crema | 1/2 pepino | 1/4 de cebolla morada | 1 cda alcaparras | eneldo | 1 limón
+m 15s - v4: Pica el eneldo y mézclalo con el queso crema y la ralladura del limón.
+t 8m: Unta el pan, pon el salmón, el pepino en láminas finas, la cebolla, las alcaparras y unas hojas de eneldo.
+* Se come con cuchillo y tenedor: es un sándwich abierto danés.
+
+## Albóndigas suecas
+@ inter carne 4p 50m 508k 40/12/25 mf gluten,lacteos,huevo,soja
+> 300 g carne picada de ternera | 200 g carne picada de cerdo | 1 cebolla | 40 g pan rallado | 50 ml leche | 1 huevo | 1/2 cdta pimienta de Jamaica | sal | 300 ml caldo de carne | 150 ml nata | 1 cda harina | 1 cdta salsa de soja | 20 g mantequilla | aceite en espray
+m 5s - v5: Pica la cebolla.
+m 20s - v3 mambomix: Añade carnes, pan rallado, leche, huevo, sal y pimienta de Jamaica y mezcla.
+t 10m: Forma bolitas de 3 cm.
+f 12m 190: Pulveriza aceite y hazlas en tandas, moviendo la cesta a mitad.
+m 2m 100 v2: Lava la jarra y cuece la mantequilla con la harina.
+m 6m 90 v3: Añade caldo, nata y soja y cuece hasta que espese.
+m 3m 90 v1 mariposa: Añade las albóndigas para que se impregnen.
+* En Suecia se sirven con puré y mermelada de arándanos rojos.
+
+## Kanelbullar
+@ inter postre 12p 2h30 304k 12/44/5 mf gluten,lacteos,huevo
+> 500 g harina | 250 ml leche | 75 g mantequilla | 75 g azúcar | 25 g levadura fresca de panadería | 1 cdta cardamomo molido | 1 pizca de sal | 75 g mantequilla blanda para el relleno | 60 g azúcar moreno | 1 cda canela | 1 huevo | azúcar perlado
+m 3m 37 v2: Templa leche, mantequilla, azúcar y levadura.
+m 4m - v3 mambomix: Añade harina, cardamomo y sal y amasa.
+w 1h: Deja levar tapada.
+t 15m: Estira un rectángulo, unta la mantequilla blanda con azúcar moreno y canela, enrolla y corta 12 rollitos; ponlos en cápsulas de papel.
+w 40m: Deja que vuelvan a crecer.
+t 2m: Pinta con huevo batido y pon azúcar perlado.
+f 24m 165: Hornea en dos tandas de 12 minutos.
+
+## Bacalhau à Brás
+@ inter pescado 4p 45m 383k 19/22/31 mf pescado,huevo
+> 400 g bacalao desalado | 400 g patatas | 2 cebollas | 2 dientes de ajo | 6 huevos | 40 g aceite de oliva | perejil | aceitunas negras | aceite en espray
+t 8m: Corta las patatas en paja muy fina, lávalas y sécalas bien.
+f 18m 180: Fríelas con aceite en espray, removiendo cada 5 minutos, hasta que estén crujientes.
+t 3m: Corta la cebolla en juliana fina.
+m 8m 120 v1 mariposa: Sofríe la cebolla y el ajo laminado con el aceite.
+m 4m 100 v1 mariposa: Añade el bacalao desmigado.
+m 3m 90 v1 mariposa: Añade las patatas paja y los huevos batidos y deja que cuaje cremoso.
+t 1m: Sirve con perejil y aceitunas.
+
+## Caldo verde portugués
+@ inter sopa 4p 45m 288k 16/26/10 m -
+> 500 g patatas | 1 cebolla | 2 dientes de ajo | 200 g berza o col rizada | 1 chorizo (100 g) | 30 g aceite de oliva | 1 l agua | sal
+t 3m: Corta la berza en tiras finísimas.
+m 5s - v5: Pica cebolla y ajo.
+m 5m 120 v1: Sofríe con la mitad del aceite.
+m 25m 100 v1: Añade las patatas en trozos, el agua y sal.
+m 1m - v8: Tritura hasta que quede fino.
+m 6m 100 v1 mariposa: Añade la berza y el chorizo en rodajas.
+t 1m: Sirve con un hilo del aceite que queda.
+
+## Pastéis de nata
+@ inter postre 12p 1h 160k 8/19/3 mfo gluten,lacteos,huevo
+> 1 lámina de hojaldre | 250 ml leche | 100 g azúcar | 3 yemas | 20 g maicena | 1 tira de piel de limón | 1 rama de canela | canela en polvo
+m 8m 90 v3: Cuece leche, azúcar, maicena, yemas, la piel de limón y la canela hasta espesar; retira la piel y la canela.
+t 10m: Enrolla el hojaldre, corta 12 rodajas y aplástalas con el pulgar dentro de moldes de magdalena.
+t 3m: Rellena hasta 3/4 con la crema.
+f 24m 200: Hornea en dos tandas de 12 minutos a la temperatura máxima.
+o 3m G: Pásalos por el grill en tandas para que salgan las manchas tostadas.
+t 1m: Espolvorea canela.
+* La freidora no llega a los 300 °C de una pastelería: el grill del micro da el toque final.
+
+## Arroz de pato portugués
+@ inter arroz 4p 2h 552k 20/62/31 mf -
+> 2 muslos de pato | 1 cebolla | 1 zanahoria | 1 hoja de laurel | 1 l agua | 300 g arroz | 1 chorizo (100 g) | sal
+m 1h20 100 v1: Cuece los muslos de pato con la cebolla, la zanahoria, el laurel, el agua y sal.
+t 10m: Saca el pato, desmiga la carne sin piel y cuela el caldo.
+m 12m 100 v1 mariposa: Cuece el arroz con 650 ml del caldo.
+t 3m: Pasa el arroz a un molde de 18 cm, mézclalo con el pato y cubre con rodajas de chorizo.
+f 12m 190: Hornea hasta que el chorizo suelte su grasa y la superficie quede tostada.
+
+## Tacos de cochinita pibil
+@ inter carne 6p 6h 510k 22/44/34 mo sulfitos
+> 1 kg paletilla de cerdo en trozos grandes | 100 g pasta de achiote | 200 ml zumo de naranja | 1 limón | 2 dientes de ajo | 1 cdta comino | 1 cdta orégano | 18 tortillas de maíz | 1 cebolla morada | 1 chile habanero (opcional) | 100 ml vinagre de manzana | sal
+m 20s - v6: Tritura achiote, zumo de naranja y limón, ajo, comino, orégano y sal.
+w 4h: Marina la carne en la nevera.
+t 5m: Corta la cebolla morada en juliana y cúbrela con el vinagre, sal y el chile picado.
+m 1h30 100 v1 mariposa: Cuece la carne con la marinada.
+t 3m: Desmenúzala con dos tenedores en su jugo.
+o 2m P100: Calienta las tortillas envueltas en un paño húmedo.
+* Monta cada taco con carne y cebolla encurtida.
+
+## Pozole rojo
+@ inter sopa 6p 1h40 242k 10/20/18 m -
+> 500 g carne de cerdo (espaldilla) en trozos | 500 g maíz pozolero cocido | 4 chiles guajillo | 2 chiles ancho | 1 cebolla | 3 dientes de ajo | 1 cdta orégano | 800 ml agua | sal | lechuga | rabanitos | 1 lima
+m 8m 100 v1: Cuece los chiles sin semillas en 400 ml del agua.
+m 1m - v8: Añade media cebolla, el ajo y el orégano y tritura; cuela y reserva.
+m 1h 100 v1 mariposa: Pon la carne, el resto del agua, la salsa colada y sal y cuece.
+m 15m 100 v1 mariposa: Añade el maíz.
+t 3m: Sirve con lechuga, rabanito, el resto de cebolla picada y lima.
+
+## Enchiladas verdes
+@ inter carne 4p 50m 444k 16/42/33 mo lacteos
+> 400 g pechuga de pollo | 600 ml agua | 500 g tomatillos verdes | 1 cebolla | 2 chiles serranos | 1 diente de ajo | cilantro | 12 tortillas de maíz | 100 g nata agria | 100 g queso rallado | sal
+m 20m 120 v1 vaporera: Pon el agua; en la vaporera cuece el pollo y los tomatillos.
+t 3m: Desmenuza el pollo.
+m 1m - v8: Deja 100 ml de agua en la jarra; añade tomatillos, cebolla, chiles, ajo, cilantro y sal y tritura.
+m 5m 100 v2: Cuece la salsa.
+o 1m P100: Calienta las tortillas envueltas en un paño húmedo para que no se rompan.
+t 8m: Rellena y enrolla, colócalas en una fuente apta y cubre con salsa, nata y queso.
+o 10m C-2: Gratina hasta que el queso burbujee.
+
+## Chiles en nogada
+@ inter carne 4p 1h30 688k 44/45/28 mf frutos_secos,lacteos
+> 4 chiles poblanos (o pimientos verdes grandes) | 400 g carne picada mixta | 1 cebolla | 1 diente de ajo | 1 tomate | 1 manzana | 1 pera | 1 melocotón | 40 g pasas | 30 g almendras | 1/2 cdta canela | sal | aceite en espray | 100 g nueces peladas | 100 g queso fresco | 100 ml leche | 1 cda azúcar | 1 granada | perejil
+f 15m 200: Asa los chiles con aceite en espray, girando a mitad.
+t 10m: Déjalos 10 minutos en una bolsa, pélalos y ábrelos con un corte quitando las semillas.
+m 5s - v5: Pica cebolla, ajo y tomate.
+m 5m 120 v1: Sofríe con un chorrito de aceite.
+m 10m 110 v1 mariposa: Añade la carne.
+m 8m 100 v1 mariposa: Añade la fruta en dados pequeños, las pasas, las almendras picadas, la canela y sal.
+m 30s - v8: Lava la jarra y tritura nueces, queso fresco, leche y azúcar hasta tener una crema (nogada).
+t 5m: Rellena los chiles, cúbrelos con la nogada fría y decora con granada y perejil.
+
+## Mole poblano
+@ inter carne 6p 2h 495k 31/21/33 mf frutos_secos,cacahuete,sesamo,gluten
+> 6 muslos de pollo | 1 l agua | 1 cebolla | 3 chiles ancho | 3 chiles mulato | 2 chiles pasilla | 1 tomate | 2 dientes de ajo | 40 g almendras | 30 g cacahuetes | 2 cdas sésamo | 30 g pasas | 1 tortilla de maíz | 1 rebanada de pan | 1/2 cdta canela | 1/2 cdta anís | 4 clavos | 50 g chocolate negro | 1 cda azúcar | 30 g aceite de girasol | sal
+m 50m 100 v1: Cuece los muslos con el agua, media cebolla y sal; saca el pollo y guarda el caldo.
+f 6m 160: Tuesta en un molde almendras, cacahuetes, la mitad del sésamo, la tortilla y el pan en trozos.
+m 10m 100 v1: Cuece los chiles sin semillas en 500 ml del caldo.
+m 2m - v9: Añade lo tostado, el tomate, el resto de la cebolla, el ajo, las pasas y las especias y tritura muy fino.
+m 10m 100 v2: Añade el aceite, el chocolate y el azúcar y cuece.
+m 15m 90 v1 mariposa: Añade 300 ml de caldo y el pollo y cuece hasta que espese.
+t 1m: Sirve con el resto del sésamo por encima.
+* Es una versión casera y más corta del mole de fiesta.
+
+## Sopa de tortilla
+@ inter sopa 4p 40m 284k 16/26/9 mf lacteos
+> 6 tortillas de maíz | 3 tomates | 1/2 cebolla | 1 diente de ajo | 1 chile pasilla | 1 l caldo de pollo | cilantro | 1 aguacate | 100 g queso fresco | 60 g nata agria | aceite en espray
+t 3m: Corta las tortillas en tiras.
+f 8m 180: Tuéstalas con aceite en espray hasta que crujan, removiendo a mitad.
+m 15s - v8: Tritura tomate, cebolla, ajo y el chile sin semillas.
+m 5m 120 v1: Sofríe la salsa con un chorrito de aceite.
+m 15m 100 v1: Añade el caldo y el cilantro.
+t 3m: Sirve sobre las tiras con aguacate, queso y nata.
+
+## Frijoles refritos
+@ inter legumbre 4p 25m 238k 10/26/11 m lacteos
+> 500 g frijoles negros cocidos | 100 ml del caldo de los frijoles | 1/2 cebolla | 1 diente de ajo | 30 g manteca de cerdo (o aceite) | sal | 40 g queso fresco
+m 5s - v5: Pica cebolla y ajo.
+m 5m 120 v1: Sofríe con la manteca.
+m 8m 100 v2: Añade los frijoles con el caldo.
+m 20s - v5: Aplasta hasta tener un puré rústico.
+m 5m 110 v2: Cuece sin cubilete para que espese.
+t 1m: Sirve con queso fresco desmenuzado.
+
+## Arroz a la mexicana
+@ inter arroz 4p 35m 328k 8/57/7 m -
+> 250 g arroz largo | 2 tomates | 1/4 de cebolla | 1 diente de ajo | 500 ml caldo de pollo | 1 zanahoria | 50 g guisantes | 30 g aceite de girasol | sal | cilantro
+m 15s - v8: Tritura tomate, cebolla y ajo; reserva.
+m 5m 120 v1 mariposa: Sofríe el arroz con el aceite.
+m 3m 120 v1 mariposa: Añade el tomate triturado.
+m 15m 100 v1 mariposa: Añade el caldo, la zanahoria en dados, los guisantes y sal.
+w 5m: Deja reposar tapado y sirve con cilantro.
+
+## Salsa pico de gallo
+@ inter salsa 4p 10m 31k 0.3/6/1 m -
+> 4 tomates firmes | 1/2 cebolla blanca | 1 chile serrano | cilantro | 1 lima | sal
+m 3s - v4: Pica cebolla, chile y cilantro.
+t 5m: Pica el tomate a cuchillo en dados pequeños y mézclalo con lo anterior, la lima y sal.
+
+## Quesadillas de champiñón
+@ inter verdura 4p 25m 474k 22/49/20 mg gluten,lacteos
+> 8 tortillas de harina de trigo | 300 g champiñones | 1/2 cebolla | 1 diente de ajo | 1 chile jalapeño | cilantro | 200 g queso Oaxaca o mozzarella | 15 g aceite de oliva
+m 5s - v5: Pica cebolla, ajo y chile.
+m 4m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mariposa: Añade los champiñones laminados y el cilantro hasta que se evapore el agua.
+t 4m: Rellena las tortillas con queso y champiñones y dóblalas.
+g 8m 180 cerrada: Hazlas de dos en dos, unos 4 minutos, hasta que se funda el queso.
+
+## Flautas de pollo
+@ inter carne 4p 50m 403k 15/38/29 mfo lacteos
+> 400 g pechuga de pollo | 600 ml agua | 12 tortillas de maíz | 150 g lechuga | 100 g nata agria | 60 g queso fresco | salsa verde | sal | aceite en espray | palillos
+m 20m 120 v1 vaporera: Pon el agua y cuece el pollo en la vaporera.
+t 3m: Desmenúzalo con sal.
+o 1m P100: Calienta las tortillas en un paño húmedo para que no se rompan.
+t 10m: Enróllalas apretadas con el pollo y sujeta con palillos.
+f 12m 200: Pulveriza aceite y hazlas en tandas hasta que crujan.
+t 3m: Sirve con lechuga, nata, queso y salsa.
+
+## Tres leches
+@ inter postre 8p 3h 410k 22/45/8 mf gluten,lacteos,huevo
+> 4 huevos | 120 g azúcar | 120 g harina | 1 cdta levadura química | 1 cdta vainilla | 200 ml leche evaporada | 200 g leche condensada | 150 ml nata | 200 ml nata para montar | 20 g azúcar para la nata | canela
+m 8m 37 v4 mariposa: Bate huevos y azúcar hasta que blanqueen.
+m 10s - v2: Quita la mariposa y añade harina, levadura y vainilla con cuidado.
+f 30m 160: Hornea en un molde de 18 cm.
+w 10m: Deja templar y pincha todo el bizcocho.
+m 1m - v3: Lava la jarra y mezcla la leche evaporada, la condensada y 150 ml de nata.
+t 2m: Riega el bizcocho poco a poco.
+w 2h: Deja en la nevera.
+m 2m - v4 mariposa: Lava y enfría la jarra y monta la nata fría con el azúcar.
+t 2m: Cubre con la nata y canela.
+
+## Ceviche peruano
+@ inter pescado 4p 45m 308k 4/35/33 m pescado
+> 600 g corvina o lubina muy fresca | 10 limas | 1 cebolla morada | 1 ají limo o chile rojo | cilantro | 1 diente de ajo | sal | 2 boniatos | 1 mazorca de maíz | 600 ml agua
+m 30m 120 v1 vaporera: Pon el agua y cuece en la vaporera los boniatos en rodajas y la mazorca; deja enfriar.
+m 15s - v7: Lava la jarra y tritura 50 g del pescado con el ajo, el ají sin semillas, cilantro, sal y el zumo de las limas; cuela (leche de tigre).
+t 10m: Corta el pescado en dados de 2 cm y la cebolla en juliana muy fina; lava la cebolla en agua fría.
+t 3m: Sala el pescado, añade la leche de tigre fría y espera 2 minutos.
+t 2m: Sirve con la cebolla, cilantro, boniato y maíz.
+* Usa pescado congelado antes al menos 5 días a -20 °C, por el anisakis.
+
+## Lomo saltado
+@ inter carne 4p 45m 420k 16/33/36 mfg soja,gluten,sulfitos
+> 600 g solomillo o cadera de ternera en tiras | 1 cebolla morada | 2 tomates | 1 ají amarillo o pimiento | 2 dientes de ajo | 2 cdas salsa de soja | 2 cdas vinagre de vino tinto | 1/2 cdta comino | cilantro | 600 g patatas | 20 g aceite de girasol | aceite en espray
+t 5m: Corta las patatas en bastones.
+f 22m 200 patatas: Fríelas con aceite en espray, moviendo la cesta a mitad.
+g 4m max cerrada: Marca la carne en dos tandas muy rápidas; reserva.
+t 3m: Corta cebolla y tomate en gajos y el ají en tiras.
+m 4m 120 v1 mariposa: Saltea cebolla, ají y ajo con el aceite.
+m 2m 120 v1 mariposa: Añade tomate, soja, vinagre y comino.
+m 1m 100 v1 mariposa: Añade la carne y el cilantro; sirve con las patatas.
+
+## Ají de gallina
+@ inter carne 4p 1h 584k 24/46/46 m gluten,lacteos,frutos_secos,huevo
+> 500 g pechuga de pollo | 1 l agua | 1 cebolla | 2 dientes de ajo | 3 cdas pasta de ají amarillo | 4 rebanadas de pan de molde | 200 ml leche evaporada | 40 g nueces | 40 g queso parmesano | 20 g aceite de girasol | 1/2 cdta cúrcuma | sal | 4 patatas | 2 huevos | aceitunas negras
+m 30m 120 v1 vaporera: Pon el agua con sal y cuece el pollo dentro; en la vaporera, las patatas y los huevos.
+t 5m: Desmenuza el pollo y guarda 300 ml del caldo; pela patatas y huevos.
+m 5s - v5: Vacía la jarra y pica cebolla y ajo.
+m 6m 120 v1: Sofríe con el aceite, el ají y la cúrcuma.
+m 30s - v8: Añade pan, leche evaporada, nueces y 200 ml del caldo y tritura.
+m 8m 95 v2: Cuece hasta que espese.
+m 4m 90 v1 mariposa: Añade el pollo y el queso; ajusta con el resto del caldo.
+t 2m: Sirve sobre las patatas con huevo y aceitunas.
+
+## Causa limeña
+@ inter pescado 4p 1h20 560k 32/47/21 m pescado,huevo
+> 1 kg patatas amarillas | 600 ml agua | 2 cdas pasta de ají amarillo | 2 limas | 30 g aceite de girasol | sal | 200 g atún en conserva | 60 g mayonesa | 1 aguacate | 1/2 cebolla morada | 2 huevos | aceitunas negras
+m 30m 120 v1 vaporera: Pon el agua y cuece en la vaporera las patatas peladas en trozos y los huevos.
+m 20s - v3: Vacía el agua y aplasta las patatas con el ají, el zumo de lima, el aceite y sal; deja enfriar.
+t 5m: Mezcla el atún con la mayonesa y la cebolla picada.
+t 10m: En un aro, monta capas de puré, atún, aguacate en láminas y puré.
+w 30m: Enfría en la nevera.
+t 2m: Decora con huevo y aceitunas.
+
+## Arroz chaufa
+@ inter arroz 4p 25m 406k 14/44/26 m huevo,soja,gluten,sesamo
+> 600 g arroz cocido frío del día anterior | 300 g pollo en dados | 3 huevos | 4 cebolletas | 1 trozo de jengibre | 2 dientes de ajo | 3 cdas salsa de soja | 1 cdta aceite de sésamo | 30 g aceite de girasol
+m 4s - v5: Pica ajo y jengibre; reserva.
+m 3m 100 v1: Cuaja los huevos batidos con una cucharada de aceite, como un revuelto; reserva.
+m 6m 120 v1 mariposa: Saltea el pollo con el resto del aceite, el ajo y el jengibre.
+m 5m 120 v1 mariposa: Añade el arroz y la soja.
+m 1m 100 v1 mariposa: Añade el huevo, la cebolleta picada y el aceite de sésamo.
+* El arroz frío del día anterior queda suelto; el recién hecho se apelmaza.
+
+## Ajiaco colombiano
+@ inter sopa 4p 1h10 408k 16/38/28 m lacteos
+> 400 g pechuga de pollo | 300 g patatas blancas | 300 g patatas amarillas | 1 mazorca de maíz en trozos | 1 cebolla | 2 dientes de ajo | 1 cda guascas secas | 900 ml agua | sal | 100 ml nata | 1 cda alcaparras | 1 aguacate
+m 5s - v5: Pica cebolla y ajo.
+m 30m 100 v1: Añade el agua, el pollo entero, el maíz, la patata blanca en trozos pequeños y sal.
+t 3m: Saca el pollo y el maíz; desmenuza el pollo.
+m 25m 100 v1 mariposa: Añade la patata amarilla y las guascas.
+m 3m 90 v1 mariposa: Devuelve el pollo y el maíz.
+t 2m: Sirve con nata, alcaparras y aguacate.
+* La patata blanca se deshace y espesa la sopa: es así.
+
+## Bandeja paisa
+@ inter carne 4p 1h30 1267k 67/115/51 mfg huevo
+> 400 g frijoles rojos cocidos | 1 tomate | 1/2 cebolla | 1 diente de ajo | 1/2 cdta comino | 200 g arroz | 450 ml agua | 300 g carne picada de ternera | 300 g panceta en tiras gruesas | 2 chorizos frescos | 4 huevos | 2 plátanos maduros | 1 aguacate | 4 arepas | sal | aceite en espray
+m 5s - v5: Pica tomate, cebolla y ajo.
+m 5m 120 v1: Sofríe con un chorrito de aceite y el comino.
+m 8m 120 v1 mariposa: Añade la carne picada y la sal hasta que quede suelta; reserva.
+m 10m 100 v1 mariposa: Sin lavar, calienta los frijoles con un poco de su caldo; reserva.
+m 18m 100 v1 mariposa: Lava la jarra y cuece el arroz con el agua y sal.
+f 20m 200: Haz la panceta y los chorizos hasta que crujan.
+g 12m 200 cerrada: Haz las arepas y el plátano en tiras, en tandas.
+f 5m 180: Al final, haz los huevos en un molde con espray.
+t 3m: Monta cada bandeja con todo y el aguacate.
+* Es un plato de fiesta enorme: perfecto para compartir.
+
+## Sancocho
+@ inter sopa 4p 1h15 401k 13/50/21 m -
+> 500 g muslos de pollo en trozos | 250 g yuca | 1 plátano verde | 1 mazorca de maíz | 1 cebolla | 2 dientes de ajo | cilantro | 1/2 cdta comino | 15 g aceite de girasol | 700 ml agua | sal | 1 lima
+m 5s - v5: Pica cebolla, ajo y la mitad del cilantro.
+m 5m 120 v1: Sofríe con el aceite y el comino.
+m 30m 100 v1 mariposa: Añade el pollo, el plátano verde y el maíz en trozos, el agua y sal.
+m 25m 100 v1 mariposa: Añade la yuca en trozos hasta que esté tierna.
+t 1m: Sirve con cilantro y lima.
+
+## Feijoada
+@ inter legumbre 6p 2h15 476k 32/22/25 m -
+> 600 g frijoles negros cocidos | 300 g costilla de cerdo ahumada | 200 g panceta ahumada | 1 chorizo | 1 cebolla | 3 dientes de ajo | 2 hojas de laurel | 400 ml agua | 15 g aceite de oliva
+m 5s - v5: Pica cebolla y ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 1h30 100 v1 mariposa: Añade la costilla, la panceta en dados, el laurel y el agua y cuece.
+m 30m 100 v1 mariposa: Añade los frijoles y el chorizo en rodajas.
+t 2m: Aplasta un cucharón de frijoles y devuélvelo para espesar.
+* Se sirve con arroz blanco, gajos de naranja y berza salteada.
+
+## Moqueca de pescado
+@ inter pescado 4p 45m 432k 24/13/41 m pescado,marisco
+> 600 g pescado blanco firme (rape o merluza) en trozos | 200 g gambas peladas | 1 cebolla | 1 pimiento rojo | 1 pimiento amarillo | 2 tomates | 2 dientes de ajo | 400 ml leche de coco | 1 cda aceite de palma (o de oliva con pimentón) | 1 lima | cilantro | sal
+t 2m: Mezcla el pescado con el zumo de lima, el ajo machacado y sal.
+w 15m: Deja marinar.
+t 5m: Corta cebolla, pimientos y tomate en aros.
+m 5m 120 v1 mariposa: Sofríe la cebolla y los pimientos con el aceite.
+m 5m 100 v1 mariposa: Añade el tomate y la leche de coco.
+m 10m 90 v1 mariposa: Añade el pescado y las gambas y cuece sin remover más.
+t 1m: Termina con cilantro.
+
+## Pão de queijo
+@ inter masa 6p 1h 319k 15/38/8 mf lacteos,huevo
+> 250 g almidón de yuca (polvilho) | 150 ml leche | 50 ml aceite de girasol | 1 huevo | 100 g queso curado rallado | sal
+m 4m 100 v2: Calienta leche, aceite y sal hasta que hierva.
+m 30s - v4: Añade el almidón y mezcla.
+w 10m: Deja templar en la jarra.
+m 1m - v3 mambomix: Añade el huevo y el queso y mezcla hasta tener una masa pegajosa.
+t 10m: Con las manos aceitadas, forma 24 bolitas.
+f 24m 180: Hornea en dos tandas de 12 minutos hasta que se inflen y doren.
+* No lleva harina de trigo: el almidón de yuca es lo que lo hace elástico.
+
+## Brigadeiros
+@ inter postre 10p 1h30 174k 6/27/3 m lacteos
+> 400 g leche condensada | 20 g cacao puro | 20 g mantequilla | 50 g fideos de chocolate
+m 15m 100 v2 mariposa: Cuece leche condensada, cacao y mantequilla sin cubilete hasta que se despegue del fondo.
+w 1h: Deja enfriar.
+t 15m: Con las manos untadas de mantequilla, forma bolitas y rebózalas en los fideos de chocolate.
+
+## Empanadas argentinas
+@ inter masa 6p 1h40 520k 28/45/22 mf gluten,huevo
+> 12 tapas de empanada | 400 g carne picada de ternera | 2 cebollas | 1 pimiento rojo | 2 cebolletas | 1 cdta comino | 1 cda pimentón | 1/2 cdta guindilla | 2 huevos | 60 g aceitunas verdes | 20 g aceite de girasol | 1 huevo para pintar | 500 ml agua
+m 12m 120 v1 vaporera: Pon el agua y cuece los 2 huevos en la vaporera; vacía la jarra.
+m 5s - v5: Pica cebollas, pimiento y cebolletas.
+m 8m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mariposa: Añade la carne y las especias.
+w 30m: Deja enfriar el relleno, mejor en la nevera.
+t 15m: Rellena las tapas con carne, huevo picado y aceituna; ciérralas con repulgue y píntalas con huevo.
+f 30m 190: Hornea en tandas de 6, unos 15 minutos cada una.
+
+## Locro
+@ inter legumbre 6p 1h50 324k 20/20/16 mo -
+> 300 g maíz blanco cocido | 200 g alubias blancas cocidas | 300 g calabaza | 300 g panceta o costilla de cerdo | 1 chorizo | 1 cebolla | 1 cdta pimentón | 1 cdta comino | 400 ml agua | 2 cebolletas | 1/2 cdta guindilla | 20 g aceite de oliva | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríela con la mitad del aceite.
+m 1h 100 v1 mariposa: Añade la carne en dados, la calabaza en trozos, pimentón, comino, agua y sal.
+m 30m 100 v1 mariposa: Añade maíz, alubias y chorizo en rodajas; la calabaza se deshará y espesará.
+o 1m P100: Calienta en un cuenco las cebolletas picadas con el resto del aceite, pimentón y guindilla, y sirve por encima.
+
+## Pastel de choclo
+@ inter carne 6p 1h30 426k 22/37/20 mo lacteos,huevo
+> 800 g maíz dulce (congelado o de lata escurrido) | 150 ml leche | 6 hojas de albahaca | 20 g mantequilla | 1 cda azúcar | 400 g carne picada de ternera | 2 cebollas | 1 cdta comino | 1 cdta pimentón | 2 huevos | 60 g aceitunas negras | 40 g pasas | 15 g aceite de oliva | 500 ml agua | sal
+m 12m 120 v1 vaporera: Pon el agua y cuece los huevos en la vaporera; vacía la jarra.
+m 5s - v5: Pica las cebollas.
+m 8m 120 v1: Sofríe con el aceite.
+m 10m 110 v1 mariposa: Añade la carne, comino, pimentón y sal; reserva el relleno.
+m 30s - v7: Lava la jarra y tritura el maíz con la albahaca.
+m 10m 90 v3: Añade leche, mantequilla y sal y cuece hasta que espese.
+t 8m: En una fuente apta, pon la carne, los huevos en cuartos, aceitunas y pasas; cubre con la pasta de maíz y espolvorea el azúcar.
+o 20m C-2: Hornea con la función combinada.
+o 5m G: Gratina para que el azúcar se dore.
+
+## Pabellón criollo
+@ inter carne 4p 2h30 683k 15/94/43 mg -
+> 500 g falda de ternera | 800 ml agua | 1 cebolla | 1 pimiento rojo | 2 dientes de ajo | 2 tomates | 1 cdta comino | 400 g caraotas (alubias negras) cocidas | 1 cdta azúcar moreno | 200 g arroz | 450 ml agua para el arroz | 2 plátanos maduros | 15 g aceite de girasol | sal
+m 1h30 100 v1: Cuece la falda entera con el agua y sal; reserva 200 ml del caldo.
+t 5m: Desmecha la carne con dos tenedores.
+m 5s - v5: Vacía la jarra y pica cebolla, pimiento, ajo y tomate.
+m 6m 120 v1: Sofríe con el aceite y el comino.
+m 10m 100 v1 mariposa: Añade la carne y el caldo reservado; reserva.
+m 8m 100 v1 mariposa: Calienta las caraotas con su caldo y el azúcar; reserva.
+m 18m 100 v1 mariposa: Lava la jarra y cuece el arroz con el agua y sal.
+g 8m 200 cerrada: Haz el plátano en tajadas.
+t 2m: Sirve todo junto en el plato.
+
+## Ropa vieja cubana
+@ inter carne 4p 2h15 363k 19/10/38 m sulfitos
+> 600 g falda de ternera | 700 ml agua | 1 hoja de laurel | 1 cebolla | 1 pimiento rojo | 1 pimiento verde | 3 dientes de ajo | 200 g tomate triturado | 1 cdta comino | 1 cdta orégano | 100 ml vino blanco | 60 g aceitunas | 20 g aceite de oliva | sal
+m 1h30 100 v1: Cuece la falda entera con el agua, el laurel y sal; reserva 150 ml del caldo.
+t 5m: Deshilacha la carne.
+t 3m: Corta cebolla y pimientos en tiras.
+m 8m 120 v1 mariposa: Vacía la jarra y sofríe cebolla, pimientos y ajo con el aceite.
+m 3m 120 v1 mariposa: Añade el vino.
+m 15m 100 v1 mariposa: Añade tomate, comino, orégano, la carne, las aceitunas y el caldo reservado.
+
+## Arroz con gandules
+@ inter arroz 4p 45m 446k 10/72/17 m -
+> 250 g arroz | 400 g gandules cocidos | 100 g jamón en dados | 1/2 cebolla | 1/2 pimiento verde | 2 dientes de ajo | cilantro | 1 cda pimentón | 50 g aceitunas | 1 cdta alcaparras | 2 cdas tomate frito | 550 ml agua | 20 g aceite de oliva | sal
+m 5s - v5: Pica cebolla, pimiento, ajo y cilantro.
+m 5m 120 v1: Sofríe con el aceite, el jamón y el pimentón.
+m 2m 120 v1 mariposa: Añade el arroz, el tomate, las aceitunas y las alcaparras.
+m 18m 100 v1 mariposa: Añade el agua, los gandules y sal.
+w 5m: Deja reposar tapado.
+
+## Jerk chicken
+@ inter carne 4p 4h40 411k 27/6/36 mfg soja,gluten
+> 8 contramuslos de pollo | 4 cebolletas | 1 chile habanero | 3 dientes de ajo | 1 trozo de jengibre | 1 cda pimienta de Jamaica | 1 cdta tomillo | 1/2 cdta canela | 1/2 cdta nuez moscada | 2 cdas salsa de soja | 1 lima | 1 cda azúcar moreno | 20 g aceite de girasol
+m 20s - v8: Tritura todo menos el pollo hasta hacer una pasta.
+w 4h: Marina el pollo, mejor toda la noche.
+f 25m 190 pollo: Cocina con la piel hacia arriba, girando a mitad.
+g 4m max cerrada: Márcalo en la plancha para el toque tostado.
+* Usa guantes al tocar el habanero: pica de verdad.
+
+## Pollo frito de Nashville
+@ inter carne 4p 4h45 584k 28/40/43 mf gluten,lacteos
+> 8 contramuslos de pollo deshuesados | 300 ml suero de leche (o leche con zumo de limón) | 1 cda salsa picante | 200 g harina | 1 cdta ajo en polvo | 1 cdta pimentón | sal | 50 g aceite de girasol | 1 cda cayena | 1 cda azúcar moreno | 4 rebanadas de pan de molde | pepinillos | aceite en espray
+m 10s - v3: Mezcla el suero con la salsa picante y sal.
+w 4h: Marina el pollo en la nevera.
+m 10s - v4: Lava la jarra y mezcla harina, ajo en polvo, pimentón y sal.
+t 8m: Escurre el pollo y rebózalo dos veces en la harina, apretando.
+f 22m 200: Pulveriza bien de aceite y fríe en tandas, girando a mitad.
+m 3m 100 v2: Lava la jarra y calienta el aceite con la cayena, el azúcar y una pizca de pimentón.
+t 2m: Pinta el pollo con el aceite picante y sírvelo sobre pan con pepinillos.
+
+## Clam chowder
+@ inter sopa 4p 45m 478k 30/31/21 m moluscos,apio,lacteos,gluten
+> 1 kg almejas | 300 ml agua | 100 g panceta en dados | 1 cebolla | 2 ramas de apio | 2 patatas | 20 g mantequilla | 20 g harina | 300 ml leche | 150 ml nata | tomillo | 1 hoja de laurel | sal | pimienta
+m 8m 120 v1 vaporera: Pon el agua y cuece las almejas en la vaporera hasta que se abran; cuela el caldo y saca la carne.
+m 5s - v5: Lava la jarra y pica cebolla y apio.
+m 6m 120 v1: Sofríe con la panceta y la mantequilla.
+m 2m 100 v1: Añade la harina.
+m 18m 100 v1 mariposa: Añade el caldo de las almejas, la patata en dados, la leche, el tomillo y el laurel.
+m 3m 90 v1 mariposa: Añade la nata y las almejas sin que hierva.
+* En Boston se sirve con galletas saladas por encima.

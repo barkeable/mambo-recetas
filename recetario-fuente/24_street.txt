@@ -1,0 +1,315 @@
+## Lobster roll
+@ street pescado 4p 40m 431k 23/32/24 mg marisco,huevo,apio,gluten,lacteos ~ El bocadillo de bogavante de los puestos de Maine
+> 2 bogavantes crudos (unos 500 g cada uno) | 700 ml agua | 60 g mayonesa | 1 rama de apio | 1 limón | cebollino | 4 panes de perrito tipo brioche | 30 g mantequilla | sal | pimienta
+m 18m 120 v1 vaporera: Pon el agua y cuece los bogavantes al vapor; enfríalos en agua con hielo.
+t 10m: Saca la carne y córtala en trozos.
+m 3s - v5: Lava la jarra y pica el apio y el cebollino.
+t 2m: Mezcla el bogavante con la mayonesa, el apio, el cebollino, unas gotas de limón, sal y pimienta.
+g 2m 200 cerrada: Tuesta los panes untados con mantequilla.
+t 2m: Rellena los panes.
+
+## Philly cheesesteak
+@ street carne 4p 25m 686k 30/57/47 mg gluten,lacteos ~ El bocadillo de carne y queso fundido de Filadelfia
+> 500 g entrecot o lomo de ternera | 1 cebolla | 1 pimiento verde | 150 g champiñones | 8 lonchas de queso provolone | 4 panes de bocadillo largos | 20 g aceite de girasol | sal | pimienta
+t 5m: Corta la carne en lonchas finísimas (mejor semicongelada) y la cebolla y el pimiento en juliana.
+m 8m 120 v1 mariposa: Sofríe la cebolla, el pimiento y los champiñones laminados con el aceite; reserva.
+g 4m max cerrada: Haz la carne muy rápido en dos tandas; salpimienta y pícala un poco.
+t 2m: Mezcla la carne con las verduras, rellena los panes y pon el queso encima.
+g 4m 180 cerrada: Mete los bocadillos de dos en dos para fundir el queso.
+
+## Sloppy joes
+@ street carne 4p 35m 542k 26/47/30 mg gluten,mostaza,pescado,sulfitos ~ La hamburguesa desordenada de los comedores americanos
+> 500 g carne picada de ternera | 1 cebolla | 1 pimiento verde | 2 dientes de ajo | 150 g tomate triturado | 3 cdas kétchup | 1 cda mostaza | 1 cda salsa Worcestershire | 1 cda azúcar moreno | 15 g aceite de girasol | 4 panes de hamburguesa | sal
+m 5s - v5: Pica la cebolla, el pimiento y el ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mariposa: Añade la carne.
+m 12m 100 v1 mariposa: Añade el tomate, el kétchup, la mostaza, la Worcestershire, el azúcar y sal.
+g 2m 200 cerrada: Tuesta los panes.
+t 2m: Rellena con la carne en salsa.
+
+## Pollo frito estilo sureño
+@ street carne 4p 4h45 475k 23/32/35 mf gluten,lacteos ~ El pollo rebozado del sur de Estados Unidos
+> 8 piezas de pollo (muslos y contramuslos) | 400 ml suero de leche | 1 cdta sal | 250 g harina | 1 cda pimentón | 1 cdta ajo en polvo | 1 cdta cebolla en polvo | 1 cdta tomillo | 1/2 cdta cayena | 1 cdta pimienta | 1 cdta levadura química | aceite en espray
+m 10s - v3: Mezcla el suero con la sal.
+w 4h: Marina el pollo en la nevera.
+m 10s - v4: Lava la jarra y mezcla la harina, las especias y la levadura.
+t 8m: Reboza el pollo escurrido dos veces, apretando bien.
+f 28m 190 pollo: Pulveriza bien de aceite y hazlo en dos tandas, girando a mitad.
+
+## Alitas de búfalo
+@ street carne 4p 45m 610k 50/8/32 mf lacteos,huevo,apio ~ Las alitas picantes nacidas en Buffalo (Nueva York)
+> 1 kg alitas de pollo | 1 cdta levadura química | sal | 60 g salsa picante tipo Luisiana | 50 g mantequilla | 1 cdta miel | 80 g queso azul | 80 g nata agria | 40 g mayonesa | 1 limón | 2 ramas de apio | 2 zanahorias
+t 3m: Seca las alitas y mézclalas con la levadura y la sal.
+f 25m 200: Hazlas en tandas hasta que estén crujientes, girando a mitad.
+m 3m 80 v2: Funde la mantequilla con la salsa picante y la miel.
+t 1m: Mezcla las alitas con la salsa.
+m 10s - v4: Lava la jarra y mezcla el queso azul, la nata, la mayonesa y el zumo de limón.
+t 2m: Sirve con la salsa y bastones de apio y zanahoria.
+
+## Corn dogs
+@ street carne 4p 35m 558k 30/52/20 mf gluten,huevo,lacteos,mostaza,sulfitos ~ La salchicha rebozada en palo de las ferias americanas
+> 8 salchichas tipo frankfurt | 8 palitos de brocheta | 100 g harina de maíz fina | 100 g harina | 30 g azúcar | 1 cdta levadura química | sal | 1 huevo | 120 ml leche | aceite en espray | kétchup | mostaza
+m 20s - v4: Mezcla las harinas, el azúcar, la levadura, la sal, el huevo y la leche hasta tener una masa espesa.
+t 8m: Pincha las salchichas en los palitos, sécalas, pásalas por un poco de harina y cúbrelas con la masa (mejor dentro de un vaso alto).
+w 10m: Congélalas 10 minutos para que la masa se fije.
+f 14m 190: Pulveriza aceite y hazlas en tandas, girando a mitad.
+t 1m: Sirve con kétchup y mostaza.
+
+## Pretzels blandos
+@ street masa 8p 2h 265k 5/48/7 mf gluten,lacteos,huevo ~ Los lazos de pan de las ferias alemanas
+> 500 g harina | 300 ml agua templada | 7 g levadura seca de panadería | 1 cda azúcar | 1 cdta sal | 30 g mantequilla | 1 l agua | 60 g bicarbonato | 1 huevo | sal gorda
+m 2m 37 v2: Templa el agua con el azúcar y la levadura.
+m 4m - v3 mambomix: Añade la harina, la sal y la mantequilla y amasa.
+w 1h: Deja levar.
+t 15m: Divide en 8, estira cordones de 50 cm y dales forma de lazo.
+m 12m 100 v1: Lava la jarra y hierve 1 l de agua con el bicarbonato, sin cubilete por la espuma.
+m 4m 100 v0 cestillo: Baña cada pretzel 30 segundos en el agua usando el cestillo.
+t 2m: Píntalos con huevo y pon sal gorda.
+f 24m 190: Hornea en tandas de 4, unos 12 minutos.
+
+## Bagel de salmón
+@ street pescado 4p 10m 467k 19/53/21 mg gluten,lacteos,pescado ~ El desayuno de los delis judíos de Nueva York
+> 4 bagels | 150 g queso crema | eneldo | 1/2 limón | 200 g salmón ahumado | 1/2 cebolla morada | 1 cda alcaparras | pimienta
+g 3m max cerrada: Tuesta los bagels abiertos.
+m 15s - v4: Pica el eneldo y mézclalo con el queso crema y unas gotas de limón.
+t 3m: Unta los bagels y pon el salmón, la cebolla en aros finos, las alcaparras y pimienta.
+
+## Pastrami en pan de centeno
+@ street carne 4p 15m 415k 15/36/34 m gluten,mostaza,sulfitos ~ El bocadillo alto de los delis de Nueva York
+> 500 g pastrami en lonchas finas | 500 ml agua | 8 rebanadas de pan de centeno | mostaza tipo deli | pepinillos encurtidos
+m 10m 120 v1 vaporera: Pon el agua y calienta el pastrami al vapor hasta que esté jugoso.
+t 3m: Monta bocadillos altos con mucha carne y mostaza; sirve con pepinillos.
+
+## Fish and chips
+@ street pescado 4p 50m 533k 9/74/39 mf pescado,gluten,lacteos,sulfitos ~ El pescado rebozado con patatas de los chiringuitos británicos
+> 800 g patatas | aceite en espray | 300 g guisantes | 500 ml agua | 15 g mantequilla | menta | 150 g harina | 1 cdta levadura química | sal | 200 ml cerveza fría | 600 g bacalao o merluza en 4 lomos | 30 g harina para enharinar | 1 limón | vinagre de malta
+t 5m: Corta las patatas en bastones gruesos.
+f 25m 200 patatas: Fríelas con aceite en espray.
+m 8m 120 v1 vaporera: Pon el agua y cuece los guisantes al vapor.
+m 10s - v5: Vacía la jarra y aplasta los guisantes con la mantequilla, la menta y sal; reserva.
+m 10s - v4: Lava la jarra y mezcla la harina, la levadura, la sal y la cerveza fría.
+t 3m: Seca el pescado, pásalo por harina y luego por la masa.
+f 14m 200: Colócalo sobre papel perforado, pulveriza aceite y hazlo en dos tandas.
+t 1m: Sirve con limón y vinagre de malta.
+
+## Sausage roll
+@ street carne 6p 50m 396k 28/22/14 mf gluten,huevo,lacteos ~ El hojaldre de salchicha de las panaderías británicas
+> 1 lámina de hojaldre | 400 g carne de salchicha de cerdo | 1/2 cebolla | 1 cdta salvia | 1 cdta tomillo | 30 g pan rallado | sal | pimienta | 1 huevo
+m 5s - v5: Pica la cebolla con las hierbas.
+m 20s - v3 mambomix: Añade la carne, el pan rallado, sal y pimienta y mezcla.
+t 10m: Corta el hojaldre en dos tiras largas, pon un cilindro de carne en cada una, enrolla, sella con huevo y corta 12 piezas.
+t 1m: Pinta con huevo.
+f 24m 185: Hornea en dos tandas de 12 minutos.
+
+## Currywurst
+@ street carne 4p 35m 539k 35/38/18 mfg sulfitos ~ La salchicha con salsa de curri de los kioscos de Berlín
+> 600 g patatas | aceite en espray | 4 salchichas bratwurst | 1 cebolla | 15 g aceite de girasol | 1 cda curri en polvo | 400 g tomate triturado | 2 cdas kétchup | 1 cdta pimentón | 1 cda azúcar | 1 cda vinagre | sal
+t 5m: Corta las patatas en bastones.
+f 22m 200 patatas: Fríelas con aceite en espray.
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríela con el aceite y el curri.
+m 12m 100 v2: Añade el tomate, el kétchup, el pimentón, el azúcar, el vinagre y sal.
+m 20s - v8: Tritura hasta que quede fina.
+g 8m 200 cerrada: Haz las salchichas y córtalas en rodajas.
+t 1m: Cubre con la salsa y espolvorea más curri.
+
+## Langos
+@ street masa 4p 1h40 578k 30/60/17 mf gluten,lacteos ~ El pan frito con nata y queso de los puestos de Hungría
+> 300 g harina | 200 ml leche | 5 g levadura seca de panadería | 1 cdta azúcar | 1 cdta sal | 50 g aceite de girasol | 2 dientes de ajo | 150 g nata agria | 100 g queso emmental rallado
+m 2m 37 v2: Templa la leche con el azúcar y la levadura.
+m 3m - v3 mambomix: Añade la harina, la sal y 20 g de aceite y amasa.
+w 1h: Deja levar.
+t 8m: Divide en 4 y estira discos finos con las manos aceitadas.
+f 24m 200: Píntalos con un poco de aceite y hazlos de uno en uno, unos 6 minutos, girando a mitad.
+m 5s - v6: Lava la jarra y pica el ajo con el resto del aceite.
+t 2m: Pinta con el aceite de ajo, unta la nata y pon el queso rallado.
+
+## Trdelník
+@ street postre 6p 2h 396k 16/55/8 mf gluten,lacteos,huevo,frutos_secos ~ El dulce enrollado de las plazas de Praga
+> 300 g harina | 130 ml leche | 40 g azúcar | 5 g levadura seca de panadería | 1 huevo | 40 g mantequilla | 1 pizca de sal | 60 g azúcar para rebozar | 1 cdta canela | 40 g nueces picadas | 30 g mantequilla fundida
+m 2m 37 v2: Templa la leche con el azúcar y la levadura.
+m 4m - v3 mambomix: Añade la harina, el huevo, la mantequilla y la sal y amasa.
+w 1h: Deja levar.
+t 10m: Forra 3 latas limpias con papel de aluminio engrasado, estira la masa en tiras de 1,5 cm y enróllalas en espiral alrededor.
+t 2m: Pinta con mantequilla fundida y reboza en azúcar con canela y nueces.
+f 30m 180: Hornea en dos tandas, girando las latas cada 5 minutos, hasta que se doren.
+
+## Kürtőskalács
+@ street postre 6p 2h 400k 16/57/7 mf gluten,lacteos,huevo ~ El pastel de chimenea de Transilvania y Hungría
+> 300 g harina | 140 ml leche | 30 g azúcar | 6 g levadura seca de panadería | 2 yemas | 40 g mantequilla blanda | 1 limón | 1 pizca de sal | 80 g azúcar para rebozar | 40 g coco rallado | 30 g mantequilla fundida
+m 2m 37 v2: Templa la leche con el azúcar y la levadura.
+m 5m - v3 mambomix: Añade la harina, las yemas, la mantequilla blanda, la ralladura de limón y la sal y amasa hasta que esté elástica.
+w 1h: Deja levar tapada.
+t 12m: Estira la masa en una cinta larga y fina y enróllala sin huecos alrededor de 3 cilindros forrados con aluminio engrasado.
+t 2m: Pinta con mantequilla y rueda por el azúcar.
+f 30m 180: Hornea en tandas, girando a menudo, hasta que el azúcar se caramelice.
+t 2m: Al sacarlos, rueda por el coco rallado.
+
+## Crepes de Nutella
+@ street postre 4p 45m 463k 19/63/10 mo gluten,huevo,lacteos,frutos_secos,soja ~ Las crepes de los puestos de París
+> 125 g harina | 2 huevos | 250 ml leche | 15 g mantequilla | 1 pizca de sal | 1 cda azúcar | 150 g crema de cacao y avellanas | 2 plátanos (opcional)
+m 1m 60 v1: Funde la mantequilla.
+m 20s - v5: Añade la harina, los huevos, la leche, la sal y el azúcar y mezcla.
+w 20m: Deja reposar.
+o 8m P100: Haz las crepes de una en una: extiende un cucharón fino en un plato llano engrasado y calienta 1 minuto hasta que cuaje.
+t 4m: Unta cada crepe con la crema y plátano en rodajas y dóblala en cuatro.
+* Para un toque dorado, pásalas 30 segundos por la plancha cerrada.
+
+## Galette de jamón y queso
+@ street carne 4p 1h30 409k 21/27/28 mfo huevo,lacteos ~ La galette completa de las creperías de Bretaña
+> 150 g harina de trigo sarraceno | 1 huevo para la masa | 350 ml agua | sal | 15 g mantequilla | 4 lonchas de jamón cocido | 120 g queso emmental rallado | 4 huevos
+m 20s - v4: Mezcla la harina de trigo sarraceno, 1 huevo, el agua y sal.
+w 1h: Deja reposar la masa.
+o 8m P100: Haz 4 galettes finas en un plato engrasado con la mantequilla, de una en una, unos 2 minutos.
+t 3m: Pon en el centro de cada una queso, jamón y un huevo crudo, y dobla los bordes formando un cuadrado.
+f 16m 180: Hornéalas de dos en dos, unos 8 minutos, hasta que cuaje la clara.
+* El trigo sarraceno no lleva gluten.
+
+## Jambon-beurre
+@ street carne 4p 5m 562k 22/66/25 - gluten,lacteos ~ El bocadillo más vendido de Francia: pan, mantequilla y jamón
+> 2 baguettes | 80 g mantequilla con sal | 300 g jamón cocido en lonchas | pepinillos (opcional)
+t 5m: Corta cada baguette en dos, ábrelas, unta mucha mantequilla y rellena con el jamón doblado.
+
+## Panini de mozzarella y tomate
+@ street verdura 4p 15m 532k 28/50/20 g gluten,lacteos,frutos_secos ~ El prensado de los bares italianos
+> 4 panes de chapata | 250 g mozzarella | 2 tomates | albahaca | 4 cdas pesto | 15 g aceite de oliva | sal | pimienta
+t 4m: Abre los panes, unta pesto y pon mozzarella, tomate, albahaca, sal y pimienta; pinta por fuera con aceite.
+g 8m 180 cerrada: Prénsalos de dos en dos.
+
+## Piadina
+@ street masa 4p 50m 511k 23/57/19 mg gluten,lacteos ~ El pan plano relleno de la costa de Romaña
+> 300 g harina | 40 g manteca de cerdo | 130 ml agua | 1/2 cdta bicarbonato | sal | 100 g jamón curado en lonchas | 150 g queso fresco cremoso (stracchino) | rúcula
+m 2m - v3 mambomix: Amasa la harina, la manteca, el agua, el bicarbonato y la sal.
+w 30m: Deja reposar tapada.
+t 5m: Divide en 4 y estira discos muy finos.
+g 12m 200 abierta: Cuécelos de uno en uno con la plancha abierta, 1 o 2 minutos por lado, pinchando las burbujas.
+t 2m: Rellena con queso, jamón y rúcula y dobla.
+
+## Arancini de ragú
+@ street arroz 6p 2h40 546k 22/66/21 mf lacteos,gluten,huevo ~ Las bolas de arroz rellenas de Sicilia
+> 1/2 cebolla | 15 g aceite de oliva | 200 g carne picada | 100 g tomate triturado | 50 g guisantes | 300 g arroz arborio | 900 ml caldo | unas hebras de azafrán | 30 g mantequilla | 40 g parmesano | 100 g mozzarella en dados | 60 g harina | 2 huevos | 120 g pan rallado | aceite en espray | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríela con el aceite.
+m 6m 110 v1 mariposa: Añade la carne.
+m 15m 100 v1 mariposa: Añade el tomate y los guisantes; reserva el ragú y deja enfriar.
+m 18m 100 v1 mariposa: Lava la jarra y cuece el arroz con el caldo, el azafrán y sal.
+m 30s - v1 mariposa: Añade la mantequilla y el parmesano.
+w 1h: Extiéndelo en una bandeja y deja enfriar.
+t 25m: Forma 12 bolas grandes con un hueco, rellena con ragú y mozzarella y ciérralas.
+t 8m: Pásalas por harina, huevo y pan rallado.
+f 24m 200: Pulveriza aceite y hazlas en dos tandas.
+
+## Supplì
+@ street arroz 6p 2h10 441k 17/57/15 mf lacteos,gluten,huevo ~ Las croquetas de arroz de Roma, con hilo de mozzarella
+> 1/2 cebolla | 30 g aceite de oliva | 300 g arroz | 300 g tomate triturado | 600 ml caldo | sal | 30 g parmesano | 150 g mozzarella en bastones | 2 huevos | 120 g pan rallado | aceite en espray
+m 5s - v5: Pica la cebolla.
+m 4m 120 v1: Sofríela con el aceite.
+m 18m 100 v1 mariposa: Añade el arroz, el tomate, el caldo y sal y cuece.
+m 30s - v1 mariposa: Añade el parmesano.
+w 1h: Extiéndelo y deja enfriar.
+t 20m: Forma 12 croquetas alargadas con un bastón de mozzarella dentro.
+t 6m: Pásalas por huevo y pan rallado.
+f 22m 200: Pulveriza aceite y hazlas en dos tandas.
+* En Roma los llaman "al teléfono" por el hilo de queso que sale al morderlos.
+
+## Pizza al taglio
+@ street masa 6p 25h30 294k 10/40/11 mf gluten,lacteos ~ La pizza en bandeja que se vende por trozos en Roma
+> 300 g harina de fuerza | 240 ml agua | 3 g levadura seca de panadería | 7 g sal | 20 g aceite de oliva | 150 g tomate triturado | 150 g mozzarella | albahaca
+m 2m - v3 mambomix: Mezcla la harina, el agua, la levadura y la sal; añade el aceite a mitad.
+w 24h: Deja fermentar en la nevera en un recipiente aceitado.
+t 3m: Estírala con los dedos en un molde cuadrado de 18 cm aceitado.
+w 1h: Deja que se atempere.
+f 12m 200: Hornea la base con un poco de tomate.
+t 1m: Pon la mozzarella.
+f 6m 200: Hornea hasta que se funda.
+t 1m: Corta en tiras con tijera y pon albahaca.
+
+## Calzone
+@ street masa 4p 1h45 529k 21/60/25 mf gluten,lacteos ~ La pizza cerrada de Nápoles
+> 300 g harina | 180 ml agua | 4 g levadura seca de panadería | 1 cdta sal | 15 g aceite de oliva | 200 g ricotta | 150 g mozzarella | 100 g jamón cocido o salami | 100 g tomate triturado | orégano
+m 3m - v3 mambomix: Amasa la harina, el agua, la levadura, la sal y el aceite.
+w 1h: Deja levar.
+t 10m: Divide en 4 y estira discos; rellena media parte con tomate, ricotta, mozzarella, jamón y orégano, dobla y sella el borde.
+f 24m 200: Hornea de dos en dos, 12 minutos, con un corte pequeño arriba.
+
+## Panzerotti
+@ street masa 4p 1h45 505k 21/61/18 mf gluten,lacteos ~ Las medias lunas rellenas de los puestos de Apulia
+> 300 g harina | 170 ml leche | 4 g levadura seca de panadería | 1 cdta azúcar | 1 cdta sal | 20 g aceite de oliva | 200 g mozzarella escurrida en dados | 150 g tomate triturado espeso | orégano | aceite en espray
+m 2m 37 v2: Templa la leche con el azúcar y la levadura.
+m 3m - v3 mambomix: Añade la harina, la sal y el aceite y amasa.
+w 1h: Deja levar.
+t 12m: Divide en 8 bolitas, estira discos de 12 cm, rellena con tomate, mozzarella y orégano, cierra en media luna y sella con un tenedor.
+f 20m 200: Pulveriza aceite y hazlos en dos tandas.
+
+## Focaccia rellena
+@ street masa 6p 3h 419k 23/39/14 mf gluten,lacteos,frutos_secos ~ La focaccia abierta y rellena de mortadela que triunfa en Italia
+> 300 g harina de fuerza | 230 ml agua | 4 g levadura seca de panadería | 6 g sal | 40 g aceite de oliva | romero | sal en escamas | 150 g mortadela | 200 g burrata o stracciatella | 30 g pistachos picados | rúcula
+m 2m - v3 mambomix: Amasa la harina, el agua, la levadura y la sal.
+w 2h: Deja levar en un recipiente aceitado, haciendo dos pliegues a mitad.
+t 3m: Pásala a un molde cuadrado de 18 cm con aceite, hunde los dedos y pon romero y escamas de sal.
+f 25m 190: Hornea.
+w 15m: Deja templar y ábrela por la mitad.
+t 3m: Rellena con la mortadela, la burrata, los pistachos y la rúcula.
+
+## Bocadillo de jamón y tomate
+@ street carne 4p 10m 513k 17/68/22 mg gluten ~ El bocata de toda la vida, con pan con tomate
+> 2 barras de pan | 2 tomates maduros | 1 diente de ajo (opcional) | 40 g aceite de oliva virgen extra | sal | 150 g jamón serrano
+g 3m max cerrada: Tuesta el pan abierto.
+m 6s - v5: Tritura los tomates con sal.
+t 3m: Frota el pan con ajo si quieres, pon el tomate, el aceite y el jamón.
+
+## Montadito de pringá
+@ street carne 4p 15m 384k 20/31/20 mg gluten ~ La tapa sevillana hecha con las sobras del puchero
+> 300 g carne del puchero sobrante (morcillo, tocino, chorizo y morcilla) | 8 panecillos de montadito | 15 g aceite de oliva
+m 10s - v4: Desmenuza las carnes con la grasa del tocino hasta tener una pasta rústica.
+m 3m 100 v1 mariposa: Calienta la pringá.
+g 3m 200 cerrada: Tuesta los panecillos con un poco de aceite.
+t 2m: Rellénalos bien.
+
+## Bocata de tortilla
+@ street verdura 4p 50m 647k 23/89/21 mf huevo,gluten ~ El bocadillo de tortilla de patatas de las excursiones
+> 500 g patatas | 1 cebolla | 5 huevos | 100 g aceite de oliva | sal | 2 barras de pan | 1 tomate
+t 5m: Corta las patatas en láminas y la cebolla en juliana.
+m 20m 110 v1 mariposa: Confita las patatas y la cebolla con el aceite y sal; escurre.
+t 2m: Bate los huevos y mézclalos.
+f 10m 180: Cuaja en un molde de 18 cm engrasado.
+t 1m: Dale la vuelta sobre un plato.
+f 3m 180: Termina por el otro lado.
+t 3m: Rellena las barras con la tortilla y restriega tomate en el pan.
+
+## Serranito
+@ street carne 4p 25m 459k 15/46/35 fg gluten ~ El bocadillo más famoso de Sevilla
+> 4 filetes de lomo de cerdo | 4 lonchas de jamón serrano | 4 pimientos verdes italianos | 4 panes tipo mollete | 1 tomate | 20 g aceite de oliva | sal
+f 10m 200: Haz los pimientos enteros con un poco de aceite.
+g 4m max cerrada: Haz los filetes con sal.
+g 2m 200 cerrada: Tuesta el pan.
+t 3m: Monta con tomate en rodajas, lomo, jamón y pimiento.
+
+## Pepito de ternera
+@ street carne 4p 20m 518k 18/52/37 mg gluten ~ El bocadillo de filete de las tabernas madrileñas
+> 4 filetes finos de ternera | 4 panes de bocadillo | 2 dientes de ajo | 30 g aceite de oliva | sal | pimienta
+m 5s - v6: Pica el ajo con el aceite.
+g 3m max cerrada: Haz los filetes salpimentados en dos tandas.
+g 2m 200 cerrada: Tuesta el pan.
+t 2m: Pinta el pan con el aceite de ajo y rellena.
+
+## Loukoumades
+@ street postre 6p 1h40 302k 10/48/5 mf gluten,frutos_secos ~ Los buñuelos con miel de los puestos griegos
+> 250 g harina | 220 ml agua templada | 5 g levadura seca de panadería | 1 cdta azúcar | 1 pizca de sal | 15 g aceite de girasol | aceite en espray | 120 g miel | 60 ml agua para el almíbar | 1 rama de canela | 40 g nueces picadas | canela en polvo
+m 2m 37 v2: Templa el agua con el azúcar y la levadura.
+m 1m - v4: Añade la harina, la sal y el aceite y mezcla hasta tener una masa muy blanda y pegajosa.
+w 1h: Deja que doble su tamaño.
+t 10m: Con dos cucharas aceitadas, haz bolitas sobre papel.
+f 16m 190: Pulveriza aceite y hazlas en tandas.
+m 4m 100 v2: Lava la jarra y calienta la miel, el agua y la canela.
+t 2m: Baña las bolitas en el almíbar y espolvorea nueces y canela.
+
+## Porras
+@ street postre 4p 45m 355k 7/66/7 mf gluten ~ El churro gordo de las churrerías madrileñas
+> 350 ml agua | 1 pizca de sal | 300 g harina | 1/2 cdta bicarbonato | aceite en espray | azúcar
+m 5m 100 v1: Hierve el agua con la sal.
+m 30s - v4: Añade de golpe la harina con el bicarbonato y mezcla hasta tener una masa lisa.
+w 10m: Deja templar.
+t 10m: Forma porras gruesas con una churrera de boquilla ancha sobre papel.
+f 20m 200: Pulveriza bien de aceite y hazlas en tandas, girando a mitad.
+t 1m: Sirve con azúcar o para mojar en chocolate o café.

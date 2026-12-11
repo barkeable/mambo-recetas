@@ -1,0 +1,244 @@
+## Tocino de cielo
+@ clasicos postre 6p 45m 261k 9/40/5 m huevo
+> 8 yemas de huevo | 1 huevo | 200 g azúcar | 150 ml agua | 60 g caramelo líquido
+m 12m 110 v1: Haz un almíbar con el agua y el azúcar, sin vaso medidor.
+w 10m: Deja templar el almíbar.
+m 20s - v3: Añade yemas y huevo y mezcla sin batir mucho.
+t 3m: Cuela y reparte en flaneras con caramelo; tápalas.
+m 25m 120 v1 vaporera: Con 500 ml de agua en la jarra, cuece al vapor.
+w 3h: Enfría antes de desmoldar.
+
+## Crema catalana
+@ clasicos postre 6p 20m 216k 8/30/6 mo huevo,lacteos
+> 500 ml leche entera | 5 yemas de huevo | 100 g azúcar | 25 g maicena | 1 rama de canela | piel de 1 limón | azúcar para quemar
+m 10s - v4: Mezcla leche, yemas, azúcar y maicena.
+m 9m 90 v3: Añade canela y limón y cuece hasta que espese.
+w 3h: Reparte en cazuelitas aptas y enfría.
+o 3m G: Cubre con azúcar y caramelízala con el grill justo antes de servir.
+
+## Arroz con leche de coco
+@ clasicos postre 6p 55m 310k 14/40/6 m lacteos
+> 400 ml leche de coco | 500 ml leche entera | 130 g arroz redondo | 90 g azúcar | 1 rama de canela | ralladura de 1 lima
+m 8m 90 v1 mariposa: Calienta las leches con la canela.
+m 40m 90 v1 mariposa: Añade el arroz y cuece.
+m 3m 90 v1 mariposa: Añade el azúcar.
+w 1h: Enfría y sirve con ralladura de lima.
+
+## Leche frita
+@ clasicos postre 8p 40m 251k 7/40/7 mf gluten,huevo,lacteos
+> 750 ml leche entera | 100 g maicena | 3 yemas de huevo | 120 g azúcar | 1 rama de canela | piel de 1 limón | harina y huevo para rebozar | azúcar y canela
+m 10s - v4: Mezcla leche, maicena, yemas y azúcar.
+m 10m 90 v3: Añade canela y limón y cuece hasta que esté muy espesa.
+w 4h: Extiende en una fuente y enfría.
+t 10m: Corta cuadrados y pásalos por harina y huevo.
+f 8m 190: Pulveriza aceite y dora en tandas; reboza en azúcar con canela.
+
+## Torrijas
+@ clasicos postre 6p 30m 270k 6/45/9 mf gluten,lacteos,huevo
+> 1 barra de pan del día anterior | 500 ml leche | 80 g azúcar | 1 rama de canela | piel de 1 limón | 2 huevos | azúcar y canela para rebozar
+m 8m 90 v1: Infusiona la leche con azúcar, canela y limón.
+t 10m: Corta el pan en rebanadas gruesas, empápalas y pásalas por huevo.
+f 10m 190: Pulveriza aceite y dora en tandas, vuelta a mitad; reboza en azúcar y canela.
+
+## Pudin de pan
+@ clasicos postre 8p 55m 245k 5/42/8 mf gluten,lacteos,huevo
+> 250 g pan duro | 500 ml leche | 3 huevos | 120 g azúcar | 50 g pasas | 60 g caramelo líquido | 1 cdta canela
+m 20s - v5: Tritura pan, leche, huevos, azúcar y canela.
+t 3m: Añade las pasas y vierte en un molde con caramelo que quepa en la cesta.
+f 40m 160: Hornea al baño maría dentro de un recipiente con un poco de agua.
+w 3h: Enfría antes de desmoldar.
+
+## Helado de vainilla
+@ clasicos postre 6p 20m 338k 26/22/4 m huevo,lacteos
+> 400 ml nata | 200 ml leche | 4 yemas de huevo | 120 g azúcar | 1 cdta vainilla
+m 8m 80 v3: Cuece todo hasta que espese un poco.
+w 6h: Enfría y congela en cubiteras.
+m 1m - v6: Tritura los cubitos congelados hasta que quede cremoso.
+
+## Helado de chocolate
+@ clasicos postre 6p 15m 371k 27/28/4 m lacteos
+> 400 ml nata | 200 ml leche | 100 g chocolate negro | 100 g azúcar | 2 cdas cacao puro
+m 6m 80 v3: Calienta todo hasta que se funda el chocolate.
+w 6h: Enfría y congela en cubiteras.
+m 1m - v6: Tritura los cubitos hasta que quede cremoso.
+
+## Helado de fresa y yogur
+@ clasicos postre 4p 3m 161k 5/24/5 m lacteos
+> 400 g fresas congeladas | 2 yogures griegos | 60 g miel
+m 1m - v6: Tritura todo; ayuda con la espátula.
+m 20s - v4: Termina de mezclar.
+
+## Helado de turrón
+@ clasicos postre 8p 15m 326k 26/18/5 m lacteos,frutos_secos
+> 200 g turrón de Jijona | 400 ml nata | 200 ml leche | 2 cdas azúcar
+m 30s - v6: Tritura todo.
+m 5m 70 v3: Calienta para que se integre.
+w 6h: Enfría y congela en cubiteras.
+m 1m - v6: Tritura los cubitos.
+
+## Helado de café
+@ clasicos postre 6p 10m 320k 20/30/5 m lacteos
+> 300 ml nata | 200 ml leche | 100 ml café espresso | 200 g leche condensada
+m 30s - v4: Mezcla todo.
+w 6h: Congela en cubiteras.
+m 1m - v6: Tritura los cubitos.
+
+## Granizado de café
+@ clasicos bebida 4p 5m 80k 0/20/0 m -
+> 400 ml café recién hecho | 80 g azúcar | 300 g hielo
+m 30s - v3: Disuelve el azúcar en el café caliente.
+w 2h: Enfría en la nevera.
+m 40s - v7: Añade el hielo y tritura.
+
+## Granizado de limón
+@ clasicos bebida 6p 5m 104k 0/26/0 m -
+> 4 limones | 150 g azúcar | 600 g hielo
+m 10s - v9: Pulveriza azúcar con la piel de un limón.
+t 2m: Pela los limones.
+m 1m - v8: Añade limones y hielo y tritura.
+
+## Polos de fruta
+@ clasicos postre 8p 10m 56k 0/13/1 m -
+> 300 g fresas | 1 plátano | 2 naranjas (zumo) | 2 cdas miel
+m 30s - v6: Tritura todo.
+w 6h: Reparte en moldes de polo y congela.
+
+## Yogur casero
+@ clasicos postre 8p 8h 89k 4.5/7/5 m lacteos
+> 1 l leche entera | 1 yogur natural | 60 g leche en polvo
+m 10m 90 v2: Calienta la leche con la leche en polvo.
+w 40m: Deja templar hasta unos 40 °C.
+m 20s - v3: Añade el yogur y mezcla; reparte en tarros.
+m 8h 40 v0: Pon los tarros dentro de la jarra con agua templada hasta la mitad y mantén.
+w 4h: Enfría en la nevera.
+
+## Yogur griego casero
+@ clasicos postre 6p 8h 114k 6/6/9 m lacteos
+> 1 l leche entera | 1 yogur griego | 60 g leche en polvo
+m 10m 90 v2: Calienta la leche con la leche en polvo.
+w 40m: Deja templar hasta unos 40 °C.
+m 20s - v3: Añade el yogur y reparte en tarros.
+m 8h 40 v0: Mantén los tarros en la jarra con agua templada.
+w 6h: Cuela con una gasa en la nevera para que espese.
+
+## Natillas de chocolate
+@ clasicos postre 6p 15m 275k 11/36/8 m huevo,lacteos
+> 750 ml leche entera | 4 yemas de huevo | 100 g azúcar | 30 g maicena | 60 g chocolate negro
+m 20s - v4: Mezcla todo.
+m 10m 90 v3: Cuece hasta que espese.
+w 2h: Reparte y enfría.
+
+## Cuajada
+@ clasicos postre 6p 10m 110k 7/5.5/6 m lacteos
+> 1 l leche de oveja | 10 gotas de cuajo líquido | miel para servir
+m 6m 37 v2: Templa la leche.
+t 2m: Reparte en vasitos y añade el cuajo, sin mover después.
+w 3h: Deja cuajar y enfría en la nevera.
+
+## Trufas de chocolate
+@ clasicos postre 20p 15m 91k 7/6/1 m lacteos
+> 200 g chocolate negro | 100 ml nata | 30 g mantequilla | cacao puro
+m 4m 50 v2: Funde todo menos el cacao.
+w 3h: Enfría hasta que se pueda manejar.
+t 10m: Haz bolitas y rebózalas en cacao.
+
+## Bombones de coco
+@ clasicos postre 20p 30m 122k 8/11/1.5 m lacteos
+> 200 g coco rallado | 200 g leche condensada | 100 g chocolate negro
+m 30s - v3: Mezcla coco y leche condensada.
+w 30m: Enfría.
+t 10m: Haz bolitas.
+m 3m 50 v2: Lava la jarra, funde el chocolate y baña las bolitas.
+
+## Turrón de chocolate crujiente
+@ clasicos postre 16p 15m 158k 10/15/2 m lacteos
+> 200 g chocolate con leche | 100 g chocolate negro | 30 g aceite de coco | 60 g arroz inflado
+m 4m 50 v2: Funde chocolates y aceite de coco.
+m 10s - v1 mariposa: Añade el arroz inflado.
+w 3h: Vierte en un molde rectangular y enfría.
+
+## Turrón blando
+@ clasicos postre 16p 20m 209k 13/17/6 m frutos_secos,huevo
+> 300 g almendra tostada | 150 g miel | 80 g azúcar | 1 clara de huevo
+m 1m - v9: Muele la almendra hasta que suelte aceite.
+m 10m 90 v3: Añade miel, azúcar y clara y cuece.
+w 6h: Pon en un molde con papel, prensa y deja reposar.
+
+## Mazapanes
+@ clasicos postre 20p 40m 122k 6.5/13/3 mf frutos_secos,huevo
+> 250 g almendra molida | 250 g azúcar glas | 1 clara de huevo | ralladura de 1/2 limón | 1 yema para pintar
+m 30s - v4: Mezcla almendra, azúcar, clara y ralladura.
+w 1h: Envuelve y deja reposar en la nevera.
+t 15m: Haz figuritas y píntalas con yema.
+f 4m 180: Dóralas por arriba en tandas.
+
+## Polvorones
+@ clasicos postre 20p 1h 148k 8/17/2 mf gluten,frutos_secos
+> 250 g harina | 125 g manteca de cerdo | 125 g azúcar glas | 50 g almendra molida | 1 cdta canela
+m 15m 120 v1 mariposa: Tuesta la harina hasta que tenga color.
+w 20m: Deja enfriar del todo.
+m 30s - v3: Añade el resto y mezcla.
+t 15m: Estira, corta y pon sobre papel.
+f 12m 160: Hornea en tandas; enfría antes de tocarlos.
+
+## Bizcocho al vapor
+@ clasicos postre 6p 40m 236k 8/35/6 m gluten,huevo,lacteos
+> 3 huevos | 120 g azúcar | 120 g harina | 1 cdta levadura química | 50 ml leche | 30 g aceite de girasol
+m 3m 37 v4 mariposa: Bate huevos y azúcar.
+m 15s - v3: Añade leche, aceite, harina y levadura.
+t 2m: Vierte en un molde que quepa en la vaporera y tápalo.
+m 30m 120 v1 vaporera: Con 600 ml de agua en la jarra, cuece al vapor.
+
+## Flan de calabaza
+@ clasicos postre 6p 40m 189k 5/30/6 m huevo,lacteos
+> 300 g calabaza | 3 huevos | 300 ml leche | 100 g azúcar | 1 cdta canela | 60 g caramelo líquido
+m 15m 120 v1 vaporera: Cuece la calabaza al vapor con 500 ml de agua.
+m 20s - v6: Tritura calabaza, huevos, leche, azúcar y canela.
+t 3m: Reparte en flaneras con caramelo y tápalas.
+m 25m 120 v1 vaporera: Cuece al vapor.
+w 3h: Enfría.
+
+## Carrot cake con frosting
+@ clasicos postre 10p 1h10 409k 25/40/6 mf gluten,huevo,lacteos,frutos_secos
+> 250 g zanahoria | 3 huevos | 180 g azúcar moreno | 150 ml aceite de girasol | 220 g harina | 1 sobre de levadura química | 1 cdta canela | 60 g nueces | 200 g queso crema | 60 g mantequilla | 80 g azúcar glas
+m 5s - v5: Ralla la zanahoria y las nueces.
+m 1m - v4: Añade huevos, azúcar y aceite.
+m 15s - v3: Añade harina, levadura y canela.
+f 38m 155: Hornea en un molde de 18 cm.
+m 30s - v4: Lava la jarra y bate queso, mantequilla y azúcar glas.
+t 5m: Cubre el bizcocho frío con el frosting.
+
+## Bizcocho de requesón
+@ clasicos postre 8p 50m 246k 10/30/9 mf gluten,huevo,lacteos
+> 250 g requesón | 3 huevos | 150 g azúcar | 150 g harina | 1 sobre de levadura química | 50 g mantequilla derretida | ralladura de 1 limón
+m 30s - v4: Mezcla requesón, huevos, azúcar, mantequilla y ralladura.
+m 15s - v3: Añade harina y levadura.
+f 32m 160: Hornea en un molde de 18 cm.
+
+## Tortitas americanas
+@ clasicos postre 4p 25m 326k 10/48/11 mf gluten,huevo,lacteos
+> 200 g harina | 2 huevos | 250 ml leche | 30 g azúcar | 30 g mantequilla derretida | 1 sobre de levadura química | pizca de sal
+m 20s - v4: Mezcla todo.
+w 10m: Deja reposar la masa.
+f 7m 180: Pon la masa en moldes pequeños engrasados y hazlas en tandas.
+
+## Crepes
+@ clasicos postre 4p 30m 230k 9/27/9 mo gluten,huevo,lacteos
+> 125 g harina | 2 huevos | 300 ml leche | 20 g mantequilla derretida | pizca de sal
+m 20s - v5: Mezcla todo.
+w 15m: Deja reposar.
+o 8m P100: Extiende una capa fina sobre un plato con papel engrasado y cocina cada crepe 1 minuto; repite.
+
+## Buñuelos de calabaza
+@ clasicos postre 8p 1h30 188k 4/33/5 mf gluten,huevo,lacteos
+> 300 g calabaza | 250 g harina | 1 huevo | 10 g levadura fresca | 100 ml leche | 30 g azúcar | azúcar para rebozar
+m 15m 120 v1 vaporera: Cuece la calabaza al vapor con 500 ml de agua.
+m 1m 37 v4: Tritura la calabaza con leche y levadura.
+m 1m - v3 mambomix: Añade harina, huevo y azúcar.
+m 1h 50 v0: Fermenta.
+f 10m 190: Haz bolitas con las manos aceitadas y fríe en tandas; reboza en azúcar.
+
+## Batido de fresa
+@ clasicos bebida 2p 3m 173k 5/26/6 m lacteos
+> 250 g fresas | 300 ml leche fría | 2 cdas miel | 4 cubitos de hielo
+m 1m - v8: Tritura todo.

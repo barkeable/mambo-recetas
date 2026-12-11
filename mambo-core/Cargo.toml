@@ -1,0 +1,7 @@
+[package]
+name = "mambo-core"
+version = "0.1.0"
+edition = "2021"
+description = "El cerebro de Mambo Recetas: recetario, recomendador, horas y planificador de aparatos"
+
+[dependencies]

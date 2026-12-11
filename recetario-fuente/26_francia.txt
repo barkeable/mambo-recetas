@@ -1,0 +1,335 @@
+## Ratatouille
+@ francia verdura 4p 1h 178k 10/18/4 mf - ~ El guiso de verduras de verano de Niza; cada verdura se hace aparte
+> 1 berenjena | 2 calabacines | 1 pimiento rojo | 1 pimiento amarillo | 1 cebolla | 3 dientes de ajo | 4 tomates | 40 g aceite de oliva | tomillo | 1 hoja de laurel | albahaca | sal
+t 5m: Corta la berenjena y los calabacines en dados de 2 cm.
+f 18m 200: Ásalos con la mitad del aceite y sal, removiendo a mitad.
+t 3m: Corta la cebolla y los pimientos en trozos.
+m 8m 120 v1 mariposa: Sofríe la cebolla, los pimientos y el ajo con el resto del aceite.
+m 15m 100 v1 mariposa: Añade los tomates troceados, el tomillo y el laurel.
+m 5m 90 v1 mariposa: Añade la berenjena y el calabacín asados y la albahaca.
+
+## Quiche lorraine
+@ francia masa 6p 1h20 479k 39/20/12 mf gluten,lacteos,huevo ~ La tarta salada de Lorena: bacon, huevo y nata, sin queso
+> 1 lámina de masa quebrada | 200 g bacon en tiras | 3 huevos | 200 ml nata | 100 ml leche | nuez moscada | sal | pimienta
+t 5m: Forra un molde de 18 cm con la masa y pínchala.
+f 10m 170: Hornea la base sola con garbanzos secos encima como peso.
+f 6m 190: Dora el bacon en un molde.
+m 20s - v4: Mezcla los huevos, la nata, la leche, la nuez moscada, sal y pimienta.
+t 2m: Quita el peso, pon el bacon en la base y vierte la mezcla.
+f 30m 160: Hornea hasta que cuaje y se dore.
+w 10m: Deja templar antes de cortar.
+
+## Sopa de cebolla gratinada
+@ francia sopa 4p 1h20 425k 21/43/16 mgo gluten,lacteos,sulfitos ~ La sopa de los bistrós de madrugada de París
+> 800 g cebollas | 40 g mantequilla | 1 cdta azúcar | 20 g harina | 150 ml vino blanco | 1 l caldo de carne | tomillo | 1 hoja de laurel | sal | pimienta | 8 rebanadas de baguette | 150 g queso comté o gruyère rallado
+t 5m: Corta las cebollas en juliana fina.
+m 40m 110 v1 mariposa: Cocina la cebolla con la mantequilla y el azúcar, sin cubilete, hasta que esté muy dorada.
+m 2m 110 v1 mariposa: Añade la harina.
+m 2m 110 v1 mariposa: Añade el vino.
+m 20m 100 v1 mariposa: Añade el caldo, el tomillo, el laurel, sal y pimienta.
+g 3m max cerrada: Tuesta el pan.
+t 2m: Reparte la sopa en cuencos aptos para micro y pon el pan y el queso.
+o 6m G: Gratina de dos en dos hasta que el queso burbujee.
+
+## Bœuf bourguignon
+@ francia carne 4p 15h 631k 39/16/54 mf gluten,sulfitos ~ El clásico de Borgoña, con la carne marinada en vino toda la noche
+> 900 g carrillada o morcillo de ternera en trozos grandes | 500 ml vino tinto | 1 cebolla | 2 zanahorias | 2 dientes de ajo | tomillo, laurel y perejil atados | 30 g harina | 30 g aceite de girasol | 150 g panceta ahumada | 1 cda tomate concentrado | 250 g champiñones | sal | pimienta
+t 5m: Cubre la carne con el vino, la cebolla y las zanahorias en trozos, el ajo y las hierbas.
+w 12h: Deja marinar en la nevera.
+t 3m: Escurre la carne y sécala; guarda el vino y las verduras.
+f 12m 200: Dora la carne enharinada con el aceite, en tandas.
+m 6m 120 v1: Sofríe la panceta con las verduras de la marinada.
+m 2h 100 v1 mariposa: Añade la carne, el vino de la marinada, el tomate, las hierbas, sal y pimienta y cuece.
+m 10m 100 v1 mariposa: Añade los champiñones laminados.
+* Está aún mejor al día siguiente.
+
+## Croque-monsieur
+@ francia carne 4p 25m 434k 22/35/24 mf gluten,lacteos,mostaza,sulfitos ~ El sándwich gratinado de los cafés de París
+> 8 rebanadas de pan de molde | 4 lonchas de jamón cocido | 150 g queso gruyère rallado | 20 g mantequilla | 20 g harina | 250 ml leche | nuez moscada | sal | 1 cdta mostaza de Dijon
+m 6m 90 v4: Haz una bechamel espesa con la mantequilla, la harina, la leche, la nuez moscada y sal.
+t 5m: Unta 4 rebanadas con mostaza y un poco de bechamel, pon el jamón y la mitad del queso, tapa y cubre con el resto de bechamel y queso.
+f 16m 190: Hornéalos en dos tandas de 8 minutos hasta que gratinen.
+
+## Crème brûlée
+@ francia postre 4p 4h30 513k 41/31/5 mfo lacteos,huevo ~ La crema de vainilla con costra de caramelo
+> 400 ml nata | 1 vaina de vainilla (o 1 cdta de extracto) | 5 yemas | 70 g azúcar | 40 g azúcar moreno para caramelizar
+m 5m 70 v2: Calienta la nata con la vainilla abierta.
+w 10m: Deja infusionar y retira la vaina.
+m 20s - v3: Añade las yemas y el azúcar y mezcla sin hacer espuma.
+t 2m: Reparte en 4 cazuelitas bajas.
+f 35m 120: Hornea a temperatura baja hasta que cuajen con un ligero temblor.
+w 3h30: Enfría en la nevera.
+t 1m: Espolvorea el azúcar moreno.
+o 3m G: Gratina hasta caramelizar (o usa un soplete).
+
+## Gratin dauphinois
+@ francia verdura 6p 1h20 386k 26/32/6 mo lacteos ~ Las patatas con nata del Delfinado, sin queso
+> 1 kg patatas | 400 ml nata | 200 ml leche | 2 dientes de ajo | nuez moscada | sal | pimienta | 15 g mantequilla
+t 8m: Pela y corta las patatas en láminas muy finas, sin lavarlas.
+m 15m 95 v1 mariposa: Cuece las patatas con la nata, la leche, el ajo machacado, la nuez moscada, sal y pimienta hasta que empiecen a estar tiernas.
+t 3m: Pásalas a una fuente untada con mantequilla y alísalas.
+o 25m C-2: Hornea con la función combinada hasta que dore.
+w 10m: Deja reposar antes de servir.
+
+## Mousse au chocolat
+@ francia postre 6p 4h20 301k 21/20/8 m lacteos,huevo ~ La mousse de chocolate de las abuelas francesas
+> 200 g chocolate negro | 30 g mantequilla | 6 huevos | 30 g azúcar | 1 pizca de sal
+m 4m 50 v2: Funde el chocolate con la mantequilla y deja templar.
+m 20s - v3: Añade las yemas; pásalo a un bol.
+m 5m - v4 mariposa: Lava y seca muy bien la jarra y monta las claras con la sal, añadiendo el azúcar al final.
+t 4m: Incorpora un tercio de las claras con energía y el resto con movimientos envolventes.
+w 4h: Enfría en la nevera.
+* Lleva huevo crudo: usa huevos muy frescos.
+
+## Coq au vin
+@ francia carne 4p 1h50 585k 41/16/38 mf gluten,lacteos,sulfitos ~ El gallo al vino tinto de la cocina de Borgoña
+> 8 contramuslos de pollo | 30 g harina | 150 g panceta | 1 zanahoria | 2 dientes de ajo | 15 g aceite de girasol | 400 ml vino tinto | 100 ml caldo de pollo | 1 cda tomate concentrado | tomillo | 1 hoja de laurel | 12 cebollitas | 200 g champiñones | 20 g mantequilla | perejil
+f 12m 200: Dora el pollo enharinado en tandas.
+m 5s - v5: Pica la zanahoria y el ajo.
+m 6m 120 v1: Sofríe con la panceta en tiras y el aceite.
+m 1h 100 v1 mariposa: Añade el pollo, el vino, el caldo, el tomate, el tomillo y el laurel.
+f 10m 190: Dora las cebollitas peladas y los champiñones con la mantequilla en un molde.
+m 10m 100 v1 mariposa: Añádelos al guiso.
+t 1m: Sirve con perejil.
+
+## Blanquette de veau
+@ francia carne 4p 2h 524k 32/15/44 m gluten,lacteos,huevo ~ El guiso blanco de ternera de las casas francesas
+> 800 g ternera (falda o paletilla) en trozos | 1 cebolla | 2 clavos | 2 zanahorias | 1 puerro | tomillo, laurel y perejil atados | 700 ml agua | 200 g champiñones | 30 g mantequilla | 30 g harina | 150 ml nata | 1 yema | 1/2 limón | sal
+m 1h30 100 v1 mariposa: Cuece la carne con el agua, la cebolla pinchada con los clavos, las zanahorias, el puerro, las hierbas y sal; quita la espuma al principio.
+t 3m: Cuela el caldo y guarda 500 ml; reserva la carne y las zanahorias.
+m 3m 100 v2: Funde la mantequilla con la harina.
+m 6m 90 v4: Añade el caldo reservado y cuece hasta que espese.
+m 5m 90 v1 mariposa: Añade la carne, las zanahorias y los champiñones laminados.
+m 2m 80 v1 mariposa: Añade la nata mezclada con la yema y el zumo de limón, sin que hierva.
+* Se sirve con arroz blanco.
+
+## Pot-au-feu
+@ francia carne 6p 3h20 346k 14/22/33 m apio,mostaza,sulfitos ~ El cocido francés: primero el caldo, luego la carne
+> 900 g carne para cocer (morcillo, costilla y rabo) | 1 hueso de caña | 1 cebolla | 2 clavos | tomillo, laurel y perejil atados | 1 l agua | sal gorda | 4 zanahorias | 2 nabos | 2 puerros | 1 rama de apio | 4 patatas | mostaza | pepinillos
+m 2h30 100 v1: Cuece la carne y el hueso con el agua, la cebolla con los clavos, las hierbas y sal gorda; quita la espuma al principio y rellena agua si baja.
+m 40m 120 v1 vaporera: Pon en la vaporera las zanahorias, los nabos, los puerros, el apio y las patatas en trozos grandes y cuécelos sobre el caldo.
+t 5m: Sirve primero el caldo y luego la carne con las verduras, sal gorda, mostaza y pepinillos.
+
+## Navarin de cordero
+@ francia carne 4p 2h10 534k 26/34/41 mf gluten ~ El guiso de cordero con verduras de primavera
+> 800 g paletilla de cordero en trozos | 1 cebolla | 2 dientes de ajo | 15 g aceite de oliva | 20 g harina | 1 cda tomate concentrado | 500 ml caldo | tomillo, laurel y perejil atados | 8 zanahorias pequeñas | 8 nabos pequeños | 8 patatas nuevas pequeñas | 150 g guisantes | sal
+f 10m 200: Dora el cordero en tandas.
+m 5s - v5: Pica la cebolla y el ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 45m 100 v1 mariposa: Añade el cordero, la harina, el tomate, el caldo, las hierbas y sal.
+m 30m 120 v1 vaporera: Sigue la cocción con las zanahorias, los nabos y las patatas en la vaporera encima.
+m 5m 100 v1 mariposa: Añade las verduras y los guisantes al guiso.
+
+## Cassoulet
+@ francia legumbre 6p 1h50 718k 50/28/39 mfo gluten ~ El guiso de alubias, pato y salchicha de Castelnaudary y Toulouse
+> 600 g alubias blancas cocidas | 4 muslos de pato confitado | 4 salchichas de Toulouse (o frescas de cerdo) | 200 g panceta | 1 cebolla | 3 dientes de ajo | 1 zanahoria | 1 cda tomate concentrado | tomillo, laurel y perejil atados | 500 ml caldo | 40 g pan rallado | sal
+m 5s - v5: Pica la cebolla, el ajo y la zanahoria.
+m 6m 120 v1: Sofríe con la panceta en dados.
+m 30m 100 v1 mariposa: Añade las alubias, el tomate, las hierbas, el caldo y sal.
+f 12m 200: Dora las salchichas y los muslos de pato.
+t 5m: En una fuente apta, alterna las alubias con el pato y las salchichas en trozos; cubre con pan rallado.
+o 40m C-2: Hornea; a mitad, rompe la costra y riega con un poco de caldo.
+
+## Hachis parmentier
+@ francia carne 4p 1h20 644k 36/47/33 mo lacteos ~ El pastel de carne y puré de los comedores franceses
+> 1 kg patatas | 600 ml agua | 150 ml leche | 40 g mantequilla | nuez moscada | 500 g carne picada de ternera | 1 cebolla | 2 dientes de ajo | perejil | 1 cda tomate concentrado | 15 g aceite de oliva | 50 g queso rallado | sal
+m 30m 120 v1 vaporera: Pon el agua y cuece las patatas en dados en la vaporera.
+m 30s - v3: Vacía el agua y aplasta las patatas con la leche caliente, la mantequilla, la nuez moscada y sal; reserva.
+m 5s - v5: Lava la jarra y pica la cebolla, el ajo y el perejil.
+m 5m 120 v1: Sofríe con el aceite.
+m 10m 110 v1 mariposa: Añade la carne y el tomate.
+t 5m: Pon la carne en una fuente apta, cubre con el puré y el queso.
+o 15m C-2: Gratina hasta que dore.
+
+## Poulet basquaise
+@ francia carne 4p 1h10 506k 30/15/44 mf sulfitos ~ El pollo con pimientos del País Vasco francés
+> 8 contramuslos de pollo | 2 pimientos rojos | 2 pimientos verdes | 1 cebolla | 3 dientes de ajo | 400 g tomates | 100 ml vino blanco | 1 cdta piment d'Espelette (o pimentón picante) | 30 g aceite de oliva | tomillo | 1 hoja de laurel | 60 g jamón curado en tiras | sal | pimienta
+f 12m 200: Dora el pollo salpimentado en tandas.
+t 4m: Corta los pimientos y la cebolla en tiras.
+m 10m 120 v1 mariposa: Sofríe la cebolla, los pimientos, el ajo y el jamón con el aceite.
+m 2m 120 v1 mariposa: Añade el vino.
+m 30m 100 v1 mariposa: Añade el tomate troceado, el piment, las hierbas, el pollo y sal.
+
+## Poulet à la crème
+@ francia carne 4p 50m 554k 42/5/39 mf lacteos,sulfitos ~ El pollo con nata y estragón de la región de Bresse
+> 8 contramuslos de pollo | 1 chalota | 250 g champiñones | 20 g mantequilla | 100 ml vino blanco | 200 ml nata | estragón | sal
+f 12m 200: Dora el pollo con sal.
+m 5s - v5: Pica la chalota.
+m 4m 110 v1: Sofríela con la mantequilla.
+m 5m 110 v1 mariposa: Añade los champiñones laminados.
+m 2m 110 v1 mariposa: Añade el vino.
+m 15m 95 v1 mariposa: Añade el pollo, la nata, el estragón y sal y cuece.
+
+## Pollo a la normanda
+@ francia carne 4p 1h 567k 39/17/37 mf lacteos,sulfitos ~ Con sidra, manzana y nata, como en Normandía
+> 8 contramuslos de pollo | 2 manzanas | 1 cebolla | 30 g mantequilla | 1 cda calvados (opcional) | 300 ml sidra seca | 150 ml nata | tomillo | sal
+f 12m 200: Dora el pollo con sal.
+f 10m 190: Dora las manzanas en gajos con la mitad de la mantequilla en un molde.
+m 5s - v5: Pica la cebolla.
+m 5m 110 v1: Sofríela con el resto de la mantequilla.
+m 2m 110 v1: Añade el calvados.
+m 25m 100 v1 mariposa: Añade el pollo, la sidra, el tomillo y sal.
+m 5m 90 v1 mariposa: Añade la nata y las manzanas.
+
+## Lapin à la moutarde
+@ francia carne 4p 1h15 583k 43/4/45 mf mostaza,lacteos,sulfitos ~ El conejo a la mostaza de los domingos franceses
+> 1 conejo troceado (1,2 kg) | 3 cdas mostaza de Dijon | 1 chalota | 150 g panceta en tiras | 20 g mantequilla | 150 ml vino blanco | 100 ml agua | 150 ml nata | tomillo | sal
+t 3m: Unta el conejo con 2 cucharadas de mostaza y sal.
+f 14m 200: Dóralo en tandas.
+m 5s - v5: Pica la chalota.
+m 5m 120 v1: Sofríela con la mantequilla y la panceta.
+m 2m 120 v1: Añade el vino.
+m 35m 100 v1 mariposa: Añade el conejo, el tomillo y el agua.
+m 5m 90 v1 mariposa: Añade la nata con el resto de la mostaza.
+
+## Daube provenzal
+@ francia carne 6p 15h 418k 26/7/39 m sulfitos ~ El estofado de ternera al vino con naranja de Provenza
+> 1 kg morcillo de ternera en trozos grandes | 500 ml vino tinto | 1 cebolla | 2 zanahorias | 3 dientes de ajo | 1 tira de piel de naranja | tomillo, laurel y romero | 2 clavos | 150 g panceta | 20 g aceite de oliva | 1 cda tomate concentrado | 100 g aceitunas negras | sal
+t 5m: Cubre la carne con el vino, la cebolla y la zanahoria en trozos, el ajo, la piel de naranja, las hierbas y los clavos.
+w 12h: Marina en la nevera.
+m 6m 120 v1: Sofríe la panceta en dados con el aceite.
+m 2h30 100 v1 mariposa: Añade la carne con toda su marinada, el tomate y sal y cuece.
+m 10m 100 v1 mariposa: Añade las aceitunas.
+* En Provenza se acompaña con pasta o polenta.
+
+## Carbonade flamande
+@ francia carne 4p 2h45 464k 20/28/43 mf gluten,mostaza,sulfitos,lacteos ~ El estofado de ternera a la cerveza del norte de Francia y Bélgica
+> 800 g aguja de ternera en trozos | 20 g harina | 3 cebollas | 30 g mantequilla | 330 ml cerveza oscura | 1 cda azúcar moreno | 1 cda vinagre | tomillo | 1 hoja de laurel | 1 rebanada de pan | 1 cda mostaza | sal
+f 12m 200: Dora la carne enharinada en tandas.
+t 4m: Corta las cebollas en juliana.
+m 15m 110 v1 mariposa: Cocina la cebolla con la mantequilla hasta que se dore.
+m 2h 100 v1 mariposa: Añade la carne, la cerveza, el azúcar, el vinagre, las hierbas, sal y el pan untado con mostaza; el pan se deshace y espesa la salsa.
+
+## Steak frites
+@ francia carne 4p 45m 675k 35/43/47 mfg lacteos ~ El filete con patatas de las brasseries
+> 4 filetes de entrecot o vacío (200 g cada uno) | 1 kg patatas | aceite en espray | sal en escamas | pimienta | 50 g mantequilla blanda | perejil | 1 chalota pequeña
+t 5m: Corta las patatas en bastones, lávalas y sécalas.
+f 15m 160: Primera cocción a temperatura baja con aceite en espray.
+m 10s - v5: Pica el perejil y la chalota y mézclalos con la mantequilla blanda.
+f 12m 200 patatas: Segunda cocción hasta que crujan.
+g 6m max cerrada: Haz los filetes de dos en dos al punto que te guste (unos 3 minutos para poco hecho).
+w 3m: Deja reposar la carne.
+t 1m: Sirve con la mantequilla de hierbas encima y escamas de sal.
+
+## Steak au poivre
+@ francia carne 4p 25m 443k 31/3/38 mg lacteos,sulfitos ~ El solomillo a la pimienta con salsa de coñac
+> 4 filetes de solomillo (180 g cada uno) | 2 cdas pimienta negra en grano machacada | sal | 20 g mantequilla | 1 chalota | 40 ml coñac | 100 ml caldo de carne | 150 ml nata
+t 3m: Aprieta la pimienta machacada sobre los filetes y sala.
+g 6m max cerrada: Haz los filetes de dos en dos al punto que quieras; reserva.
+m 5s - v5: Pica la chalota.
+m 3m 110 v1: Sofríela con la mantequilla.
+m 2m 110 v1: Añade el coñac y deja que se evapore sin cubilete.
+m 5m 100 v2: Añade el caldo y la nata y reduce hasta que espese.
+t 1m: Sirve la salsa sobre la carne.
+
+## Tartare de ternera
+@ francia carne 4p 20m 274k 14/3/34 m huevo,mostaza,pescado,sulfitos ~ El steak tartare de los bistrós
+> 600 g solomillo o tapa de ternera muy fresca | 1 chalota | 2 cdas alcaparras | 4 pepinillos | perejil | 2 yemas | 1 cda mostaza de Dijon | 1 cda kétchup | unas gotas de salsa Worcestershire | unas gotas de tabasco | 20 g aceite de oliva | sal | pimienta
+t 10m: Pica la carne a cuchillo en dados muy pequeños y guárdala en frío.
+m 5s - v5: Pica la chalota, las alcaparras, los pepinillos y el perejil.
+m 10s - v3: Añade las yemas, la mostaza, el kétchup, la Worcestershire, el tabasco, el aceite, sal y pimienta y mezcla.
+t 2m: Mézclalo con la carne justo al servir y forma 4 porciones con un aro.
+* Usa carne muy fresca de una carnicería de confianza y cómela al momento.
+
+## Confit de pato
+@ francia carne 4p 27h 545k 45/0/35 mf - ~ Los muslos de pato confitados en su grasa del suroeste de Francia
+> 4 muslos de pato | 30 g sal gorda | 4 dientes de ajo | tomillo | 1 hoja de laurel | 1 cdta pimienta | 600 g grasa de pato
+t 3m: Frota los muslos con la sal, el ajo machacado, el tomillo, el laurel y la pimienta.
+w 24h: Déjalos tapados en la nevera.
+t 3m: Lávalos y sécalos muy bien.
+m 2h30 95 v0 cestillo: Pon la grasa de pato y los muslos en el cestillo y confítalos hasta que la carne esté muy tierna.
+f 12m 200: Antes de servir, dóralos con la piel hacia arriba hasta que crujan.
+* Guardados cubiertos de su grasa en la nevera aguantan varias semanas.
+
+## Magret de pato a la naranja
+@ francia carne 4p 35m 468k 28/16/38 mg sulfitos ~ El pato con salsa agridulce de naranja, clásico francés
+> 2 magrets de pato (800 g) | 2 naranjas | 30 g azúcar | 2 cdas vinagre de vino | 150 ml caldo de pollo | 1 cdta maicena | 20 ml licor de naranja (opcional) | sal | pimienta
+t 3m: Haz cortes en rombo en la piel y salpimienta.
+g 10m 200 cerrada: Haz los magrets hasta que la piel esté dorada; quedarán rosados por dentro.
+w 5m: Deja reposar tapados.
+m 6m 120 v1: Cuece el azúcar con el vinagre, sin cubilete, hasta que tome color.
+m 6m 100 v2: Añade el zumo de las naranjas, la ralladura, el caldo, el licor y la maicena disuelta y cuece hasta que espese.
+t 2m: Corta los magrets en lonchas y sirve con la salsa y gajos de naranja.
+
+## Choucroute garnie
+@ francia carne 4p 1h45 810k 62/34/29 m sulfitos,mostaza ~ La col fermentada con carnes de Alsacia
+> 600 g chucrut cruda lavada y escurrida | 1 cebolla | 30 g grasa de pato o manteca | 150 ml vino blanco de Alsacia | 150 ml caldo | 10 bayas de enebro | 1 hoja de laurel | 4 clavos | 300 g panceta ahumada | 4 salchichas de Estrasburgo | 1 salchicha ahumada grande (300 g) | 4 patatas | mostaza
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríela con la grasa.
+m 1h 100 v1 mariposa: Añade la chucrut, el vino, el caldo, el enebro, el laurel, los clavos y la panceta en trozos grandes.
+m 30m 120 v1 vaporera: Pon en la vaporera las patatas peladas y las salchichas, sobre la chucrut, y sigue cociendo.
+t 3m: Sirve la chucrut con las carnes, las patatas y mostaza.
+
+## Andouillette a la mostaza
+@ francia carne 4p 45m 738k 50/37/35 mfg mostaza,lacteos,sulfitos ~ La salchicha de tripas de Troyes y Lyon, para valientes
+> 4 andouillettes | 800 g patatas | aceite en espray | 2 chalotas | 20 g mantequilla | 150 ml vino blanco | 150 ml nata | 2 cdas mostaza de Dijon | 1 cda mostaza a la antigua | perejil | sal
+t 5m: Corta las patatas en bastones.
+f 22m 200 patatas: Fríelas con aceite en espray.
+g 12m 200 cerrada: Haz las andouillettes con unos cortes, girando a mitad.
+m 5s - v5: Pica las chalotas.
+m 3m 110 v1: Sofríelas con la mantequilla.
+m 3m 110 v1: Añade el vino y deja que reduzca.
+m 4m 90 v2: Añade la nata y las mostazas.
+t 1m: Sirve con la salsa, perejil y las patatas.
+
+## Saucisse de Toulouse con lentejas
+@ francia legumbre 4p 50m 607k 35/41/32 mg mostaza,sulfitos ~ Salchicha de cerdo con lentejas verdes, plato de diario del suroeste
+> 4 salchichas de Toulouse (o frescas de cerdo, 500 g) | 250 g lentejas verdes | 1 cebolla | 1 zanahoria | 1 diente de ajo | 15 g aceite de oliva | 1 hoja de laurel | tomillo | 700 ml agua | 1 cda mostaza | perejil | sal
+m 5s - v5: Pica la cebolla, la zanahoria y el ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 30m 100 v1 mariposa: Añade las lentejas lavadas, el agua, el laurel, el tomillo y sal.
+g 12m 200 cerrada: Haz las salchichas.
+t 2m: Mezcla la mostaza con las lentejas y sírvelas con las salchichas y perejil.
+
+## Petit salé aux lentilles
+@ francia legumbre 4p 3h30 644k 36/42/38 m - ~ El cerdo en salazón con lentejas de Auvernia
+> 600 g petit salé (panceta y paleta de cerdo en salazón) | 250 g lentejas verdes | 1 cebolla | 2 clavos | 2 zanahorias | tomillo, laurel y perejil atados | 800 ml agua | pimienta
+w 2h: Desala la carne en agua fría, cambiándola una vez.
+m 50m 100 v1 mariposa: Cuece la carne con el agua, la cebolla pinchada con los clavos, las hierbas y pimienta.
+m 30m 100 v1 mariposa: Añade las lentejas lavadas y las zanahorias en rodajas.
+t 2m: Corta la carne en trozos y sírvela sobre las lentejas.
+
+## Œufs en meurette
+@ francia carne 4p 50m 427k 27/27/19 mfg huevo,gluten,lacteos,sulfitos ~ Los huevos en salsa de vino tinto de Borgoña
+> 8 huevos | 500 ml vino tinto | 300 ml caldo de carne | 1 chalota | 1 diente de ajo | tomillo, laurel y perejil atados | 100 g panceta en tiras | 100 g champiñones | 30 g mantequilla | 15 g harina | 4 rebanadas de pan
+m 5s - v5: Pica la chalota y el ajo.
+m 20m 100 v1: Añade el vino, el caldo y las hierbas y reduce sin cubilete hasta la mitad.
+m 8m 120 v1 vaporera: Pon los huevos en saquitos de film aceitado en la vaporera y cuécelos sobre la salsa.
+f 8m 190: Dora la panceta y los champiñones en un molde.
+m 4m 95 v3: Retira las hierbas, añade la mantequilla amasada con la harina y espesa la salsa.
+g 3m max cerrada: Tuesta el pan.
+t 2m: Pon los huevos sobre el pan y cubre con la salsa, la panceta y los champiñones.
+
+## Œufs cocotte
+@ francia verdura 4p 20m 303k 19/21/12 mg huevo,lacteos,gluten ~ Los huevos con nata en cazuelita de los desayunos franceses
+> 4 huevos | 100 ml nata | 40 g jamón cocido picado | 20 g mantequilla | cebollino | sal | pimienta | 500 ml agua | 4 rebanadas de pan
+t 3m: Unta 4 cazuelitas con mantequilla y pon jamón, una cucharada de nata, un huevo, otra cucharada de nata, sal y pimienta.
+m 13m 120 v1 vaporera: Pon el agua y cuécelas al vapor tapadas con papel, hasta que la clara cuaje y la yema siga líquida.
+g 3m max cerrada: Tuesta el pan en tiras.
+t 1m: Sirve con cebollino y el pan para mojar.
+
+## Œuf mayonnaise
+@ francia verdura 4p 25m 458k 46/1/10 m huevo,mostaza,sulfitos ~ El entrante más clásico de los bistrós parisinos
+> 6 huevos | 600 ml agua | 1 yema | 1 cdta mostaza de Dijon | 150 ml aceite de girasol | 1 cdta vinagre | sal | lechuga | cebollino | pimentón
+m 12m 120 v1 vaporera: Pon el agua y cuece los 6 huevos al vapor; enfríalos y pélalos.
+m 1m - v4: Vacía y seca la jarra; pon la yema, la mostaza, el vinagre y sal y añade el aceite en hilo por la boca hasta tener una mayonesa espesa.
+t 3m: Corta los huevos por la mitad, ponlos boca abajo sobre lechuga y cúbrelos con mucha mayonesa, cebollino y pimentón.
+
+## Omelette aux fines herbes
+@ francia verdura 2p 15m 283k 23/1/18 mf huevo,lacteos ~ La tortilla francesa de hierbas, jugosa por dentro
+> 6 huevos | 20 g mantequilla | perejil | cebollino | perifollo | estragón | sal | pimienta
+m 5s - v6: Pica las hierbas.
+m 10s - v3: Añade los huevos, sal y pimienta y bate sin hacer espuma.
+f 2m 190: Funde la mantequilla en un molde de 18 cm.
+f 10m 180: Hazlas en dos tandas: vierte la mitad de los huevos y hornea hasta que cuaje por fuera y siga jugosa por dentro; dóblala en tres.
+
+## Soufflé de queso
+@ francia verdura 4p 50m 341k 25/11/18 mf gluten,lacteos,huevo ~ El clásico que sube y hay que servir al instante
+> 40 g mantequilla | 40 g harina | 300 ml leche | 4 huevos | 100 g queso comté o gruyère rallado | 20 g parmesano para los moldes | nuez moscada | sal | pimienta
+m 6m 90 v4: Haz una bechamel espesa con la mantequilla, la harina, la leche, la nuez moscada, sal y pimienta.
+m 20s - v3: Añade las yemas y el queso; pásala a un bol.
+m 5m - v4 mariposa: Lava y seca muy bien la jarra y monta las claras a punto de nieve con una pizca de sal.
+t 3m: Mezcla con movimientos envolventes.
+t 2m: Vierte en 4 moldes individuales untados de mantequilla y parmesano, casi hasta arriba.
+f 14m 180: Hornea sin abrir hasta que suban y se doren.
+t 1m: Sirve al momento: baja enseguida.

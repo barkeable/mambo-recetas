@@ -1,0 +1,266 @@
+## Ensaladilla rusa
+@ clasicos verdura 6p 40m 386k 26/24/14 m huevo,pescado
+> 800 g patatas | 2 zanahorias | 100 g guisantes | 2 huevos | 2 latas de atún | 50 g aceitunas | 200 g mayonesa (receta) | 700 ml agua | sal
+m 25m 120 v1 vaporera: Cuece patatas y zanahorias en dados y los huevos en la vaporera; los guisantes en el cestillo.
+w 30m: Deja enfriar todo.
+t 8m: Mezcla con atún, huevo picado, aceitunas y mayonesa.
+w 1h: Enfría en la nevera.
+
+## Ensalada de quinoa
+@ clasicos verdura 4p 25m 294k 14/32/10 m lacteos
+> 200 g quinoa | 1 pepino | 200 g tomates cherry | 1/2 cebolla morada | 100 g queso feta | 30 g aceite de oliva | 1 limón | menta | 1 l agua | sal
+m 8m 100 v1: Hierve el agua con sal.
+m 14m 100 v4 cestillo: Cuece la quinoa lavada en el cestillo; escurre y enfría.
+t 8m: Mezcla con la verdura picada, feta, aceite, limón y menta.
+
+## Lentejas estofadas
+@ clasicos legumbre 4p 50m 458k 18/48/26 m -
+> 300 g lentejas pardinas | 1 zanahoria | 1 cebolla | 1 pimiento verde | 1 patata | 100 g chorizo | 2 dientes de ajo | 30 g aceite de oliva | 1 cdta pimentón | 1 hoja de laurel | 1,2 l agua | sal
+m 5s - v5: Pica cebolla, pimiento, ajo y zanahoria.
+m 6m 120 v1: Sofríe con el aceite y el pimentón.
+m 40m 100 v1 mambomix: Añade lentejas, patata chascada, chorizo, laurel, agua y sal y cuece.
+
+## Garbanzos con espinacas
+@ clasicos legumbre 4p 25m 361k 13/44/17 m gluten,sulfitos
+> 600 g garbanzos cocidos | 300 g espinacas | 3 dientes de ajo | 1 rebanada de pan | 1 cdta comino | 1 cdta pimentón | 30 g aceite de oliva | 1 cda vinagre de jerez | 200 ml caldo de verduras | sal
+m 5m 110 v1: Fríe ajos y pan con el aceite.
+m 15s - v7: Añade comino, pimentón y vinagre y haz la picada.
+m 6m 100 v1 mambomix: Añade espinacas y caldo.
+m 8m 100 v1 mambomix: Añade los garbanzos y la sal.
+
+## Alubias blancas con verduras
+@ clasicos legumbre 4p 35m 288k 8/40/14 m -
+> 600 g alubias blancas cocidas | 1 cebolla | 1 pimiento rojo | 1 zanahoria | 1 calabacín | 2 tomates | 30 g aceite de oliva | 500 ml caldo de verduras | sal
+m 5s - v4: Trocea las verduras.
+m 8m 120 v1: Sofríe con el aceite.
+m 15m 100 v1 mambomix: Añade el caldo y cuece.
+m 8m 100 v1 mambomix: Añade las alubias y la sal.
+
+## Potaje de garbanzos
+@ clasicos legumbre 4p 40m 341k 9/50/15 m -
+> 600 g garbanzos cocidos | 300 g calabaza | 1 patata | 1 cebolla | 2 dientes de ajo | 30 g aceite de oliva | 1 cdta pimentón | 600 ml caldo de verduras | 100 g acelgas | sal
+m 5s - v5: Pica cebolla y ajo.
+m 6m 120 v1: Sofríe con el aceite y el pimentón.
+m 20m 100 v1 mambomix: Añade calabaza, patata, acelgas y caldo.
+m 10m 100 v1 mambomix: Añade los garbanzos y la sal.
+
+## Lentejas con verduras
+@ clasicos legumbre 4p 45m 352k 8/48/22 m -
+> 300 g lentejas pardinas | 1 puerro | 1 zanahoria | 1 calabacín | 1 pimiento rojo | 1 tomate | 30 g aceite de oliva | 1 cdta comino | 1,1 l caldo de verduras | sal
+m 5s - v4: Trocea las verduras.
+m 8m 120 v1: Sofríe con el aceite y el comino.
+m 35m 100 v1 mambomix: Añade lentejas, caldo y sal y cuece.
+
+## Garbanzos con calabaza
+@ clasicos legumbre 4p 30m 321k 9/46/14 m -
+> 600 g garbanzos cocidos | 400 g calabaza | 1 cebolla | 30 g aceite de oliva | 1 cdta comino | 1 cdta cúrcuma | 400 ml caldo de verduras | cilantro | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite y las especias.
+m 15m 100 v1 mambomix: Añade calabaza en dados y caldo.
+m 8m 100 v1 mambomix: Añade los garbanzos y la sal; termina con cilantro.
+
+## Alubias rojas con arroz
+@ clasicos legumbre 4p 40m 432k 8/72/18 m -
+> 500 g alubias rojas cocidas | 200 g arroz | 1 cebolla | 1 pimiento verde | 2 dientes de ajo | 30 g aceite de oliva | 1 cdta comino | 1 cdta pimentón | 400 ml caldo | 1 l agua | sal
+m 8m 100 v1: Hierve el agua con sal.
+m 15m 100 v4 cestillo: Cuece el arroz y escúrrelo; vacía la jarra.
+m 5s - v5: Pica cebolla, pimiento y ajo.
+m 6m 120 v1: Sofríe con el aceite y las especias.
+m 10m 100 v1 mambomix: Añade alubias y caldo y cuece; sirve con el arroz.
+
+## Crema de alubias
+@ clasicos legumbre 4p 25m 231k 7/30/12 m -
+> 500 g alubias blancas cocidas | 1 puerro | 1 zanahoria | 30 g aceite de oliva | 600 ml caldo de verduras | 1 rama de romero | sal
+m 5m 120 v1: Rehoga puerro y zanahoria con el aceite.
+m 15m 100 v1: Añade alubias, caldo, romero y sal.
+m 1m - v8: Quita el romero y tritura.
+
+## Dal de lentejas rojas
+@ clasicos legumbre 4p 35m 341k 13/40/16 m -
+> 250 g lentejas rojas | 1 cebolla | 2 dientes de ajo | 1 trozo de jengibre | 400 g tomate triturado | 200 ml leche de coco | 1 cdta cúrcuma | 1 cdta garam masala | 20 g aceite de oliva | 600 ml agua | sal
+m 5s - v5: Pica cebolla, ajo y jengibre.
+m 5m 120 v1: Sofríe con el aceite y las especias.
+m 25m 100 v1: Añade lentejas, tomate, agua y sal y cuece.
+m 2m 100 v1: Añade la leche de coco.
+
+## Hamburguesas de lentejas
+@ clasicos legumbre 4p 30m 229k 5/32/14 mf gluten,huevo
+> 400 g lentejas cocidas | 1 zanahoria | 1 cebolla | 60 g pan rallado | 1 huevo | 1 cdta comino | sal | aceite en espray
+m 5s - v5: Pica zanahoria y cebolla.
+m 5m 120 v1: Sofríe con un poco de aceite.
+m 15s - v4: Añade lentejas, pan, huevo, comino y sal.
+t 5m: Forma 4 hamburguesas.
+f 12m 190: Pulveriza aceite y hazlas, vuelta a mitad.
+
+## Crema de apio y manzana
+@ clasicos sopa 4p 30m 153k 7/20/2.5 m apio
+> 4 ramas de apio | 2 manzanas | 1 puerro | 1 patata | 30 g aceite de oliva | 600 ml caldo de verduras | sal
+m 5m 120 v1: Rehoga apio y puerro con el aceite.
+m 20m 100 v1: Añade manzana, patata y caldo y cuece.
+m 1m - v8: Tritura.
+
+## Sopa de verduras con fideos
+@ clasicos sopa 4p 30m 181k 5/28/6 m apio,gluten
+> 1 zanahoria | 1 puerro | 1 rama de apio | 1 calabacín | 100 g judías verdes | 1,2 l caldo de verduras | 100 g fideos | 20 g aceite de oliva | sal
+m 5s - v4: Trocea las verduras.
+m 5m 120 v1: Rehoga con el aceite.
+m 15m 100 v1: Añade caldo y sal.
+m 6m 100 v1 mambomix: Añade los fideos.
+
+## Crema de pimientos asados
+@ clasicos sopa 4p 40m 150k 7.5/18/3 mf -
+> 4 pimientos rojos | 1 cebolla | 1 patata | 30 g aceite de oliva | 500 ml caldo de verduras | 1 cdta pimentón ahumado | sal
+f 22m 200: Asa los pimientos y pélalos.
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 15m 100 v1: Añade pimientos, patata, pimentón y caldo.
+m 1m - v8: Tritura.
+
+## Salsa de cacahuete
+@ clasicos salsa 6p 8m 178k 14/7/6 m cacahuete,soja,gluten
+> 120 g crema de cacahuete | 2 cdas salsa de soja | 1 cda miel | 1 lima (zumo) | 1 diente de ajo | 100 ml leche de coco | 1/2 guindilla
+m 5s - v6: Pica ajo y guindilla.
+m 4m 80 v3: Añade el resto y calienta hasta que quede lisa.
+
+## Salsa César
+@ clasicos salsa 6p 5m 250k 26/1/3 m huevo,pescado,lacteos,mostaza,sulfitos
+> 1 huevo | 2 anchoas | 1 diente de ajo | 40 g parmesano | 1 cdta mostaza | 1 cda zumo de limón | 150 ml aceite de oliva suave
+m 10s - v7: Ralla parmesano con ajo y anchoas.
+m 1m - v4 mariposa: Añade huevo, mostaza y limón y echa el aceite en hilo por la tapa.
+
+## Salsa rosa
+@ clasicos salsa 6p 3m 214k 22/3/1 m huevo,sulfitos
+> 200 g mayonesa (receta) | 3 cdas kétchup | 1 cda zumo de naranja | 1 cdta brandy
+m 15s - v3: Mezcla todo.
+
+## Salsa tártara
+@ clasicos salsa 6p 5m 219k 23/1/2 m huevo
+> 200 g mayonesa (receta) | 3 pepinillos | 1 cda alcaparras | 1 cebolleta | perejil | 1 huevo cocido
+m 5s - v5: Pica pepinillos, alcaparras, cebolleta, perejil y huevo.
+m 10s - v2: Añade la mayonesa y mezcla.
+
+## Vinagreta de miel y mostaza
+@ clasicos salsa 6p 2m 129k 13/3/0 m mostaza,sulfitos
+> 80 ml aceite de oliva | 30 ml vinagre de manzana | 1 cda mostaza | 1 cda miel | sal | pimienta
+m 20s - v5: Emulsiona todo.
+
+## Pan de molde integral
+@ clasicos masa 8p 2h30 260k 4.5/46/9 mf gluten
+> 300 g harina integral | 200 g harina de fuerza | 300 ml agua | 30 g aceite de oliva | 15 g levadura fresca | 1 cda miel | 10 g sal
+m 1m 37 v2: Disuelve levadura y miel en el agua.
+m 5m - v3 mambomix: Añade harinas, aceite y sal y amasa.
+m 1h30 50 v0: Fermenta.
+t 4m: Forma y pon en un molde que quepa en la cesta.
+w 40m: Segunda fermentación.
+f 32m 165: Hornea.
+
+## Pan de avena
+@ clasicos masa 8p 2h30 255k 3/48/9 mf gluten
+> 200 g copos de avena | 300 g harina de fuerza | 320 ml agua | 10 g levadura fresca | 1 cda miel | 10 g sal
+m 20s - v9: Muele la avena.
+m 1m 37 v2: Añade agua, levadura y miel.
+m 5m - v3 mambomix: Añade harina y sal y amasa.
+m 1h30 50 v0: Fermenta.
+t 4m: Forma y pon en un molde.
+w 40m: Segunda fermentación.
+f 32m 165: Hornea.
+
+## Bizcocho de manzana
+@ clasicos postre 8p 55m 301k 13/41/5 mf gluten,huevo
+> 2 manzanas | 3 huevos | 160 g azúcar | 100 ml aceite de girasol | 200 g harina | 1 sobre de levadura química | 1 cdta canela
+m 5s - v4: Trocea una manzana; la otra córtala en láminas.
+m 1m - v4: Añade huevos, azúcar y aceite.
+m 15s - v3: Añade harina, levadura y canela.
+f 35m 160: Vierte en un molde de 18 cm, cubre con láminas de manzana y hornea.
+
+## Bizcocho de coco
+@ clasicos postre 8p 50m 348k 20/36/6 mf gluten,huevo,lacteos
+> 3 huevos | 150 g azúcar | 100 g coco rallado | 1 yogur natural | 100 ml aceite de girasol | 150 g harina | 1 sobre de levadura química
+m 3m 37 v4 mariposa: Bate huevos y azúcar.
+m 20s - v3: Añade yogur, aceite y coco.
+m 15s - v3: Añade harina y levadura.
+f 32m 160: Hornea en un molde de 18 cm.
+
+## Flan de coco
+@ clasicos postre 6p 40m 330k 18/34/8 m huevo,lacteos
+> 4 huevos | 400 ml leche de coco | 200 g leche condensada | 50 g coco rallado | 60 g caramelo líquido
+m 20s - v4: Mezcla todo menos el caramelo.
+t 3m: Reparte en flaneras con caramelo y tápalas.
+m 28m 120 v1 vaporera: Con 500 ml de agua en la jarra, cuece al vapor.
+w 3h: Enfría.
+
+## Mermelada de frutos rojos
+@ clasicos postre 20p 35m 100k 0/25/0 m -
+> 1 kg frutos rojos | 400 g azúcar | 1/2 limón (zumo)
+m 30m 110 v1: Cuece todo sin vaso medidor, con el cestillo encima.
+m 10s - v5: Tritura un poco si la quieres fina.
+t 3m: Envasa en caliente.
+
+## Mermelada de melocotón
+@ clasicos postre 20p 40m 101k 0/25/0.3 m -
+> 1 kg melocotones | 400 g azúcar | 1/2 limón (zumo)
+t 8m: Pela y trocea los melocotones.
+m 32m 110 v1: Cuece todo sin vaso medidor, con el cestillo encima.
+t 3m: Envasa en caliente.
+
+## Helado de mango
+@ clasicos postre 4p 3m 189k 5/32/4 m lacteos
+> 400 g mango congelado | 150 g yogur griego | 2 cdas miel
+m 1m - v6: Tritura todo; ayuda con la espátula.
+
+## Sorbete de fresa
+@ clasicos postre 4p 3m 104k 0/25/1 m -
+> 400 g fresas congeladas | 60 g azúcar | 1/2 limón (zumo)
+m 10s - v9: Pulveriza el azúcar.
+m 1m - v7: Añade fresas y limón y tritura.
+
+## Batido de café
+@ clasicos bebida 2p 3m 145k 5/20/5 m lacteos
+> 300 ml leche fría | 100 ml café frío | 2 cdas azúcar | 6 cubitos de hielo
+m 1m - v8: Tritura todo.
+
+## Smoothie de piña y jengibre
+@ clasicos bebida 2p 3m 119k 0.3/28/1 m -
+> 300 g piña | 1 trozo de jengibre | 1 lima (zumo) | 200 ml agua de coco | menta
+m 1m - v10: Tritura todo.
+
+## Pollo con champiñones
+@ clasicos carne 4p 35m 320k 16/6/38 m lacteos,sulfitos
+> 600 g pechuga de pollo | 300 g champiñones | 1 cebolla | 100 ml vino blanco | 150 ml nata para cocinar | 20 g aceite de oliva | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 120 v1 mambomix: Añade el pollo en dados y los champiñones.
+m 12m 100 v1 mambomix: Añade vino, nata y sal y cuece.
+
+## Albóndigas de pollo en salsa
+@ clasicos carne 4p 45m 300k 12/16/32 mf gluten,huevo
+> 500 g carne picada de pollo | 1 huevo | 40 g pan rallado | 1 diente de ajo | perejil | 1 cebolla | 400 g tomate triturado | 20 g aceite de oliva | sal
+t 10m: Mezcla pollo, huevo, pan, ajo y perejil picados y sal; forma albóndigas.
+f 10m 190: Dóralas en tandas.
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 15m 100 v1 mambomix: Añade tomate, sal y las albóndigas y cuece.
+
+## Arroz al curry con verduras
+@ clasicos arroz 4p 30m 372k 8/68/7 m -
+> 300 g arroz basmati | 1 cebolla | 1 zanahoria | 100 g guisantes | 1 pimiento rojo | 1 cda curry en polvo | 30 g aceite de oliva | 700 ml caldo de verduras | sal
+m 5s - v4: Trocea cebolla, zanahoria y pimiento.
+m 6m 120 v1: Sofríe con el aceite y el curry.
+m 15m 100 v1 mambomix: Añade arroz, guisantes, caldo y sal.
+w 5m: Deja reposar tapado.
+
+## Pasta con brócoli
+@ clasicos arroz 4p 30m 446k 14/64/16 m gluten,pescado,lacteos
+> 320 g orecchiette | 1 brócoli | 3 dientes de ajo | 4 anchoas | 1/2 guindilla | 40 g aceite de oliva | 30 g parmesano | 1,5 l agua | sal
+m 10m 100 v1: Hierve el agua con sal.
+m 12m 100 v1 mambomix: Cuece la pasta con el brócoli en ramitos; escurre.
+m 4m 110 v1: Sofríe ajo, anchoas y guindilla con el aceite.
+m 1m 100 v1 mambomix: Añade pasta y brócoli y mezcla; sirve con parmesano.
+
+## Tarta de chocolate y galletas
+@ clasicos postre 10p 30m 380k 24/36/5 m gluten,lacteos
+> 200 g galletas | 60 g mantequilla | 200 g chocolate negro | 400 ml nata | 300 ml leche | 2 sobres de cuajada | 40 g azúcar
+m 10s - v7: Tritura las galletas.
+m 1m 60 v2: Añade la mantequilla y forra la base de un molde.
+m 8m 90 v3: Cuece chocolate, nata, leche, azúcar y cuajada.
+w 4h: Vierte sobre la base y enfría.

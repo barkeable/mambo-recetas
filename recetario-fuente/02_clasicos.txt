@@ -1,0 +1,231 @@
+## Crema de zanahoria y naranja
+@ clasicos sopa 4p 30m 170k 8/22/3 m -
+> 700 g zanahoria | 1 cebolla | 1 trozo de jengibre | 30 g aceite de oliva | 500 ml caldo de verduras | 2 naranjas (zumo) | sal
+t 5m: Pela y trocea zanahoria y cebolla.
+m 5s - v5: Pica cebolla y jengibre.
+m 5m 120 v1: Sofríe con el aceite.
+m 20m 100 v1: Añade zanahoria, caldo y sal y cuece.
+m 1m - v8: Añade el zumo de naranja y tritura.
+
+## Crema de brócoli
+@ clasicos sopa 4p 28m 175k 9/16/7 m lacteos
+> 600 g brócoli | 1 patata | 1 cebolla | 30 g aceite de oliva | 500 ml caldo de verduras | 2 quesitos | sal | pimienta
+t 5m: Separa el brócoli en ramitos y trocea patata y cebolla.
+m 5s - v5: Pica la cebolla.
+m 4m 120 v1: Sofríe con el aceite.
+m 18m 100 v1: Añade brócoli, patata y caldo y cuece.
+m 1m - v8: Añade los quesitos y tritura.
+
+## Crema de espárragos
+@ clasicos sopa 4p 30m 185k 12/14/5 m lacteos
+> 500 g espárragos trigueros | 1 puerro | 1 patata | 30 g aceite de oliva | 500 ml caldo de verduras | 100 ml nata para cocinar | sal
+t 4m: Quita la parte dura de los espárragos y trocea todo.
+m 5m 120 v1: Rehoga el puerro con el aceite.
+m 20m 100 v1: Añade espárragos, patata y caldo y cuece.
+m 1m - v8: Añade la nata y tritura.
+
+## Crema de coliflor
+@ clasicos sopa 4p 30m 165k 9/15/6 m lacteos
+> 700 g coliflor | 1 cebolla | 1 patata | 30 g aceite de oliva | 400 ml caldo de verduras | 200 ml leche | nuez moscada | sal
+m 5s - v5: Pica la cebolla.
+m 4m 120 v1: Sofríe con el aceite.
+m 20m 100 v1: Añade coliflor, patata y caldo y cuece.
+m 1m - v8: Añade leche y nuez moscada y tritura.
+
+## Crema de guisantes y menta
+@ clasicos sopa 4p 20m 160k 6/18/8 m lacteos
+> 500 g guisantes congelados | 1 cebolla | 20 g aceite de oliva | 500 ml caldo de verduras | 6 hojas de menta | 2 cdas yogur natural | sal
+m 5s - v5: Pica la cebolla.
+m 4m 120 v1: Sofríe con el aceite.
+m 12m 100 v1: Añade guisantes y caldo y cuece.
+m 1m - v8: Añade la menta y tritura; sirve con yogur.
+
+## Crema de lentejas rojas
+@ clasicos legumbre 4p 30m 262k 6/37/15 m -
+> 250 g lentejas rojas | 1 zanahoria | 1 cebolla | 20 g aceite de oliva | 1 cdta comino | 1 l caldo de verduras | 1/2 limón | sal
+m 5s - v5: Pica cebolla y zanahoria.
+m 5m 120 v1: Sofríe con el aceite y el comino.
+m 20m 100 v1: Añade las lentejas lavadas y el caldo y cuece.
+m 1m - v7: Tritura y termina con zumo de limón.
+
+## Crema de tomate asado
+@ clasicos sopa 4p 35m 140k 8/14/3 mf -
+> 1 kg tomate maduro | 1 cebolla | 3 dientes de ajo | 30 g aceite de oliva | 300 ml caldo de verduras | albahaca | sal
+t 4m: Parte tomates y cebolla en cuartos.
+f 20m 180: Asa tomate, cebolla y ajos con el aceite.
+m 6m 100 v1: Pasa todo a la jarra con el caldo y calienta.
+m 1m - v8: Añade la albahaca y tritura.
+
+## Crema de boniato
+@ clasicos sopa 4p 30m 275k 12/38/4 m -
+> 700 g boniato | 1 zanahoria | 1 cebolla | 20 g aceite de oliva | 200 ml leche de coco | 400 ml caldo de verduras | sal | pimienta
+m 5s - v5: Pica la cebolla.
+m 4m 120 v1: Sofríe con el aceite.
+m 20m 100 v1: Añade boniato, zanahoria y caldo y cuece.
+m 1m - v8: Añade la leche de coco y tritura.
+
+## Crema de alcachofas
+@ clasicos sopa 4p 30m 165k 8/18/5 m -
+> 600 g corazones de alcachofa congelados | 1 puerro | 1 patata | 30 g aceite de oliva | 600 ml caldo de verduras | 1/2 limón | sal
+m 5m 120 v1: Rehoga el puerro con el aceite.
+m 20m 100 v1: Añade alcachofas, patata y caldo y cuece.
+m 1m - v8: Tritura con un poco de zumo de limón.
+
+## Sopa de cebolla rápida
+@ clasicos sopa 4p 40m 280k 13/30/10 mo gluten,lacteos
+> 600 g cebolla | 30 g mantequilla | 1 cda harina | 1 l caldo de carne | 4 rebanadas de pan tostado | 80 g queso gruyere rallado
+m 5s - v4: Corta la cebolla en trozos gruesos.
+m 15m 120 v1 mariposa: Pocha con la mantequilla hasta que se dore.
+m 2m 120 v1 mariposa: Añade la harina y remueve.
+m 15m 100 v1 mariposa: Añade el caldo y cuece.
+o 4m G: Reparte en cuencos aptos, pon pan y queso encima y gratina.
+
+## Sopa de pescado rápida
+@ clasicos pescado 4p 30m 230k 9/15/22 m pescado,marisco
+> 400 g merluza | 150 g gambas peladas | 1 cebolla | 2 tomates | 1 diente de ajo | 30 g aceite de oliva | 1 l caldo de pescado | 50 g arroz | sal
+m 5s - v5: Pica cebolla, ajo y tomate.
+m 6m 120 v1: Sofríe con el aceite.
+m 12m 100 v1 mambomix: Añade caldo y arroz y cuece.
+m 4m 100 v1 mambomix: Añade la merluza en dados y las gambas.
+
+## Caldo de pollo casero
+@ clasicos sopa 8p 1h 42k 2/2/4 m apio
+> 1 carcasa de pollo | 1 muslo de pollo | 2 zanahorias | 1 puerro | 1 rama de apio | 1,5 l agua | sal
+t 5m: Limpia y trocea las verduras.
+m 50m 100 v1 mambomix: Cuece todo; no pases de la marca de 2,3 L.
+t 3m: Cuela y guarda en tarros.
+
+## Caldo de verduras casero
+@ clasicos sopa 8p 45m 25k 0/5/1 m apio
+> 1 puerro | 2 zanahorias | 1 rama de apio | 1 cebolla | 1 nabo | 1,5 l agua | sal
+t 4m: Lava y trocea todo en trozos grandes.
+m 40m 100 v1 mambomix: Cuece todo.
+t 3m: Cuela y guarda en la nevera o congélalo.
+
+## Crema de marisco
+@ clasicos sopa 4p 40m 240k 14/14/15 m marisco,pescado,lacteos,sulfitos
+> 300 g gambas | 1 cebolla | 1 zanahoria | 1 puerro | 2 tomates | 30 g aceite de oliva | 40 ml brandy | 50 g arroz | 800 ml caldo de pescado | 100 ml nata para cocinar | sal
+t 4m: Pela las gambas; guarda cabezas y cuerpos aparte.
+m 5m 120 v1: Sofríe las cabezas con el aceite.
+m 6m 120 v1: Añade cebolla, zanahoria, puerro y tomate.
+m 2m 120 v1: Añade el brandy.
+m 20m 100 v1: Añade arroz y caldo y cuece.
+m 1m - v10: Tritura y cuela con un colador fino.
+m 3m 90 v2: Vuelve a la jarra con la nata y los cuerpos de las gambas.
+
+## Crema de apionabo
+@ clasicos sopa 4p 30m 160k 9/16/3 m apio,lacteos
+> 600 g apionabo | 1 patata | 1 puerro | 30 g mantequilla | 600 ml caldo de verduras | 100 ml leche | sal | pimienta
+m 5m 120 v1: Rehoga el puerro con la mantequilla.
+m 20m 100 v1: Añade apionabo, patata y caldo y cuece.
+m 1m - v8: Añade la leche y tritura.
+
+## Crema fría de pepino y aguacate
+@ clasicos sopa 4p 10m 235k 20/10/4 m lacteos
+> 2 pepinos | 2 aguacates | 1 yogur griego | 1 diente de ajo | 1/2 limón | 6 hojas de menta | 200 ml agua fría | 20 g aceite de oliva | sal
+t 3m: Pela los pepinos y saca la carne de los aguacates.
+m 1m - v9: Tritura todo junto.
+w 1h: Enfría en la nevera.
+
+## Crema de remolacha
+@ clasicos sopa 4p 25m 160k 6/22/4 m lacteos
+> 500 g remolacha cocida | 1 manzana | 1 cebolla | 20 g aceite de oliva | 500 ml caldo de verduras | 4 cdas yogur natural | sal
+m 5s - v5: Pica la cebolla.
+m 4m 120 v1: Sofríe con el aceite.
+m 12m 100 v1: Añade remolacha, manzana y caldo y cuece.
+m 1m - v8: Tritura; sirve con una cucharada de yogur.
+
+## Sopa de fideos con pollo
+@ clasicos sopa 4p 20m 195k 3/28/14 m gluten
+> 1,2 l caldo de pollo | 120 g fideos finos | 150 g pechuga de pollo cocida | 1 zanahoria | sal
+m 5s - v4: Pica la zanahoria.
+m 8m 100 v1: Calienta el caldo con la zanahoria.
+m 5m 100 v1 mambomix: Añade los fideos y el pollo desmenuzado.
+
+## Salsa carbonara
+@ clasicos salsa 4p 12m 270k 23/1/15 m huevo,lacteos
+> 150 g panceta curada en tiras | 3 yemas de huevo | 1 huevo | 60 g queso pecorino o parmesano | pimienta negra
+m 5m 120 v1 mariposa: Dora la panceta sin aceite y resérvala.
+m 10s - v4: Mezcla yemas, huevo, queso y mucha pimienta.
+m 3m 70 v3: Calienta la mezcla hasta que espese sin cuajarse.
+t 1m: Mezcla con la pasta recién escurrida y la panceta.
+
+## Salsa boloñesa
+@ clasicos salsa 4p 50m 360k 24/10/26 m apio,sulfitos
+> 500 g carne picada mixta | 1 cebolla | 1 zanahoria | 1 rama de apio | 40 g aceite de oliva | 100 ml vino tinto | 400 g tomate triturado | 1 cda concentrado de tomate | sal | orégano
+m 5s - v5: Pica cebolla, zanahoria y apio.
+m 7m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mariposa: Añade la carne y rehoga.
+m 2m 120 v1 mariposa: Añade el vino.
+m 35m 100 v1 mariposa: Añade tomate, concentrado, sal y orégano y cuece sin vaso medidor.
+
+## Pesto de albahaca
+@ clasicos salsa 6p 5m 245k 25/1/4 m frutos_secos,lacteos
+> 50 g albahaca fresca | 40 g piñones | 50 g parmesano | 1 diente de ajo | 120 ml aceite de oliva virgen extra | sal
+m 10s - v8: Ralla el parmesano con el ajo.
+m 20s - v5: Añade piñones, albahaca, sal y aceite y tritura sin pasarte.
+
+## Salsa romesco
+@ clasicos salsa 8p 30m 175k 16/5/3 mf frutos_secos,gluten,sulfitos
+> 2 tomates | 1 cabeza de ajos | 2 ñoras hidratadas | 40 g almendras tostadas | 30 g avellanas tostadas | 1 rebanada de pan | 100 ml aceite de oliva | 2 cdas vinagre de jerez | sal
+f 20m 180: Asa los tomates, la cabeza de ajos y el pan.
+t 3m: Pela tomates y ajos y raspa la carne de las ñoras.
+m 30s - v7: Tritura frutos secos y pan.
+m 1m - v6: Añade el resto y tritura hasta que quede espesa.
+
+## Salsa holandesa
+@ clasicos salsa 6p 10m 233k 25/1/2 m huevo,lacteos
+> 3 yemas de huevo | 150 g mantequilla | 1 cda zumo de limón | 2 cdas agua | sal
+m 2m 60 v1: Derrite la mantequilla y pásala a un vaso.
+m 6m 70 v4 mariposa: Pon yemas, agua, limón y sal y echa la mantequilla en hilo por la tapa.
+
+## Salsa de queso
+@ clasicos salsa 4p 10m 225k 17/7/11 m gluten,lacteos
+> 200 ml leche | 150 g queso cheddar rallado | 20 g mantequilla | 15 g harina | pimienta
+m 2m 100 v1 mariposa: Derrite la mantequilla y tuesta la harina.
+m 5m 90 v4 mariposa: Añade la leche y cuece.
+m 2m 80 v3 mariposa: Añade el queso y deja que se funda.
+
+## Salsa de yogur y eneldo
+@ clasicos salsa 4p 5m 117k 9/5/4 m lacteos
+> 2 yogures griegos | 1/2 pepino | 1 diente de ajo | 1 cda eneldo picado | 1 cda zumo de limón | 15 g aceite de oliva | sal
+m 5s - v6: Pica el ajo.
+m 4s - v4: Añade el pepino y pícalo.
+m 10s - v2: Añade el resto y mezcla.
+
+## Kétchup casero
+@ clasicos salsa 12p 50m 48k 0/11/1 m -
+> 1 kg tomate maduro | 1 cebolla | 80 g azúcar moreno | 80 ml vinagre de manzana | 1 cdta pimentón dulce | 1/2 cdta canela | 1 clavo | sal
+m 10s - v5: Trocea tomate y cebolla.
+m 40m 110 v1: Añade el resto y cuece sin vaso medidor, con el cestillo encima.
+m 1m - v9: Tritura y cuela si la quieres muy fina.
+
+## Mostaza a la miel
+@ clasicos salsa 8p 3m 94k 6/9/1 m mostaza,sulfitos
+> 100 g mostaza de Dijon | 60 g miel | 1 cda zumo de limón | 40 g aceite de girasol | sal
+m 30s - v4 mariposa: Mezcla todo hasta que quede brillante.
+
+## Salsa barbacoa
+@ clasicos salsa 8p 35m 78k 2/14/1 m soja,gluten,mostaza,sulfitos
+> 300 g tomate triturado | 1 cebolla | 80 g azúcar moreno | 60 ml vinagre de manzana | 1 cda salsa de soja | 1 cdta mostaza | 1 cdta pimentón ahumado | 1 diente de ajo | 15 g aceite de oliva
+m 5s - v5: Pica cebolla y ajo.
+m 4m 120 v1: Sofríe con el aceite.
+m 25m 100 v1: Añade el resto y cuece sin vaso medidor.
+m 1m - v8: Tritura.
+
+## Salsa de setas
+@ clasicos salsa 4p 20m 194k 18/5/3 m lacteos,sulfitos
+> 300 g setas | 1 chalota | 20 g mantequilla | 50 ml vino blanco | 200 ml nata para cocinar | 100 ml caldo de verduras | sal | pimienta
+m 5s - v5: Pica la chalota.
+m 3m 120 v1: Sofríe con la mantequilla.
+m 5m 120 v1 mariposa: Añade las setas en láminas.
+m 2m 120 v1 mariposa: Añade el vino.
+m 8m 100 v1 mariposa: Añade nata y caldo y cuece hasta que espese.
+
+## Salsa verde
+@ clasicos salsa 4p 15m 114k 10/4/2 m gluten,pescado,sulfitos
+> 4 dientes de ajo | 40 g aceite de oliva | 1 cda harina | 50 ml vino blanco | 300 ml caldo de pescado | 20 g perejil
+m 5s - v5: Pica ajos y perejil.
+m 3m 100 v1: Sofríe con el aceite sin que se doren.
+m 1m 100 v1: Añade la harina.
+m 8m 100 v2: Añade vino y caldo y cuece hasta que liga.

@@ -1,0 +1,336 @@
+## Risotto de calabaza
+@ clasicos arroz 4p 35m 505k 17/75/13 m lacteos,sulfitos
+> 300 g arroz arborio | 400 g calabaza | 1 cebolla | 40 g aceite de oliva | 100 ml vino blanco | 900 ml caldo de verduras | 50 g parmesano | 20 g mantequilla | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 5m 120 v1 mariposa: Añade la calabaza en dados pequeños.
+m 2m 120 v1 mariposa: Añade el arroz.
+m 2m 120 v1 mariposa: Añade el vino.
+m 16m 100 v1 mariposa: Añade caldo y sal y cuece.
+m 1m - v1 mariposa: Añade parmesano y mantequilla.
+
+## Risotto de espárragos
+@ clasicos arroz 4p 35m 485k 17/68/15 m lacteos,sulfitos
+> 300 g arroz arborio | 300 g espárragos trigueros | 1 chalota | 40 g aceite de oliva | 100 ml vino blanco | 900 ml caldo de verduras | 50 g parmesano | 20 g mantequilla | sal
+m 5s - v5: Pica la chalota.
+m 4m 120 v1: Sofríe con el aceite.
+m 2m 120 v1 mariposa: Añade el arroz.
+m 2m 120 v1 mariposa: Añade el vino.
+m 10m 100 v1 mariposa: Añade caldo y sal y cuece.
+m 6m 100 v1 mariposa: Añade los espárragos en trozos.
+m 1m - v1 mariposa: Añade parmesano y mantequilla.
+
+## Risotto de queso y pera
+@ clasicos arroz 4p 35m 536k 20/74/15 m lacteos,sulfitos
+> 300 g arroz arborio | 1 pera | 80 g gorgonzola | 30 g parmesano | 1 chalota | 30 g mantequilla | 100 ml vino blanco | 900 ml caldo de verduras | sal
+m 5s - v5: Pica la chalota.
+m 4m 120 v1: Sofríe con la mantequilla.
+m 2m 120 v1 mariposa: Añade el arroz.
+m 2m 120 v1 mariposa: Añade el vino.
+m 16m 100 v1 mariposa: Añade caldo y sal y cuece.
+m 1m - v1 mariposa: Añade los quesos; sirve con la pera en daditos.
+
+## Pasta con calabacín y gambas
+@ clasicos arroz 4p 30m 443k 11/64/22 m gluten,marisco
+> 320 g espaguetis | 2 calabacines | 250 g gambas peladas | 2 dientes de ajo | 40 g aceite de oliva | 1 guindilla | perejil | 1/2 limón | 1,5 l agua | sal
+m 5s - v5: Pica ajo y guindilla.
+m 3m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mambomix: Añade el calabacín en dados y las gambas; reserva.
+m 10m 100 v1: Hierve el agua con sal.
+m 10m 100 v1 mambomix: Añade la pasta y cuécela; escurre.
+t 2m: Mezcla con la salsa, perejil y ralladura de limón.
+
+## Macarrones con tomate y chorizo
+@ clasicos arroz 4p 35m 540k 20/70/20 m gluten,lacteos
+> 320 g macarrones | 100 g chorizo | 1 cebolla | 400 g tomate triturado | 30 g aceite de oliva | 40 g queso rallado | 1,5 l agua | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite y el chorizo en trozos.
+m 12m 100 v1: Añade el tomate y la sal; reserva la salsa.
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre.
+t 1m: Mezcla con la salsa y el queso.
+
+## Espaguetis a la boloñesa
+@ clasicos arroz 4p 1h 640k 25/72/32 m gluten,lacteos,apio,sulfitos
+> 320 g espaguetis | 1 salsa boloñesa (receta) | 1,5 l agua | sal | parmesano al gusto
+t 2m: Prepara la salsa boloñesa y resérvala caliente.
+m 10m 100 v1: Hierve el agua con sal.
+m 10m 100 v1 mambomix: Cuece la pasta y escurre.
+t 1m: Sirve con la salsa por encima.
+
+## Lasaña de carne
+@ clasicos arroz 6p 1h20 532k 28/40/30 o gluten,lacteos,apio,sulfitos
+> 12 placas de lasaña precocidas | 1 salsa boloñesa (receta) | 500 ml bechamel (receta) | 100 g queso rallado
+t 3m: Hidrata las placas en agua caliente.
+t 10m: Monta capas en una fuente apta para microondas: boloñesa, placas y bechamel; termina con bechamel y queso.
+o 20m C-2: Cocina con el combinado sin papel de aluminio.
+w 5m: Deja reposar antes de cortar.
+
+## Lasaña de verduras
+@ clasicos verdura 6p 1h 373k 17/40/15 mo gluten,lacteos
+> 12 placas de lasaña precocidas | 1 berenjena | 1 calabacín | 1 pimiento rojo | 1 cebolla | 300 g tomate triturado | 30 g aceite de oliva | 500 ml bechamel (receta) | 100 g queso rallado
+m 5s - v4: Trocea cebolla y pimiento.
+m 8m 120 v1: Sofríe con el aceite.
+m 12m 110 v1 mambomix: Añade berenjena, calabacín y tomate y cuece.
+t 12m: Monta capas con las placas hidratadas y la bechamel; termina con queso.
+o 20m C-2: Cocina con el combinado.
+
+## Canelones de carne
+@ clasicos carne 6p 1h10 472k 24/38/26 mo gluten,lacteos,sulfitos
+> 18 placas de canelones | 200 g pechuga de pollo | 200 g carne de ternera | 1 cebolla | 30 g aceite de oliva | 50 ml vino blanco | 600 ml bechamel (receta) | 80 g queso rallado
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 12m 110 v1 mambomix: Añade las carnes en trozos y el vino.
+m 15s - v6: Pica el relleno y mezcla con 3 cucharadas de bechamel.
+t 15m: Hidrata las placas, rellena y enrolla en una fuente apta.
+o 15m C-2: Cubre con bechamel y queso y cocina.
+
+## Tallarines con setas y nata
+@ clasicos arroz 4p 30m 548k 24/66/17 m gluten,huevo,lacteos
+> 320 g tallarines al huevo | 300 g setas | 1 chalota | 200 ml nata para cocinar | 40 g parmesano | 20 g mantequilla | 1,5 l agua | sal | pimienta
+m 5s - v5: Pica la chalota.
+m 3m 120 v1: Sofríe con la mantequilla.
+m 6m 120 v1 mariposa: Añade las setas.
+m 4m 100 v1 mariposa: Añade nata y pimienta; reserva.
+m 10m 100 v1: Hierve el agua con sal.
+m 9m 100 v1 mambomix: Cuece la pasta y escurre.
+t 1m: Mezcla con la salsa y el parmesano.
+
+## Pasta con espinacas y ricotta
+@ clasicos arroz 4p 30m 471k 15/64/20 m gluten,lacteos
+> 320 g pasta corta | 200 g espinacas | 250 g ricotta | 40 g parmesano | 1 diente de ajo | 20 g aceite de oliva | nuez moscada | 1,5 l agua | sal
+m 5s - v5: Pica el ajo.
+m 2m 120 v1: Sofríe con el aceite.
+m 4m 100 v1 mariposa: Añade espinacas, ricotta, parmesano y nuez moscada; reserva.
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre; mezcla con la crema.
+
+## Fideos con almejas
+@ clasicos arroz 4p 35m 411k 11/60/18 m gluten,moluscos,pescado
+> 300 g fideos gruesos | 500 g almejas | 1 cebolla | 1 tomate | 2 dientes de ajo | 40 g aceite de oliva | 1 l caldo de pescado | 1 cdta pimentón | sal
+t 30m: Deja las almejas en agua con sal para que suelten la arena.
+m 5s - v5: Pica cebolla, ajo y tomate.
+m 6m 120 v1: Sofríe con el aceite y el pimentón.
+m 8m 100 v1 mambomix: Añade el caldo y los fideos y cuece.
+m 4m 100 v1 mambomix: Añade las almejas hasta que se abran.
+
+## Cuscús con pollo y pasas
+@ clasicos carne 4p 30m 449k 9/60/32 m gluten
+> 250 g cuscús | 400 g pechuga de pollo | 1 cebolla | 1 zanahoria | 40 g pasas | 1 cdta ras el hanout | 30 g aceite de oliva | 300 ml caldo de pollo | sal
+m 5s - v5: Pica cebolla y zanahoria.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mambomix: Añade el pollo en dados y las especias.
+m 3m 100 v1 mambomix: Añade caldo y pasas y lleva a hervor.
+w 5m: Añade el cuscús, tapa y deja que absorba; suelta con un tenedor.
+
+## Quinoa con verduras
+@ clasicos verdura 4p 30m 310k 10/45/10 m -
+> 250 g quinoa | 1 pimiento rojo | 1 calabacín | 1 cebolla | 1 zanahoria | 30 g aceite de oliva | 600 ml caldo de verduras | sal
+m 5s - v4: Trocea las verduras.
+m 6m 120 v1: Sofríe con el aceite.
+m 15m 100 v1 mambomix: Añade la quinoa lavada y el caldo y cuece.
+w 5m: Deja reposar tapada.
+
+## Mac and cheese
+@ clasicos arroz 4p 35m 602k 26/66/26 mo gluten,lacteos
+> 300 g macarrones | 400 ml leche | 30 g mantequilla | 25 g harina | 180 g queso cheddar rallado | 40 g parmesano | 1,5 l agua | sal
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre.
+m 2m 100 v1 mariposa: Derrite la mantequilla y tuesta la harina.
+m 6m 90 v4 mariposa: Añade la leche y cuece; añade el cheddar.
+o 4m G: Mezcla con la pasta en una fuente apta, cubre con parmesano y gratina.
+
+## Ñoquis de patata
+@ clasicos arroz 4p 1h 454k 14/70/12 m gluten,huevo,lacteos
+> 700 g patatas | 200 g harina | 1 huevo | 40 g mantequilla | 6 hojas de salvia | 30 g parmesano | 1,5 l agua | sal
+m 25m 120 v1 vaporera: Cuece las patatas al vapor con 600 ml de agua.
+m 30s - v3 mariposa: Haz puré con las patatas peladas.
+m 1m - v3 mambomix: Añade harina, huevo y sal y amasa.
+t 15m: Haz rulos, corta trocitos y márcalos con un tenedor.
+m 10m 100 v1: Hierve el agua con sal.
+m 3m 100 v0 cestillo: Cuécelos en tandas en el cestillo hasta que floten.
+m 2m 100 v1: Lava la jarra, funde la mantequilla con la salvia y mezcla con los ñoquis y el parmesano.
+
+## Pasta con salsa de queso
+@ clasicos arroz 4p 25m 522k 18/70/20 m gluten,lacteos
+> 320 g pasta corta | 1 salsa de queso (receta) | 1,5 l agua | sal
+t 2m: Prepara la salsa de queso y resérvala.
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre; mezcla con la salsa.
+
+## Macarrones gratinados
+@ clasicos arroz 4p 40m 598k 22/72/28 mo gluten,lacteos
+> 320 g macarrones | 200 g carne picada | 1 cebolla | 400 g tomate frito | 20 g aceite de oliva | 100 g queso rallado | 1,5 l agua | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mambomix: Añade la carne y el tomate; reserva.
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre.
+o 5m G: Mezcla en una fuente apta, cubre con queso y gratina.
+
+## Pasta con atún y tomate
+@ clasicos arroz 4p 30m 485k 13/68/24 m gluten,pescado
+> 320 g pasta corta | 2 latas de atún | 400 g tomate triturado | 1 cebolla | 1 diente de ajo | 30 g aceite de oliva | orégano | 1,5 l agua | sal
+m 5s - v5: Pica cebolla y ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 12m 100 v1: Añade tomate y orégano; al final el atún; reserva.
+m 10m 100 v1: Hierve el agua con sal.
+m 11m 100 v1 mambomix: Cuece la pasta y escurre; mezcla.
+
+## Arroz tres delicias
+@ clasicos arroz 4p 40m 469k 13/68/20 m huevo,soja,gluten
+> 300 g arroz largo | 2 huevos | 150 g jamón cocido | 100 g guisantes | 1 zanahoria | 30 g aceite de girasol | 2 cdas salsa de soja | 1,2 l agua | sal
+m 8m 100 v1: Hierve el agua con sal.
+m 15m 100 v4 cestillo: Cuece el arroz en el cestillo con los guisantes; escurre y enfría extendido.
+m 3m 100 v2: Seca la jarra, bate y cuaja los huevos con un poco de aceite; reserva troceados.
+m 5s - v5: Pica la zanahoria.
+m 3m 120 v1 mariposa: Sofríela con el resto del aceite y el jamón en dados.
+m 5m 120 v1 mariposa: Añade arroz, guisantes, huevo y soja.
+
+## Albóndigas en salsa
+@ clasicos carne 4p 50m 400k 24/16/30 mf gluten,huevo,sulfitos
+> 500 g carne picada mixta | 1 huevo | 40 g pan rallado | 1 diente de ajo | perejil | 1 cebolla | 1 zanahoria | 100 ml vino blanco | 300 ml caldo de carne | 1 cda harina | 20 g aceite de oliva | sal
+t 12m: Mezcla carne, huevo, pan, ajo y perejil picados y sal; forma albóndigas.
+f 12m 190: Dóralas en tandas.
+m 5s - v5: Pica cebolla y zanahoria.
+m 6m 120 v1: Sofríe con el aceite y la harina.
+m 2m 120 v1: Añade el vino.
+m 1m - v8: Añade el caldo y tritura la salsa.
+m 15m 100 v1 mambomix: Añade las albóndigas y cuece.
+
+## Pollo al curry con arroz
+@ clasicos carne 4p 40m 558k 22/52/38 mo -
+> 600 g pechuga de pollo | 1 cebolla | 2 cdas curry en polvo | 400 ml leche de coco | 20 g aceite de oliva | 200 g arroz basmati | 400 ml agua | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite y el curry.
+m 22m 100 v1 mariposa: Añade el pollo en dados, la leche de coco y la sal y cuece.
+o 14m P100: Mientras, cuece el arroz con el agua y sal en un recipiente apto tapado.
+w 3m: Deja reposar el arroz y sirve juntos.
+
+## Pollo en salsa de almendras
+@ clasicos carne 4p 50m 418k 26/10/36 m frutos_secos,gluten,sulfitos
+> 700 g contramuslos de pollo | 50 g almendras tostadas | 1 rebanada de pan tostado | 1 cebolla | 2 dientes de ajo | 100 ml vino blanco | 300 ml caldo de pollo | azafrán | 30 g aceite de oliva | sal
+m 10s - v8: Muele almendras, pan y ajo; reserva.
+m 5s - v5: Pica la cebolla.
+m 6m 120 v1: Sofríe con el aceite.
+m 8m 120 v1 mambomix: Añade el pollo en trozos.
+m 25m 100 v1 mambomix: Añade vino, caldo, azafrán, la picada y sal y cuece.
+
+## Pollo al ajillo
+@ clasicos carne 4p 40m 380k 24/3/38 mf sulfitos
+> 1 kg pollo troceado | 8 dientes de ajo | 100 ml vino blanco | 40 g aceite de oliva | perejil | 1 hoja de laurel | sal
+f 20m 190: Dora el pollo salado en tandas.
+m 5s - v4: Trocea los ajos.
+m 4m 110 v1: Fríelos con el aceite sin que se quemen.
+m 6m 100 v1 mambomix: Añade el pollo, el vino y el laurel; termina con perejil.
+
+## Pollo con verduras al vapor
+@ clasicos carne 4p 35m 278k 6/20/36 m -
+> 600 g pechuga de pollo | 1 brócoli | 2 zanahorias | 1 calabacín | 1 patata | 700 ml agua | sal | especias al gusto
+t 6m: Corta la verdura y sazona el pollo.
+m 30m 120 v1 vaporera: Pon el agua en la jarra, la patata en el cestillo y pollo y verduras en la vaporera, y cuece.
+
+## Pollo a la cerveza
+@ clasicos carne 4p 50m 372k 20/12/36 m gluten
+> 1 kg pollo troceado | 1 cebolla | 2 zanahorias | 330 ml cerveza | 30 g aceite de oliva | 1 hoja de laurel | sal
+m 5s - v5: Pica cebolla y zanahoria.
+m 6m 120 v1: Sofríe con el aceite.
+m 8m 120 v1 mambomix: Añade el pollo.
+m 30m 100 v1 mambomix: Añade cerveza, laurel y sal y cuece sin vaso medidor.
+
+## Pollo al limón
+@ clasicos carne 4p 25m 255k 7/14/34 m soja,gluten
+> 600 g pechuga de pollo en tiras | 2 limones | 1 cda maicena | 2 cdas miel | 1 cda salsa de soja | 20 g aceite de girasol | 1 diente de ajo | 1 trozo de jengibre
+m 5s - v6: Pica ajo y jengibre.
+m 3m 120 v1: Sofríe con el aceite.
+m 10m 120 v1 mambomix: Añade el pollo.
+m 5m 100 v1 mambomix: Añade zumo de limón, miel, soja y la maicena disuelta y cuece hasta que brille.
+
+## Pechugas rellenas de jamón y queso
+@ clasicos carne 4p 30m 344k 12/14/45 f gluten,huevo,lacteos
+> 4 pechugas de pollo fileteadas finas | 4 lonchas de jamón cocido | 4 lonchas de queso | 1 huevo | 60 g pan rallado | aceite en espray | sal
+t 10m: Rellena cada pechuga con jamón y queso, ciérrala y pásala por huevo y pan rallado.
+f 15m 190: Pulveriza aceite y hazlas, vuelta a mitad.
+
+## Pollo en pepitoria
+@ clasicos carne 4p 55m 418k 26/6/40 m frutos_secos,huevo,sulfitos
+> 1 kg pollo troceado | 1 cebolla | 2 dientes de ajo | 100 ml vino blanco | 300 ml caldo de pollo | 40 g almendras tostadas | 2 yemas de huevo cocidas | azafrán | 1 hoja de laurel | 30 g aceite de oliva | sal
+m 10s - v8: Muele almendras, ajo y yemas; reserva.
+m 5s - v5: Pica la cebolla.
+m 6m 120 v1: Sofríe con el aceite.
+m 8m 120 v1 mambomix: Añade el pollo.
+m 35m 100 v1 mambomix: Añade vino, caldo, laurel, azafrán, la picada y sal y cuece.
+
+## Muslos de pollo a la mostaza
+@ clasicos carne 4p 35m 402k 26/8/34 mf mostaza,lacteos,sulfitos
+> 8 contramuslos de pollo | 2 cdas mostaza de Dijon | 1 cda miel | 150 ml nata para cocinar | 1 chalota | 50 ml vino blanco | sal
+f 18m 190: Dora los contramuslos con sal, piel abajo y luego arriba.
+m 5s - v5: Pica la chalota.
+m 2m 120 v1: Sofríe con un poco de la grasa del pollo.
+m 6m 100 v2: Añade vino, mostaza, miel y nata y cuece; napa el pollo.
+
+## Ternera guisada con patatas
+@ clasicos carne 4p 1h30 434k 18/28/40 m sulfitos
+> 700 g ternera para guisar | 1 cebolla | 1 pimiento verde | 1 zanahoria | 2 dientes de ajo | 400 g patatas | 150 ml vino tinto | 300 ml caldo de carne | 40 g aceite de oliva | 1 hoja de laurel | 1 cdta pimentón | sal
+m 5s - v5: Pica cebolla, pimiento, zanahoria y ajo.
+m 7m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mambomix: Añade la carne en dados y el pimentón.
+m 50m 100 v1 mambomix: Añade vino, caldo, laurel y sal y cuece.
+m 25m 100 v1 mambomix: Añade las patatas chascadas y sigue.
+
+## Carrilleras al vino tinto
+@ clasicos carne 4p 2h 442k 26/10/42 m gluten,sulfitos
+> 1 kg carrilleras de cerdo | 1 cebolla | 1 zanahoria | 1 puerro | 300 ml vino tinto | 200 ml caldo de carne | 40 g aceite de oliva | 1 cda harina | sal
+m 5s - v5: Pica las verduras.
+m 8m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mambomix: Añade las carrilleras enharinadas.
+m 1h30 98 v1 mambomix: Añade vino, caldo y sal y cuece.
+m 1m - v6: Saca la carne y tritura la salsa.
+
+## Ragú de ternera
+@ clasicos carne 4p 1h50 318k 14/12/36 m apio,sulfitos
+> 600 g ternera en dados | 1 cebolla | 1 zanahoria | 1 rama de apio | 400 g tomate triturado | 150 ml vino tinto | 30 g aceite de oliva | 1 hoja de laurel | sal
+m 5s - v5: Pica las verduras.
+m 7m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mambomix: Añade la carne.
+m 1h30 98 v1 mambomix: Añade vino, tomate, laurel y sal y cuece; desmenuza al final.
+
+## Solomillo de cerdo a la pimienta
+@ clasicos carne 4p 25m 360k 20/3/42 mg lacteos,sulfitos
+> 800 g solomillo de cerdo | 1 salsa de pimienta (receta) | sal
+m 15m 100 v1: Prepara la salsa de pimienta y mantenla a 60 °C.
+t 3m: Corta el solomillo en medallones gruesos y sala.
+g 6m max cerrada: Hazlos en la plancha cerrada en dos tandas.
+t 1m: Sirve con la salsa.
+
+## Lomo en salsa de naranja
+@ clasicos carne 4p 25m 324k 12/18/36 mg -
+> 600 g lomo de cerdo en filetes | 3 naranjas (zumo) | 1 cebolla | 1 cda maicena | 1 cda miel | 20 g aceite de oliva | 100 ml caldo | sal
+m 5s - v5: Pica la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 100 v2: Añade zumo, miel, caldo y maicena disuelta y cuece hasta que espese.
+g 4m max cerrada: Haz los filetes en la plancha y sírvelos con la salsa.
+
+## Costillas en salsa barbacoa
+@ clasicos carne 4p 1h10 472k 32/16/30 mf soja,gluten,mostaza,sulfitos
+> 1,2 kg costillas de cerdo en tiras | 200 ml salsa barbacoa (receta) | 600 ml agua | sal
+m 40m 120 v1 vaporera: Cuece las costillas saladas al vapor.
+t 2m: Úntalas bien con la salsa.
+f 15m 200: Dóralas en tandas, pintando otra vez a mitad.
+
+## Hamburguesas caseras
+@ clasicos carne 4p 20m 290k 18/2/30 mg -
+> 600 g carne picada de ternera | 1 cebolla pequeña | 1 diente de ajo | perejil | sal | pimienta
+m 5s - v5: Pica cebolla, ajo y perejil.
+m 20s - v2 mambomix: Añade la carne, sal y pimienta y mezcla lo justo.
+t 5m: Forma 4 hamburguesas.
+g 5m max cerrada: Hazlas en la plancha cerrada.
+
+## Pastel de carne
+@ clasicos carne 6p 1h 324k 20/12/24 mf gluten,huevo,lacteos
+> 600 g carne picada mixta | 1 huevo | 50 g pan rallado | 100 ml leche | 1 cebolla | 3 cdas kétchup | sal | pimienta
+m 5s - v5: Pica la cebolla.
+m 30s - v2 mambomix: Añade carne, huevo, pan, leche, sal y pimienta.
+t 3m: Pon en un molde alargado que quepa en la cesta y pinta con kétchup.
+f 40m 170: Hornea.
+w 5m: Deja reposar antes de cortar.

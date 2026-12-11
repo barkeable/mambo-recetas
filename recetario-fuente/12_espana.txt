@@ -1,0 +1,292 @@
+## Lomo a la sal
+@ espana carne 4p 50m 250k 10/0/40 f huevo
+> 800 g cinta de lomo de cerdo en una pieza | 1,5 kg sal gruesa | 1 clara de huevo | 1 rama de romero
+t 5m: Mezcla sal, clara y romero picado con un poco de agua.
+t 3m: Cubre el lomo con la sal en un recipiente que quepa en la cesta.
+f 35m 180: Hornea.
+w 10m: Rompe la costra, deja reposar y corta en lonchas finas.
+
+## Secreto ibérico a la plancha
+@ espana carne 4p 15m 392k 32/0/26 g -
+> 600 g secreto ibérico | sal en escamas
+g 3m max cerrada: Precalienta la plancha cerrada.
+g 8m max cerrada: Haz el secreto sin moverlo.
+w 3m: Reposa, corta en tiras y pon sal en escamas.
+
+## Pinchos morunos
+@ espana carne 4p 12h20 280k 16/2/32 mg -
+> 600 g magro de cerdo en dados | 2 dientes de ajo | 1 cdta comino | 1 cdta pimentón | 1/2 cdta cúrcuma | 1 cdta orégano | 30 g aceite de oliva | 1/2 limón | sal
+m 10s - v6: Tritura ajo, especias, aceite, limón y sal.
+w 12h: Marina la carne en la nevera y ensártala en brochetas cortas.
+g 8m max cerrada: Hazlas en la plancha en dos tandas.
+
+## Flamenquines
+@ espana carne 4p 30m 400k 16/22/42 f gluten,huevo
+> 8 filetes finos de lomo de cerdo | 8 lonchas de jamón serrano | 40 g harina | 2 huevos | 80 g pan rallado | aceite en espray
+t 12m: Pon jamón sobre cada filete, enrolla apretado y pásalo por harina, huevo y pan.
+f 14m 190: Pulveriza aceite y hazlos en tandas, girándolos a mitad.
+
+## San Jacobos
+@ espana carne 4p 25m 286k 14/20/20 f gluten,huevo,lacteos
+> 8 lonchas de jamón cocido | 4 lonchas de queso | 30 g harina | 2 huevos | 80 g pan rallado | aceite en espray
+t 10m: Haz 4 sándwiches de jamón y queso y pásalos por harina, huevo y pan.
+f 10m 190: Pulveriza aceite y hazlos, vuelta a mitad.
+
+## Carne con tomate
+@ espana carne 4p 1h20 352k 16/14/38 m sulfitos
+> 700 g ternera para guisar en dados | 600 g tomate triturado | 1 cebolla | 1 pimiento verde | 2 dientes de ajo | 40 g aceite de oliva | 100 ml vino blanco | sal
+m 5s - v5: Pica cebolla, pimiento y ajo.
+m 8m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mambomix: Añade la carne.
+m 1h 98 v1 mambomix: Añade vino, tomate y sal y cuece sin vaso medidor.
+
+## Magro con tomate
+@ espana carne 4p 1h 354k 18/12/36 m -
+> 700 g magro de cerdo en dados | 600 g tomate triturado | 1 cebolla | 1 pimiento verde | 2 dientes de ajo | 40 g aceite de oliva | sal
+m 5s - v5: Pica cebolla, pimiento y ajo.
+m 8m 120 v1: Sofríe con el aceite.
+m 6m 120 v1 mambomix: Añade el magro.
+m 40m 98 v1 mambomix: Añade el tomate y la sal y cuece.
+
+## Manitas de cerdo
+@ espana carne 4p 3h 352k 24/8/26 m gluten
+> 4 manitas de cerdo partidas | 1 cebolla | 2 dientes de ajo | 60 g jamón | 1 cdta pimentón | 1 guindilla | 200 g tomate triturado | 1 cda harina | 30 g aceite de oliva | agua | sal
+m 2h30 98 v0: Cuece las manitas con media cebolla y agua justa para cubrir, sin pasar de 2,3 L; guarda 300 ml de caldo.
+m 5s - v5: Lava la jarra y pica la otra media cebolla, ajo y jamón.
+m 6m 120 v1: Sofríe con el aceite, la harina, el pimentón y la guindilla.
+m 25m 98 v1 mambomix: Añade tomate, caldo y manitas y cuece.
+
+## Oreja a la plancha
+@ espana carne 4p 2h20 210k 14/1/20 mg -
+> 2 orejas de cerdo limpias | 1 hoja de laurel | 3 dientes de ajo | 1 cdta pimentón | 1/2 guindilla | 20 g aceite de oliva | 1,5 l agua | sal
+m 2h 98 v0: Cuece las orejas con el agua, laurel y sal.
+t 5m: Escúrrelas y córtalas en tiras.
+g 6m max abierta: Hazlas en la plancha abierta hasta que se doren.
+m 3m 110 v1: Haz un refrito de ajo, guindilla y pimentón y riega la oreja.
+
+## Morcilla con piquillos
+@ espana carne 4p 20m 294k 22/14/10 mg -
+> 2 morcillas de Burgos | 8 pimientos del piquillo | 20 g aceite de oliva | sal
+m 10m 100 v1 mambomix: Confita los piquillos con el aceite y la sal.
+g 6m max cerrada: Haz la morcilla en rodajas gruesas en la plancha.
+t 1m: Sirve cada rodaja con un piquillo.
+
+## Chorizo a la sidra
+@ espana carne 4p 25m 366k 30/6/18 m sulfitos
+> 400 g chorizo fresco asturiano | 500 ml sidra natural
+m 20m 100 v1 mambomix: Cuece el chorizo en trozos con la sidra sin vaso medidor.
+t 1m: Sírvelo en cazuelitas con su jugo.
+
+## Lacón con grelos
+@ espana carne 4p 1h30 524k 28/30/38 m -
+> 800 g lacón desalado | 500 g grelos | 4 patatas | 2 chorizos | 1,4 l agua | sal
+m 1h 98 v0: Cuece el lacón con el agua.
+m 30m 120 v0 vaporera: Pon patatas, grelos y chorizos en la vaporera sobre el lacón.
+t 2m: Sirve el lacón en lonchas con aceite y pimentón.
+
+## Cachopo
+@ espana carne 4p 35m 494k 22/24/50 f gluten,huevo,lacteos
+> 4 filetes grandes y finos de ternera | 4 lonchas de jamón serrano | 4 lonchas de queso | 40 g harina | 2 huevos | 100 g pan rallado | aceite en espray | sal
+t 10m: Haz dos cachopos poniendo jamón y queso entre dos filetes; pásalos por harina, huevo y pan.
+f 14m 190: Pulveriza aceite y haz uno cada vez, vuelta a mitad.
+
+## Pollo a la sidra
+@ espana carne 4p 50m 388k 20/16/36 m sulfitos
+> 1 kg pollo troceado | 2 manzanas | 1 cebolla | 330 ml sidra natural | 30 g aceite de oliva | sal
+m 8m 120 v1 mambomix: Dora el pollo salado con el aceite.
+m 6m 120 v1 mambomix: Añade la cebolla en juliana.
+m 30m 98 v1 mambomix: Añade sidra y manzana en gajos y cuece.
+
+## Albóndigas con sepia
+@ espana carne 4p 1h10 406k 22/16/36 mf gluten,huevo,moluscos,frutos_secos,sulfitos
+> 400 g carne picada mixta | 1 huevo | 30 g pan rallado | 400 g sepia en dados | 1 cebolla | 1 tomate | 150 g guisantes | 100 ml vino blanco | 20 g almendras | 1 diente de ajo | 30 g aceite de oliva | 300 ml caldo | sal
+t 10m: Mezcla carne, huevo, pan y sal y forma albóndigas.
+f 10m 190: Dóralas en tandas.
+m 10s - v8: Haz la picada con almendras y ajo; reserva.
+m 8m 120 v1: Sofríe cebolla y tomate picados con el aceite.
+m 20m 98 v1 mambomix: Añade sepia, vino y caldo.
+m 15m 98 v1 mambomix: Añade albóndigas, guisantes y la picada.
+
+## Escalivada con anchoas
+@ espana verdura 4p 45m 192k 12/14/7 f pescado
+> 2 pimientos rojos | 2 berenjenas | 1 cebolla | 12 anchoas | 30 g aceite de oliva | sal
+f 35m 200: Asa las verduras enteras en dos tandas.
+t 8m: Pélalas, córtalas en tiras y cúbrelas con anchoas y aceite.
+
+## Caldereta de langosta
+@ espana pescado 4p 50m 292k 12/16/30 m marisco,pescado,gluten,sulfitos
+> 1 langosta | 1 cebolla | 1 pimiento verde | 2 tomates | 2 dientes de ajo | 40 ml brandy | 40 g aceite de oliva | 1 l caldo de pescado | 4 rebanadas de pan tostado | sal
+t 4m: Trocea la langosta.
+m 5s - v5: Pica las verduras.
+m 10m 120 v1: Sofríe con el aceite.
+m 2m 120 v1: Añade el brandy.
+m 15m 100 v1: Añade el caldo y cuece.
+m 8m 95 v1 mambomix: Añade la langosta.
+t 1m: Sirve en cuencos sobre el pan tostado.
+
+## Patatas bravas
+@ espana verdura 4p 35m 270k 10/40/5 mf gluten
+> 800 g patatas | aceite en espray | 200 g tomate triturado | 20 g aceite de oliva | 1 diente de ajo | 10 g harina | 1 cdta pimentón picante | sal
+t 5m: Corta las patatas en dados irregulares.
+f 22m 200: Pulveriza aceite y hazlas, agitando dos veces.
+m 8m 100 v2: Sofríe ajo, harina y pimentón con el aceite y añade el tomate.
+m 30s - v8: Tritura la brava y sirve por encima.
+
+## Patatas a lo pobre
+@ espana verdura 4p 35m 298k 14/38/5 f -
+> 800 g patatas | 1 cebolla | 1 pimiento verde | 2 dientes de ajo | 60 g aceite de oliva | sal
+t 6m: Corta patatas en rodajas, cebolla y pimiento en juliana y lamina el ajo.
+f 25m 180: Mezcla todo con aceite y sal y ásalo, removiendo cada 8 minutos.
+
+## Patatas revolconas
+@ espana verdura 4p 40m 396k 24/36/9 mf -
+> 800 g patatas | 4 dientes de ajo | 2 cdas pimentón | 60 g aceite de oliva | 150 g panceta | 700 ml agua | sal
+f 12m 200: Haz la panceta en tiras hasta que esté crujiente (torreznos).
+m 25m 100 v1 cestillo: Cuece las patatas en el cestillo; reserva un vaso del agua.
+m 4m 110 v1: Vacía la jarra y fríe los ajos con el aceite; añade el pimentón al final.
+m 30s - v3 mariposa: Añade las patatas y un poco del agua y machaca.
+
+## Papas arrugadas con mojo
+@ espana verdura 4p 35m 242k 10/34/4 m sulfitos
+> 800 g papas pequeñas | 100 g sal gorda | 700 ml agua | 1/2 mojo picón (receta)
+m 30m 100 v1 cestillo: Cuece las papas en el cestillo con el agua y la sal.
+w 5m: Escúrrelas y deja que se arruguen al secarse.
+t 1m: Sírvelas con el mojo.
+
+## Pimientos de Padrón
+@ espana verdura 4p 10m 71k 5/5/1.5 g -
+> 400 g pimientos de Padrón | 20 g aceite de oliva | sal gorda
+t 1m: Mezcla los pimientos con el aceite.
+g 5m max abierta: Hazlos en la plancha abierta hasta que se ampollen.
+t 1m: Sala con sal gorda.
+
+## Pimientos del piquillo rellenos de bacalao
+@ espana pescado 4p 45m 296k 16/16/22 mo pescado,gluten,lacteos
+> 12 pimientos del piquillo | 300 g bacalao desalado | 300 ml bechamel (receta) | 4 piquillos más para la salsa | 100 ml nata | sal
+m 12m 120 v1 vaporera: Cuece el bacalao al vapor y desmígalo.
+m 10m 100 v4 mariposa: Haz la bechamel y mezcla con el bacalao.
+t 10m: Rellena los pimientos.
+m 3m 90 v8: Lava la jarra y haz la salsa con 4 piquillos y la nata.
+o 4m P80: Calienta los pimientos con la salsa en una fuente apta.
+
+## Berenjenas con miel
+@ espana verdura 4p 1h30 186k 6/30/3 f gluten,lacteos
+> 2 berenjenas | 300 ml leche | 60 g harina | aceite en espray | 40 g miel de caña | sal
+t 5m: Corta las berenjenas en bastones.
+w 1h: Déjalas en remojo en leche con sal.
+t 3m: Escúrrelas y enharínalas.
+f 12m 200: Pulveriza aceite y hazlas en tandas; riega con miel de caña.
+
+## Espárragos trigueros a la plancha
+@ espana verdura 4p 10m 73k 5/4/3 g -
+> 500 g espárragos trigueros | 20 g aceite de oliva | sal en escamas
+t 2m: Quita la parte dura y úntalos de aceite.
+g 5m max abierta: Hazlos en la plancha abierta.
+t 1m: Sala con escamas.
+
+## Alcachofas con almejas
+@ espana verdura 4p 35m 193k 9/14/14 m moluscos,gluten,sulfitos,pescado
+> 600 g alcachofas congeladas | 400 g almejas | 2 dientes de ajo | 1 cda harina | 100 ml vino blanco | 200 ml caldo de pescado | perejil | 30 g aceite de oliva
+m 5s - v5: Pica ajo y perejil.
+m 4m 110 v1: Sofríe con el aceite y la harina.
+m 15m 98 v1 mambomix: Añade vino, caldo y alcachofas.
+m 6m 120 v1 vaporera: Abre las almejas en la vaporera y junta todo.
+
+## Menestra de verduras
+@ espana verdura 4p 45m 218k 10/20/12 m -
+> 4 alcachofas | 200 g judías verdes | 150 g guisantes | 2 zanahorias | 200 g coliflor | 6 espárragos trigueros | 100 g jamón | 1 cebolla | 2 dientes de ajo | 30 g aceite de oliva | 700 ml agua | sal
+m 25m 120 v1 vaporera: Cuece toda la verdura al vapor; vacía la jarra.
+m 5s - v5: Pica cebolla y ajo.
+m 6m 120 v1: Sofríe con el aceite y el jamón.
+m 4m 100 v1 mambomix: Añade la verdura y mezcla con cuidado.
+
+## Habas con jamón
+@ espana verdura 4p 25m 218k 10/18/14 m sulfitos
+> 600 g habas tiernas congeladas | 100 g jamón en taquitos | 1 cebolla | 1 diente de ajo | 30 g aceite de oliva | 50 ml vino blanco | sal
+m 5s - v5: Pica cebolla y ajo.
+m 6m 120 v1: Sofríe con el aceite y el jamón.
+m 15m 98 v1 mambomix: Añade habas, vino y sal y cuece.
+
+## Guisantes con jamón
+@ espana verdura 4p 20m 225k 9/22/14 m -
+> 600 g guisantes | 100 g jamón en taquitos | 1 cebolla | 30 g aceite de oliva | 100 ml agua | sal
+m 5s - v5: Pica la cebolla.
+m 6m 120 v1: Sofríe con el aceite y el jamón.
+m 12m 98 v1 mambomix: Añade guisantes, agua y sal.
+
+## Acelgas rehogadas
+@ espana verdura 4p 30m 155k 7.5/18/4 m -
+> 800 g acelgas | 300 g patatas | 3 dientes de ajo | 30 g aceite de oliva | 1 cdta pimentón | 700 ml agua | sal
+m 20m 120 v1 vaporera: Cuece acelgas troceadas y patatas al vapor; vacía la jarra.
+m 4m 110 v1: Dora el ajo con el aceite; añade el pimentón.
+m 3m 100 v1 mambomix: Añade la verdura y rehoga.
+
+## Cardo con almendras
+@ espana verdura 4p 25m 176k 12/12/5 m frutos_secos,gluten
+> 800 g cardo cocido | 40 g almendras | 2 dientes de ajo | 1 cda harina | 300 ml caldo de verduras | 30 g aceite de oliva | sal
+m 10s - v8: Pica almendras y ajo.
+m 4m 110 v1: Sofríe con el aceite y la harina.
+m 5m 100 v2: Añade el caldo.
+m 10m 98 v1 mambomix: Añade el cardo y la sal.
+
+## Setas a la plancha
+@ espana verdura 4p 12m 107k 7.5/6/4 mg -
+> 500 g setas de cardo | 2 dientes de ajo | perejil | 30 g aceite de oliva | sal
+m 5s - v6: Pica ajo y perejil con el aceite.
+g 6m max abierta: Haz las setas en la plancha abierta.
+t 1m: Riégalas con el aceite de ajo y sal.
+
+## Escalivada
+@ espana verdura 4p 45m 174k 10/18/3 f -
+> 2 pimientos rojos | 2 berenjenas | 2 cebollas | 40 g aceite de oliva | sal
+f 35m 200: Asa las verduras enteras en dos tandas.
+t 8m: Pélalas, córtalas en tiras y aliña con aceite y sal.
+
+## Samfaina
+@ espana verdura 4p 50m 176k 12/14/3 m -
+> 1 cebolla | 1 pimiento rojo | 1 pimiento verde | 1 berenjena | 1 calabacín | 400 g tomate | 50 g aceite de oliva | sal
+t 6m: Corta todo en dados.
+m 10m 120 v1: Pocha cebolla y pimientos con el aceite.
+m 10m 120 v1 mambomix: Añade berenjena y calabacín.
+m 25m 100 v1 mambomix: Añade tomate rallado y sal.
+
+## Tumbet
+@ espana verdura 4p 55m 300k 16/34/5 mf -
+> 600 g patatas | 1 berenjena | 2 pimientos rojos | 300 g salsa de tomate (receta) | 60 g aceite de oliva | sal
+t 6m: Corta patatas y berenjena en rodajas y los pimientos en tiras.
+f 30m 190: Haz las verduras con aceite y sal en tandas.
+m 5m 100 v1: Calienta la salsa de tomate.
+t 4m: Monta capas de patata, berenjena y pimiento con tomate.
+
+## Calçots con romesco
+@ espana verdura 4p 30m 234k 18/14/4 f frutos_secos,gluten,sulfitos
+> 24 calçots o cebolletas tiernas | 1/2 salsa romesco (receta)
+f 15m 200: Asa los calçots en tandas hasta que la capa de fuera se queme.
+w 5m: Envuélvelos en papel de periódico para que suden.
+t 2m: Pélalos y mójalos en romesco.
+
+## Ensalada campera
+@ espana verdura 4p 40m 320k 16/30/14 m huevo,pescado,sulfitos
+> 600 g patatas | 2 huevos | 1 lata de atún | 2 tomates | 1 pimiento verde | 1/2 cebolla | 60 g aceitunas | 40 g aceite de oliva | 1 cda vinagre de vino | 700 ml agua | sal
+m 25m 120 v1 vaporera: Cuece patatas en dados y huevos al vapor.
+w 20m: Deja enfriar.
+t 8m: Mezcla con la verdura picada, atún, aceitunas y aliño.
+
+## Ensalada murciana
+@ espana verdura 4p 25m 219k 15/8/13 m huevo,pescado
+> 500 g tomate pelado en conserva | 2 huevos | 1 lata de atún | 1/2 cebolla | 60 g aceitunas negras | 40 g aceite de oliva | sal
+m 15m 120 v1 vaporera: Cuece los huevos al vapor.
+t 6m: Trocea el tomate y mézclalo con cebolla picada, atún, aceitunas, huevo y aceite.
+
+## Esgarraet
+@ espana verdura 4p 40m 189k 13/6/12 f pescado
+> 2 pimientos rojos | 200 g bacalao desalado | 2 dientes de ajo | 50 g aceite de oliva
+f 25m 200: Asa los pimientos, pélalos y córtalos en tiras.
+t 8m: Mezcla con el bacalao desmigado, ajo laminado y aceite.
+w 1h: Deja reposar para que se mezclen los sabores.
+
+## Remojón granadino
+@ espana verdura 4p 25m 249k 13/18/15 m pescado,huevo
+> 4 naranjas | 200 g bacalao desalado | 1 cebolleta | 60 g aceitunas negras | 2 huevos | 40 g aceite de oliva | 500 ml agua
+m 15m 120 v1 vaporera: Cuece huevos y bacalao al vapor.
+t 8m: Pela las naranjas en rodajas y mezcla con bacalao desmigado, cebolleta, aceitunas, huevo y aceite.

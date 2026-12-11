@@ -1,0 +1,334 @@
+## Gofres de Bruselas
+@ street postre 4p 1h20 559k 31/58/12 mf gluten,lacteos,huevo ~ Los gofres ligeros y rectangulares de Bélgica
+> 250 g harina | 300 ml leche | 80 g mantequilla | 20 g azúcar | 7 g levadura seca de panadería | 2 huevos | 1 cdta vainilla | 1 pizca de sal | azúcar glas | 100 ml nata montada | 200 g fresas
+m 3m 40 v2: Templa la leche con la mantequilla, el azúcar y la levadura.
+m 20s - v4: Añade la harina, las yemas, la vainilla y la sal y mezcla.
+w 45m: Deja reposar tapada.
+t 1m: Pasa la masa a un bol.
+m 4m - v4 mariposa: Lava y seca la jarra y monta las claras.
+t 2m: Mézclalas con cuidado con la masa.
+f 24m 190: Vierte la masa en moldes de silicona para gofres engrasados y hazlos en tandas de 2, unos 12 minutos, dándoles la vuelta a mitad.
+t 2m: Sirve con azúcar glas, nata y fresas.
+* Sin gofrera, los moldes de silicona en la freidora funcionan; quedan algo menos crujientes.
+
+## Waffles de Lieja
+@ street postre 8p 2h30 361k 17/46/6 mg gluten,lacteos,huevo ~ El gofre de masa de brioche con azúcar perlado, de Lieja
+> 300 g harina | 100 ml leche | 7 g levadura seca de panadería | 20 g azúcar | 2 huevos | 150 g mantequilla blanda | 1 cdta vainilla | 1 pizca de sal | 120 g azúcar perlado
+m 2m 37 v2: Templa la leche con el azúcar y la levadura.
+m 6m - v3 mambomix: Añade la harina, los huevos, la vainilla y la sal y amasa; añade la mantequilla en trozos mientras amasa.
+w 1h30: Deja levar.
+t 3m: Añade el azúcar perlado a mano.
+t 5m: Divide en 8 bolas.
+w 15m: Deja reposar.
+g 16m 180 cerrada: Hazlos sobre papel de horno de dos en dos, unos 4 minutos, hasta que el azúcar se caramelice.
+* Con la plancha salen con rayas en vez de cuadros, pero con el mismo sabor.
+
+## Bubble waffle
+@ street postre 4p 45m 406k 14/60/10 mf gluten,huevo,lacteos ~ El gofre de burbujas de los puestos de Hong Kong
+> 140 g harina | 15 g maicena | 1 cdta levadura química | 60 g azúcar | 2 huevos | 160 ml leche | 20 g mantequilla | 1 cdta vainilla | 240 g helado | fruta troceada
+m 1m 60 v1: Funde la mantequilla.
+m 20s - v4: Añade el resto de ingredientes de la masa y mezcla.
+w 15m: Deja reposar.
+f 24m 190: Vierte la masa en un molde de silicona de semiesferas engrasado, cubriendo también entre los huecos, y hazlo en tandas hasta que se dore.
+t 2m: Enróllalo en cono mientras está caliente y rellena con helado y fruta.
+
+## Taiyaki
+@ street postre 6p 50m 236k 4/43/7 mf gluten,huevo,lacteos ~ Los pastelitos con forma de pez de Japón
+> 150 g harina | 1 cdta levadura química | 30 g azúcar | 1 huevo | 150 ml leche | 15 g mantequilla | 200 g pasta de judía roja dulce
+m 1m 60 v1: Funde la mantequilla.
+m 20s - v4: Añade la harina, la levadura, el azúcar, el huevo y la leche y mezcla.
+w 10m: Deja reposar.
+f 24m 180: En moldes de silicona con forma de pez (o de magdalena), pon una capa de masa, una cucharada de pasta de judía y cubre con más masa; hazlos en tandas de unos 12 minutos.
+
+## Takoyaki
+@ street pescado 4p 45m 311k 15/30/14 mf gluten,huevo,moluscos,soja,pescado ~ Las bolitas de pulpo de los puestos de Osaka
+> 120 g harina | 1 huevo | 400 ml caldo dashi | 1 cdta salsa de soja | 150 g pulpo cocido en dados | 2 cebolletas | jengibre encurtido | salsa takoyaki | 60 g mayonesa japonesa | copos de bonito seco | alga aonori | aceite en espray
+m 20s - v4: Mezcla la harina, el huevo, el dashi y la soja hasta tener una masa muy líquida.
+t 3m: Pica la cebolleta y el jengibre.
+f 30m 200: Engrasa bien un molde de silicona de semiesferas, llénalo de masa, pon pulpo, cebolleta y jengibre en cada hueco y hornea en tandas hasta que cuajen; dales la vuelta para dorar.
+t 2m: Sirve con salsa takoyaki, mayonesa, copos de bonito y aonori.
+* Sin la plancha de agujeros no quedan redondas del todo, pero el sabor es el mismo.
+
+## Yakitori
+@ street carne 4p 40m 284k 12/14/30 mg soja,gluten,sulfitos ~ Las brochetas de pollo de las tabernas japonesas
+> 600 g contramuslos de pollo en dados | 4 cebolletas (la parte blanca) | brochetas de bambú | 80 ml salsa de soja | 80 ml mirin | 30 ml sake (opcional) | 30 g azúcar
+m 10m 100 v2: Reduce la soja, el mirin, el sake y el azúcar sin cubilete hasta que espese un poco.
+t 10m: Ensarta el pollo alternando con trozos de cebolleta.
+g 10m 200 cerrada: Haz las brochetas en dos tandas.
+t 2m: Píntalas con la salsa.
+g 2m max abierta: Dales un último golpe para que la salsa se pegue.
+
+## Pollo karaage
+@ street carne 4p 50m 374k 22/15/29 mf soja,gluten,sulfitos,huevo ~ El pollo frito japonés de los izakaya
+> 600 g contramuslos de pollo en trozos | 2 cdas salsa de soja | 1 cda sake o mirin | 1 trozo de jengibre | 1 diente de ajo | 60 g fécula de patata o maicena | aceite en espray | 1 limón | 40 g mayonesa japonesa
+m 5s - v6: Pica el ajo y el jengibre y mézclalos con la soja y el sake.
+w 30m: Marina el pollo.
+t 5m: Escúrrelo y rebózalo en la fécula.
+f 16m 200: Pulveriza aceite y hazlo en tandas, girando a mitad.
+t 1m: Sirve con limón y mayonesa.
+
+## Gua bao de tofu crujiente
+@ street verdura 4p 3h 306k 10/48/6 mf gluten,soja,sesamo ~ La versión vegetal del bollo al vapor taiwanés
+> 250 g harina | 130 ml agua templada | 20 g azúcar | 4 g levadura seca de panadería | 1 cdta levadura química | 15 g aceite de girasol | 1 pizca de sal | 1 l agua | 400 g tofu firme | 2 cdas salsa de soja | 40 g maicena | aceite en espray | 3 cdas salsa hoisin | 1 zanahoria | 1 pepino | cilantro | 1 cdta sésamo
+m 2m 37 v2: Templa el agua con el azúcar y la levadura.
+m 4m - v3 mambomix: Añade la harina, la levadura química, el aceite y la sal y amasa.
+w 1h: Deja levar.
+t 15m: Divide en 8, estira óvalos, píntalos con aceite, dóblalos sobre un palillo engrasado y ponlos sobre papel.
+w 30m: Deja levar otra vez.
+m 15m 120 v1 vaporera: Lava la jarra, pon el agua y cuece los bao al vapor en dos pisos.
+t 5m: Corta el tofu en lonchas gruesas, mójalo en soja y rebózalo en maicena.
+f 15m 200: Pulveriza aceite y hazlo hasta que cruja.
+t 3m: Rellena con el tofu, hoisin, zanahoria y pepino en tiras, cilantro y sésamo.
+
+## Jianbing
+@ street masa 4p 40m 249k 9/32/10 mfo gluten,huevo,soja,sesamo ~ La crepe de desayuno de las calles de Pekín
+> 120 g harina | 200 ml agua | sal | 4 obleas de wonton | aceite en espray | 4 huevos | 2 cdas salsa hoisin | 1 cda salsa de chile | 2 cebolletas | cilantro | 1 cdta sésamo | 4 hojas de lechuga
+m 20s - v4: Mezcla la harina, el agua y la sal.
+w 10m: Deja reposar.
+f 6m 190: Haz las obleas de wonton con aceite en espray hasta que crujan.
+o 4m P100: Haz 4 crepes de una en una: extiende un cucharón en un plato llano engrasado y calienta 1 minuto.
+o 4m P80: Casca un huevo sobre cada crepe, extiéndelo, pincha la yema y calienta 1 minuto hasta que cuaje.
+t 4m: Pinta con hoisin y salsa de chile, pon cebolleta, cilantro, sésamo, lechuga y la oblea crujiente y dobla.
+
+## Baozi de cerdo
+@ street masa 4p 2h40 532k 20/66/22 m gluten,soja,moluscos,sesamo ~ Los bollos rellenos al vapor de los desayunos chinos
+> 300 g harina | 160 ml agua templada | 20 g azúcar | 5 g levadura seca de panadería | 10 g aceite de girasol | 1 pizca de sal | 300 g carne picada de cerdo | 150 g col china | 2 cebolletas | 1 trozo de jengibre | 2 cdas salsa de soja | 1 cda salsa de ostras | 1 cdta aceite de sésamo | 1 cdta azúcar para el relleno | 1 l agua
+m 2m 37 v2: Templa el agua con el azúcar y la levadura.
+m 4m - v3 mambomix: Añade la harina, el aceite y la sal y amasa.
+w 1h: Deja levar.
+m 20s - v4: Lava la jarra, pica la col, la cebolleta y el jengibre y mézclalos con la carne, la soja, las ostras, el sésamo y el azúcar.
+t 25m: Divide la masa en 12, estira discos, rellena y cierra con pliegues arriba.
+w 20m: Deja levar sobre papel.
+m 18m 120 v1 vaporera: Lava la jarra, pon el agua y cuécelos al vapor en dos pisos.
+
+## Rollitos de primavera
+@ street verdura 4p 45m 306k 10/48/6 mf gluten,soja,sesamo ~ Los rollitos crujientes de los puestos asiáticos
+> 12 obleas de rollito de primavera | 50 g fideos de arroz finos | 150 g col | 1 zanahoria | 100 g brotes de soja | 3 cebolletas | 2 setas shiitake | 1 diente de ajo | 15 g aceite de girasol | 1 cda salsa de soja | 1 cdta aceite de sésamo | aceite en espray | salsa agridulce
+t 2m: Remoja los fideos en agua caliente 10 minutos y escúrrelos.
+m 4s - v4: Pica la col, la zanahoria, la cebolleta, las setas y el ajo.
+m 4m 120 v1 mariposa: Saltea con el aceite, la soja y el sésamo; añade los fideos y los brotes y deja enfriar.
+t 15m: Rellena las obleas y enróllalas apretadas cerrando los lados.
+f 14m 200: Pulveriza aceite y hazlos en tandas, girando a mitad.
+t 1m: Sirve con salsa agridulce.
+
+## Dim sum siu mai
+@ street carne 4p 50m 338k 14/30/23 m gluten,soja,marisco,moluscos,sesamo ~ Las cestitas abiertas de los salones de dim sum de Cantón
+> 24 obleas de wonton | 250 g carne picada de cerdo | 150 g gambas peladas | 3 setas shiitake | 1 cebolleta | 1 trozo de jengibre | 1 cda salsa de soja | 1 cda salsa de ostras | 1 cdta aceite de sésamo | 1 cdta maicena | 1 cdta azúcar | 1 zanahoria | 800 ml agua
+m 10s - v5: Pica las setas, la cebolleta, el jengibre y la mitad de las gambas.
+m 20s - v3 mambomix: Añade la carne, el resto de gambas en trozos, la soja, las ostras, el sésamo, la maicena y el azúcar y mezcla.
+t 20m: Pon relleno en cada oblea, aprieta como una cestita abierta y decora con zanahoria muy picada.
+m 14m 120 v1 vaporera: Lava la jarra, pon el agua y cuécelos al vapor sobre papel en dos pisos.
+
+## Pad see ew
+@ street arroz 4p 30m 444k 12/57/27 m soja,gluten,moluscos,huevo ~ Los fideos anchos salteados de los puestos de Bangkok
+> 250 g fideos de arroz anchos secos | 300 g pollo en tiras | 200 g brócoli | 2 huevos | 2 dientes de ajo | 2 cdas salsa de soja oscura | 1 cda salsa de soja | 1 cda salsa de ostras | 1 cdta azúcar | 30 g aceite de girasol
+t 3m: Remoja los fideos en agua caliente hasta que estén flexibles y escúrrelos.
+m 4s - v6: Pica el ajo.
+m 5m 120 v1 mariposa: Saltea el pollo con el ajo y la mitad del aceite.
+m 3m 100 v1 mariposa: Añade los huevos batidos y deja que cuajen.
+m 4m 120 v1 mariposa: Añade el brócoli en trozos y el resto del aceite.
+m 4m 120 v1 mariposa: Añade los fideos, las salsas y el azúcar y mezcla hasta que se tuesten un poco.
+* En casa no hay humo de wok, pero el sabor se parece mucho.
+
+## Pad kra pao
+@ street carne 4p 25m 527k 23/45/35 mf moluscos,soja,gluten,pescado,huevo ~ El salteado de albahaca con huevo frito, comida diaria en Tailandia
+> 500 g carne picada de pollo o cerdo | 4 dientes de ajo | 4 chiles tailandeses | 2 chalotas | 1 cda salsa de ostras | 1 cda salsa de soja | 1 cda salsa de pescado | 1 cdta azúcar | 1 manojo de albahaca | 4 huevos | 30 g aceite de girasol | 600 g arroz jazmín cocido
+m 5s - v6: Pica el ajo, los chiles y las chalotas.
+m 3m 120 v1: Sofríe con la mitad del aceite.
+m 6m 120 v1 mariposa: Añade la carne.
+m 2m 110 v1 mariposa: Añade las salsas y el azúcar y, al final, la albahaca.
+f 7m 190: Haz los huevos en un molde con el resto del aceite hasta que los bordes crujan.
+t 2m: Sirve con el arroz y el huevo encima.
+
+## Roti de plátano
+@ street postre 4p 2h 463k 15/70/12 mg gluten,huevo,lacteos ~ El crepe de plátano de los carritos de Tailandia
+> 250 g harina | 3 huevos | 100 ml agua | 1 cda azúcar | 1 pizca de sal | 50 g mantequilla | 2 plátanos | 60 g leche condensada
+m 2m - v3 mambomix: Amasa la harina, 1 huevo, el agua, el azúcar, la sal y 15 g de mantequilla.
+w 1h30: Deja reposar dividida en 4 bolas untadas de mantequilla.
+t 5m: Estira cada bola muy fina, pon plátano en rodajas y un poco del resto de huevo batido en el centro y dobla en cuadrado.
+g 12m 200 abierta: Cocínalos de uno en uno con la mantequilla, 1 o 2 minutos por lado.
+t 2m: Córtalos en cuadrados y riega con leche condensada.
+
+## Momos
+@ street masa 4p 1h10 404k 12/52/22 m gluten,sesamo ~ Las empanadillas al vapor de Nepal y el Tíbet
+> 250 g harina | 130 ml agua | sal | 300 g carne picada de pollo | 1 cebolla | 2 dientes de ajo | 1 trozo de jengibre | cilantro | 1 cdta comino | 1 cdta garam masala | 15 g aceite de girasol | 800 ml agua para el vapor | 2 tomates | 1 chile | 1 diente de ajo para la salsa | 1 cda sésamo tostado
+m 1m - v3 mambomix: Amasa la harina, el agua y la sal; reserva tapada.
+m 10s - v5: Lava la jarra y pica la cebolla, el ajo, el jengibre y el cilantro.
+m 15s - v3: Añade la carne, las especias, el aceite y sal y mezcla.
+t 25m: Estira discos de 8 cm, rellena y cierra con pliegues.
+m 15m 120 v1 vaporera: Lava la jarra, pon el agua y cuécelos al vapor en dos pisos.
+m 20s - v7: Vacía el agua y tritura los tomates, el chile, el ajo, el sésamo y sal para la salsa.
+
+## Samosas de patata
+@ street verdura 4p 1h15 437k 17/62/9 mf gluten ~ Las empanadillas triangulares de la India
+> 200 g harina | 40 g aceite de girasol | 80 ml agua | 1/2 cdta comino en grano | sal | 500 g patatas | 100 g guisantes | 600 ml agua para el vapor | 1 trozo de jengibre | 1 chile verde | 1 cdta comino molido | 1 cdta garam masala | 1 limón | cilantro | 15 g aceite para el relleno | aceite en espray
+m 1m - v3 mambomix: Amasa la harina, el aceite, el agua, el comino en grano y sal hasta tener una masa firme; reserva.
+m 25m 120 v1 vaporera: Lava la jarra, pon el agua y cuece las patatas en dados y los guisantes en la vaporera.
+m 5s - v6: Vacía la jarra y pica el jengibre y el chile.
+m 2m 120 v1: Sofríe con el aceite y las especias.
+m 20s - v2 mariposa: Añade la patata, los guisantes, el zumo de limón, el cilantro y sal y mezcla dejando trozos.
+t 20m: Divide la masa en 6, estira óvalos, córtalos por la mitad, forma conos, rellena y cierra.
+f 18m 180: Pulveriza aceite y hazlas en dos tandas, girando a mitad.
+
+## Pani puri
+@ street verdura 4p 35m 303k 7/51/9 m gluten ~ Las bolitas huecas con agua especiada de la India
+> 24 puris listos para rellenar | 300 g patatas | 600 ml agua | 200 g garbanzos cocidos | 1/2 cebolla roja | 1 manojo de menta | 1 manojo de cilantro | 1 chile verde | 1 trozo de jengibre | 1 limón | 1 cdta comino tostado | 1 cdta chaat masala | sal | 600 ml agua fría | 60 g chutney de tamarindo
+m 25m 120 v1 vaporera: Pon el agua y cuece las patatas en dados en la vaporera.
+m 30s - v8: Vacía la jarra y tritura la menta, el cilantro, el chile, el jengibre, el zumo de limón, las especias, sal y el agua fría; cuela y enfría.
+t 5m: Mezcla la patata, los garbanzos y la cebolla picada con sal y chaat masala.
+t 5m: Haz un agujero en cada puri, rellena, añade chutney y llénalo de agua especiada justo antes de comerlo de un bocado.
+
+## Vada pav
+@ street verdura 4p 50m 428k 12/67/13 mf mostaza,gluten,sulfitos ~ La hamburguesa de patata de Bombay
+> 500 g patatas | 600 ml agua | 2 dientes de ajo | 1 trozo de jengibre | 2 chiles verdes | 1 cdta mostaza en grano | 1/2 cdta cúrcuma | hojas de curri (opcional) | cilantro | 15 g aceite de girasol | sal | 100 g harina de garbanzo | 1/2 cdta guindilla | 1 pizca de bicarbonato | 120 ml agua para el rebozado | 4 panecillos tiernos | chutney verde | aceite en espray
+m 25m 120 v1 vaporera: Pon el agua y cuece las patatas en dados en la vaporera.
+m 5s - v6: Vacía la jarra y pica el ajo, el jengibre y los chiles.
+m 2m 120 v1: Sofríe con el aceite, la mostaza, la cúrcuma y las hojas de curri.
+m 20s - v3: Añade las patatas, el cilantro y sal y aplasta.
+t 8m: Forma 4 bolas aplastadas.
+m 10s - v4: Lava la jarra y mezcla la harina de garbanzo, la guindilla, el bicarbonato, sal y el agua.
+t 2m: Pasa las bolas por la masa.
+f 14m 200: Ponlas sobre papel, pulveriza aceite y hazlas hasta que se doren.
+t 2m: Abre los panecillos, unta el chutney y pon una bola en cada uno.
+
+## Pav bhaji
+@ street verdura 4p 50m 484k 16/72/13 mg lacteos,gluten ~ El puré de verduras especiado con pan de las playas de Bombay
+> 400 g patatas | 150 g coliflor | 100 g guisantes | 1 pimiento verde | 2 cebollas | 3 tomates | 3 dientes de ajo | 1 trozo de jengibre | 2 cdas pav bhaji masala (o garam masala con pimentón) | 60 g mantequilla | 1 limón | cilantro | 300 ml agua | sal | 8 panecillos tiernos
+m 5s - v5: Pica una cebolla, el pimiento, el ajo y el jengibre.
+m 6m 120 v1: Sofríe con 30 g de mantequilla.
+m 2m 110 v1: Añade los tomates troceados y las especias.
+m 25m 100 v1: Añade las patatas, la coliflor y los guisantes en trozos, el agua y sal.
+m 10s - v4: Aplasta hasta tener un puré rústico.
+g 4m 200 cerrada: Tuesta los panecillos untados con el resto de la mantequilla.
+t 2m: Sirve el puré con la otra cebolla picada, cilantro, limón y los panes.
+
+## Kati roll de pollo
+@ street carne 4p 2h45 546k 22/45/42 mgo gluten,lacteos,huevo ~ El enrollado de huevo y pollo de los puestos de Calcuta
+> 500 g pechuga de pollo en tiras | 150 g yogur natural | 1 cdta garam masala | 1 cdta pimentón | 1/2 cdta cúrcuma | 1 diente de ajo | 1 trozo de jengibre | 1 limón | 15 g aceite de girasol | sal | menta | cilantro | 1 chile verde | 4 parathas (o tortillas de trigo) | 4 huevos | 1 cebolla roja
+m 10s - v6: Tritura el ajo, el jengibre, 100 g de yogur, las especias, el zumo de limón, el aceite y sal.
+w 2h: Marina el pollo.
+g 10m 200 cerrada: Haz el pollo en dos tandas.
+m 20s - v7: Lava la jarra y tritura la menta, el cilantro, el chile y el resto del yogur.
+o 6m P80: Bate cada huevo, extiéndelo sobre una paratha en un plato y calienta 1 minuto y medio hasta que cuaje; de una en una.
+g 4m 200 abierta: Tuesta las parathas por la cara sin huevo.
+t 3m: Rellena con el pollo, la cebolla en aros y la salsa verde y enrolla.
+
+## Bunny chow de puesto
+@ street legumbre 4p 50m 715k 15/120/25 m gluten ~ La versión de alubias de los puestos de Durban, dentro de pan de molde
+> 1 pan de molde grande sin cortar | 500 g alubias pintas cocidas | 1 cebolla | 2 tomates | 2 dientes de ajo | 1 trozo de jengibre | 2 cdas curri en polvo | 1 cdta garam masala | 1 rama de canela | 1 patata | 300 ml agua | 30 g aceite de girasol | cilantro | 1 zanahoria | sal
+m 5s - v5: Pica la cebolla, el ajo y el jengibre.
+m 6m 120 v1: Sofríe con el aceite y la canela.
+m 2m 110 v1: Añade el curri, el garam masala y el tomate troceado.
+m 25m 100 v1 mariposa: Añade las alubias, la patata en dados, el agua y sal.
+t 5m: Corta el pan en 4 trozos y vacíalos dejando paredes gruesas.
+t 3m: Rellena con el curri, pon cilantro y zanahoria rallada y tapa con la miga.
+
+## Pinchos de cordero
+@ street carne 4p 2h20 299k 19/2/30 mg sesamo ~ Al estilo de los puestos nocturnos de Xinjiang: mucho comino y guindilla
+> 600 g pierna de cordero en dados pequeños | 1 cda comino en grano | 1 cdta guindilla en copos | 1 cdta pimentón | 1/2 cebolla | 15 g aceite de girasol | sal | 1 cdta sésamo | brochetas
+m 10s - v7: Tritura media cucharada de comino con la cebolla, el aceite, el pimentón y sal.
+w 2h: Marina el cordero.
+t 8m: Ensártalo en brochetas.
+g 8m max cerrada: Haz las brochetas en dos tandas.
+t 1m: Espolvorea el resto del comino machacado, la guindilla y el sésamo.
+
+## Arayes
+@ street carne 4p 30m 478k 26/36/25 mg gluten,lacteos ~ Las pitas rellenas de carne a la brasa del Líbano
+> 400 g carne picada de cordero o ternera | 1/2 cebolla | perejil | 1 cdta pimienta de Jamaica | 1/2 cdta canela | 1 cdta pimentón | sal | 4 panes de pita | 15 g aceite de oliva | 150 g yogur natural
+m 5s - v6: Pica la cebolla y el perejil.
+m 20s - v3 mambomix: Añade la carne, las especias y sal y mezcla.
+t 5m: Abre las pitas, rellena con una capa fina de carne y aprieta; pinta por fuera con aceite.
+g 10m 200 cerrada: Hazlas de dos en dos hasta que la carne esté hecha y el pan cruja.
+t 2m: Córtalas en triángulos y sirve con yogur.
+
+## Sabich
+@ street verdura 4p 40m 401k 17/48/14 mf gluten,huevo,sesamo ~ La pita de berenjena y huevo de Tel Aviv
+> 2 berenjenas | aceite en espray | 4 huevos | 600 ml agua | 4 panes de pita | 3 cdas tahini | 1 limón | 2 tomates | 1 pepino | perejil | 2 cdas amba (o chutney de mango) | sal
+t 3m: Corta las berenjenas en rodajas gruesas y sálalas.
+f 18m 200: Pulveriza aceite y ásalas en tandas hasta que estén tiernas y doradas.
+m 12m 120 v1 vaporera: Pon el agua y cuece los huevos al vapor; enfríalos y pélalos.
+m 10s - v4: Vacía la jarra y mezcla el tahini con el zumo de limón, 3 cucharadas de agua y sal.
+t 3m: Pica el tomate, el pepino y el perejil en dados pequeños con sal.
+t 3m: Rellena las pitas con berenjena, huevo en rodajas, ensalada, amba y tahini.
+
+## Manakish de zaatar
+@ street masa 4p 1h40 470k 22/59/9 mf gluten,sesamo ~ El pan plano con zaatar de los hornos de barrio libaneses
+> 300 g harina | 180 ml agua templada | 4 g levadura seca de panadería | 1 cdta azúcar | 1 cdta sal | 15 g aceite de oliva | 4 cdas zaatar | 60 ml aceite de oliva para cubrir | 2 tomates | 1 pepino | menta
+m 2m 37 v2: Templa el agua con el azúcar y la levadura.
+m 3m - v3 mambomix: Añade la harina, la sal y 15 g de aceite y amasa.
+w 1h: Deja levar.
+t 8m: Divide en 4 y estira discos; mezcla el zaatar con el aceite y extiéndelo encima dejando borde.
+f 24m 200: Hornéalos de uno en uno, unos 6 minutos.
+t 2m: Sirve con tomate, pepino y menta.
+
+## Börek de queso
+@ street masa 6p 1h10 317k 21/20/12 mf gluten,lacteos,huevo,sesamo ~ El hojaldre de capas relleno de queso de los desayunos turcos
+> 6 láminas de pasta filo | 250 g queso feta | perejil | 150 g yogur natural | 2 huevos | 50 ml leche | 50 ml aceite de girasol | 1 cdta sésamo | 1 cdta semillas de neguilla
+m 10s - v4: Mezcla 1 huevo, el yogur, la leche y el aceite.
+t 2m: En un bol, mezcla el feta desmenuzado con el perejil picado.
+t 12m: En un molde de 18 cm, pon capas de filo arrugadas, pintadas con la salsa y con queso entre medias; termina con filo.
+t 1m: Pinta con el otro huevo batido y pon sésamo y neguilla.
+f 30m 170: Hornea hasta que esté dorado.
+w 10m: Deja templar antes de cortar.
+
+## Simit
+@ street masa 6p 2h10 427k 15/62/11 mf gluten,sesamo ~ El aro de pan con sésamo de los vendedores de Estambul
+> 400 g harina | 230 ml agua templada | 6 g levadura seca de panadería | 1 cdta azúcar | 1 cdta sal | 20 g aceite de oliva | 80 g melaza de uva (o miel) | 100 ml agua | 120 g sésamo
+m 2m 37 v2: Templa el agua con el azúcar y la levadura.
+m 4m - v3 mambomix: Añade la harina, la sal y el aceite y amasa.
+w 1h: Deja levar.
+t 15m: Divide en 6, haz dos cordones con cada trozo, retuércelos y ciérralos en aro.
+t 5m: Pásalos por la melaza diluida en el agua y luego por el sésamo, apretando.
+w 20m: Deja reposar.
+f 30m 200: Hornea en dos o tres tandas hasta que estén muy dorados.
+
+## Lahmacun
+@ street masa 4p 1h45 490k 18/62/20 mf gluten ~ La pizza fina de carne de Turquía, para enrollar
+> 300 g harina | 180 ml agua | 3 g levadura seca de panadería | 1 cdta sal | 15 g aceite de oliva | 250 g carne picada de cordero | 1 cebolla | 1 tomate | 1/2 pimiento rojo | perejil | 1 cda pasta de pimiento (o tomate concentrado) | 1 cdta pimentón | 1/2 cdta comino | 1 limón | 1/2 cebolla roja
+m 3m - v3 mambomix: Amasa la harina, el agua, la levadura, la sal y el aceite.
+w 1h: Deja levar.
+m 10s - v6: Lava la jarra y tritura la cebolla, el tomate, el pimiento, el perejil, la pasta de pimiento, las especias y sal.
+m 10s - v3: Añade la carne cruda y mezcla.
+t 8m: Estira 4 discos muy finos y extiende la carne en capa fina hasta el borde.
+f 28m 200: Hornéalos de uno en uno, unos 7 minutos.
+t 2m: Sirve con limón, perejil y cebolla roja, y enróllalo.
+
+## Döner en bandeja
+@ street carne 4p 2h45 510k 22/43/35 mfg lacteos ~ La caja de döner con patatas de los kebabs alemanes
+> 600 g contramuslos de pollo o ternera en filetes finos | 300 g yogur natural | 3 dientes de ajo | 1 cdta pimentón | 1 cdta comino | 1 cdta orégano | 1/2 cdta canela | 20 g aceite de oliva | sal | 800 g patatas | aceite en espray | lechuga | 1 tomate | 1 cebolla | col lombarda | salsa picante
+m 10s - v6: Tritura 2 dientes de ajo, 150 g de yogur, las especias, el aceite y sal.
+w 2h: Marina la carne.
+t 5m: Corta las patatas en bastones.
+f 22m 200 patatas: Fríelas con aceite en espray.
+g 10m max cerrada: Haz la carne en tandas y córtala en tiras.
+m 10s - v5: Lava la jarra y mezcla el resto del yogur con el otro ajo y sal.
+t 3m: En bandejas, pon las patatas, la carne, la ensalada y las salsas.
+
+## Patatas loaded
+@ street carne 4p 45m 549k 37/36/18 f lacteos ~ Las patatas cargadas de los food trucks
+> 800 g patatas | aceite en espray | 1 cdta pimentón | sal | 150 g bacon en tiras | 150 g queso cheddar rallado | 100 g nata agria | 2 cebolletas | 1 jalapeño
+t 5m: Corta las patatas en gajos.
+f 25m 200 patatas: Fríelas con aceite en espray, pimentón y sal.
+f 6m 190 bacon: Haz el bacon hasta que cruja.
+t 2m: Pasa las patatas a un molde y pon el queso por encima.
+f 3m 190: Funde el queso.
+t 2m: Termina con bacon, nata agria, cebolleta y jalapeño.
+
+## Patatas fritas belgas con mayonesa
+@ street verdura 4p 45m 524k 36/43/7 mf huevo,mostaza,sulfitos ~ Las de cucurucho de Bélgica: doble cocción
+> 1 kg patatas harinosas | aceite en espray | sal | 1 huevo | 120 ml aceite de girasol | 1 cdta mostaza | 1 cda zumo de limón
+t 5m: Corta las patatas en bastones de 1 cm, lávalas y sécalas muy bien.
+f 15m 160: Primera cocción a temperatura baja con aceite en espray, hasta que estén tiernas.
+w 10m: Deja reposar.
+f 12m 200 patatas: Segunda cocción a tope hasta que estén doradas y crujientes.
+m 1m - v4: Pon el huevo, la mostaza, el limón y sal y añade el aceite en hilo por la boca hasta que emulsione.
+t 1m: Sirve en cucurucho con sal y la mayonesa.
+
+## Arepa de huevo
+@ street masa 4p 45m 330k 10/49/11 mf huevo ~ La arepa con huevo dentro del Caribe colombiano
+> 250 g harina de maíz precocida amarilla | 300 ml agua templada | 1 cdta azúcar | 1 cdta sal | 4 huevos | aceite en espray
+m 40s - v3: Mezcla la harina, el agua, el azúcar y la sal.
+t 8m: Forma 4 arepas finas de 12 cm.
+f 10m 200: Pulveriza aceite y hazlas hasta que se inflen un poco, girando a mitad.
+t 3m: Abre un bolsillo por el borde con un cuchillo, mete un huevo crudo en cada una y cierra el corte con un poco de masa.
+f 16m 190: Hornéalas de dos en dos hasta que el huevo cuaje dentro.

@@ -1,0 +1,251 @@
+## Salsa de pimienta
+@ clasicos salsa 4p 15m 180k 18/3/2 m lacteos,sulfitos
+> 20 g mantequilla | 1 chalota | 2 cdas pimienta verde en grano | 40 ml brandy | 200 ml nata para cocinar | 100 ml caldo de carne | sal
+m 5s - v5: Pica la chalota.
+m 3m 120 v1: Sofríe con la mantequilla y la pimienta.
+m 2m 120 v1: Añade el brandy sin el vaso medidor.
+m 8m 100 v1: Añade nata y caldo y cuece hasta que espese.
+
+## Chimichurri
+@ clasicos salsa 8p 5m 140k 15/1/0 m sulfitos
+> 30 g perejil | 1 cda orégano seco | 3 dientes de ajo | 1/2 guindilla | 120 ml aceite de oliva | 40 ml vinagre de vino | sal
+m 5s - v6: Pica ajo, guindilla y perejil.
+m 10s - v2: Añade el resto y mezcla.
+w 1h: Deja reposar para que coja sabor.
+
+## Mojo picón
+@ clasicos salsa 8p 5m 121k 13/1/0 m sulfitos
+> 2 pimientas palmeras o ñoras hidratadas | 4 dientes de ajo | 1 cdta comino | 1 cdta pimentón | 100 ml aceite de oliva | 40 ml vinagre de vino | sal gruesa
+m 10s - v7: Tritura ajos, pimientas, comino, pimentón y sal.
+m 30s - v5: Añade aceite y vinagre poco a poco hasta que emulsione.
+
+## Sofrito para guardar
+@ clasicos salsa 10p 45m 118k 10/6/1 m -
+> 3 cebollas | 2 pimientos rojos | 4 dientes de ajo | 500 g tomate triturado | 100 ml aceite de oliva | sal
+m 5s - v5: Pica cebolla, pimiento y ajo.
+m 20m 120 v1: Pocha con el aceite sin vaso medidor.
+m 20m 110 v1: Añade el tomate y la sal y cuece hasta que se concentre.
+t 3m: Reparte en tarros o en cubiteras y congela.
+
+## Pisto para guardar
+@ clasicos verdura 8p 50m 107k 7/9/2 m -
+> 2 cebollas | 2 pimientos | 2 calabacines | 1 berenjena | 400 g tomate triturado | 60 g aceite de oliva | sal | 1 cdta azúcar
+t 6m: Corta las verduras en dados.
+m 10m 120 v1: Pocha cebolla y pimiento con el aceite.
+m 10m 120 v1 mambomix: Añade calabacín y berenjena.
+m 25m 100 v1 mambomix: Añade tomate, sal y azúcar y cuece sin vaso medidor.
+
+## Crema pastelera
+@ clasicos postre 6p 12m 186k 6/28/5 m huevo,lacteos
+> 500 ml leche entera | 4 yemas de huevo | 100 g azúcar | 40 g maicena | piel de 1 limón | 1 cdta vainilla
+m 10s - v4: Mezcla todo menos la piel de limón.
+m 8m 90 v4: Añade la piel y cuece hasta que espese.
+w 1h: Pásala a un bol, quita la piel y tapa con film a piel.
+
+## Dulce de leche
+@ clasicos postre 12p 1h40 127k 3/22/3 m lacteos
+> 1 l leche entera | 300 g azúcar | 1/2 cdta bicarbonato
+m 1h30 100 v2: Cuece todo sin vaso medidor, con el cestillo encima para que no salpique.
+m 10m 100 v3 mariposa: Sigue hasta que tenga color tostado y espese.
+w 1h: Pásalo a tarros; espesa más al enfriar.
+
+## Mermelada de fresa
+@ clasicos postre 20p 35m 100k 0/25/0 m -
+> 1 kg fresas | 400 g azúcar | 1/2 limón (zumo)
+m 5s - v4: Trocea las fresas.
+m 30m 110 v1: Añade azúcar y limón y cuece sin vaso medidor, con el cestillo encima.
+t 3m: Envasa en caliente en tarros limpios y ciérralos boca abajo.
+
+## Mermelada de naranja amarga
+@ clasicos postre 20p 1h10 148k 0/37/0 m -
+> 1 kg naranjas amargas | 700 g azúcar | 1 limón | 300 ml agua
+t 15m: Pela las naranjas; corta la piel en tiras finas y quita las pepitas.
+m 20m 100 v1: Cuece las tiras de piel con el agua.
+m 45m 110 v1: Añade la pulpa, el azúcar y el zumo de limón y cuece sin vaso medidor.
+t 3m: Envasa en caliente.
+
+## Mermelada de tomate
+@ clasicos postre 15p 50m 120k 0/29/1 m -
+> 1 kg tomate maduro | 400 g azúcar | 1/2 limón (zumo) | 1 rama de canela
+m 5s - v4: Trocea los tomates.
+m 45m 110 v1: Añade el resto y cuece sin vaso medidor, con el cestillo encima.
+t 3m: Quita la canela y envasa en caliente.
+
+## Compota de manzana
+@ clasicos postre 6p 20m 112k 0/27/1 m -
+> 1 kg manzana | 50 g azúcar | 50 ml agua | 1/2 limón (zumo) | canela
+t 4m: Pela y trocea las manzanas.
+m 15m 100 v1: Cuece todo.
+m 20s - v5: Tritura un poco o déjala con tropezones.
+
+## Crema de cacao y avellanas
+@ clasicos postre 16p 15m 164k 12/11/3 m frutos_secos,lacteos
+> 200 g avellanas tostadas | 100 g azúcar | 30 g cacao puro | 150 g chocolate negro | 100 ml leche | 30 g aceite de girasol | pizca de sal
+m 20s - v10: Pulveriza el azúcar.
+m 1m - v9: Añade las avellanas y tritura hasta que suelten su aceite.
+m 5m 50 v4: Añade chocolate, cacao, leche, aceite y sal y mezcla.
+w 2h: Envasa; se conserva 2 semanas en la nevera.
+
+## Caramelo líquido
+@ clasicos postre 10p 10m 80k 0/20/0 o -
+> 200 g azúcar | 60 ml agua | unas gotas de limón
+t 1m: Pon todo en un bol de cristal apto para microondas.
+o 7m P100: Calienta y vigila desde el segundo 6: cuando esté dorado, sácalo con guantes.
+t 1m: Repártelo enseguida en los moldes; quema mucho.
+
+## Leche condensada casera
+@ clasicos postre 10p 12m 152k 4/24/5 m lacteos
+> 200 g leche en polvo | 150 g azúcar | 150 ml agua muy caliente | 30 g mantequilla
+m 20s - v10: Pulveriza el azúcar.
+m 6m 90 v4: Añade el resto y mezcla.
+w 2h: Envasa; espesa al enfriar.
+
+## Azúcar glas
+@ clasicos postre 20p 2m 40k 0/10/0 m -
+> 200 g azúcar | 1 cdta maicena
+m 30s - v10: Pulveriza; espera a que baje el polvo antes de abrir.
+
+## Pan rallado casero
+@ clasicos masa 10p 3m 113k 1/22/4 m gluten
+> 300 g pan duro en trozos
+m 20s - v8: Ralla el pan.
+m 10s - turbo: Dale un golpe de turbo si lo quieres más fino.
+
+## Mantequilla casera
+@ clasicos salsa 8p 8m 180k 20/0/0 m lacteos
+> 500 ml nata para montar muy fría | pizca de sal
+m 3m - v4 mariposa: Bate hasta que se separe la grasa del suero.
+t 4m: Escurre, lava la mantequilla con agua fría y amasa con la sal.
+
+## Pan de pueblo
+@ clasicos masa 10p 3h 185k 1/38/6 mf gluten
+> 500 g harina panadera | 320 ml agua | 10 g sal | 5 g levadura fresca
+m 1m 37 v2: Disuelve la levadura en el agua.
+m 4m - v3 mambomix: Añade harina y sal y amasa.
+m 1h30 50 v0: Fermenta en la jarra.
+t 5m: Forma una hogaza que quepa en la cesta y haz un corte.
+w 45m: Segunda fermentación tapada.
+f 30m 180: Hornea; los últimos 5 minutos dale la vuelta para dorar la base.
+
+## Panecillos de leche
+@ clasicos masa 10p 2h 209k 5/34/7 mf gluten,lacteos,huevo
+> 400 g harina de fuerza | 200 ml leche | 40 g mantequilla | 1 huevo | 40 g azúcar | 15 g levadura fresca | 6 g sal
+m 2m 37 v2: Templa la leche con la levadura y el azúcar.
+m 4m - v3 mambomix: Añade el resto y amasa.
+m 1h 50 v0: Fermenta.
+t 8m: Forma 10 bolas y ponlas en papel en la cesta.
+w 30m: Segunda fermentación.
+f 14m 170: Hornea pintados con leche.
+
+## Brioche
+@ clasicos masa 10p 3h 284k 12/36/8 mf gluten,huevo,lacteos
+> 400 g harina de fuerza | 3 huevos | 100 ml leche | 120 g mantequilla en dados | 60 g azúcar | 15 g levadura fresca | 6 g sal
+m 2m 37 v2: Templa la leche con la levadura.
+m 4m - v3 mambomix: Añade harina, huevos, azúcar y sal y amasa.
+m 4m - v3 mambomix: Añade la mantequilla en tres veces y sigue amasando.
+m 1h30 50 v0: Fermenta.
+t 5m: Forma y pon en un molde que quepa en la cesta.
+w 45m: Segunda fermentación.
+f 25m 160: Hornea; cubre con papel de aluminio si se dora.
+
+## Pan integral de semillas
+@ clasicos masa 10p 2h30 212k 4/36/8 mf gluten,sesamo
+> 350 g harina integral | 150 g harina de fuerza | 60 g semillas (girasol, lino y sésamo) | 340 ml agua | 10 g levadura fresca | 10 g sal
+m 1m 37 v2: Disuelve la levadura en el agua.
+m 5m - v3 mambomix: Añade harinas, semillas y sal y amasa.
+m 1h30 50 v0: Fermenta.
+t 4m: Forma una barra que quepa en la cesta.
+w 40m: Segunda fermentación.
+f 30m 170: Hornea.
+
+## Pan de centeno y cerveza
+@ clasicos masa 10p 2h30 197k 1/40/7 mf gluten
+> 250 g harina de centeno | 250 g harina de fuerza | 330 ml cerveza negra | 10 g levadura fresca | 1 cda miel | 10 g sal
+m 2m 37 v2: Templa la cerveza con la levadura y la miel.
+m 5m - v3 mambomix: Añade harinas y sal y amasa.
+m 1h30 50 v0: Fermenta.
+t 4m: Forma y pon en un molde que quepa en la cesta.
+w 40m: Segunda fermentación.
+f 32m 170: Hornea.
+
+## Pan sin gluten
+@ clasicos masa 8p 2h 204k 4/40/2 mf -
+> 400 g mezcla de harinas sin gluten panificable | 350 ml agua | 10 g levadura fresca | 1 cda psyllium | 30 g aceite de oliva | 8 g sal
+m 1m 37 v2: Disuelve la levadura en el agua.
+m 3m - v3 mambomix: Añade el resto y mezcla; queda una masa blanda.
+m 1h 50 v0: Fermenta.
+t 3m: Pásala a un molde engrasado que quepa en la cesta.
+f 35m 170: Hornea.
+* Usa harinas y levadura certificadas sin gluten y limpia bien la jarra antes.
+
+## Focaccia de romero
+@ clasicos masa 8p 2h30 252k 8/38/7 mf gluten
+> 400 g harina de fuerza | 300 ml agua | 7 g levadura fresca | 60 g aceite de oliva | 2 ramas de romero | sal gruesa
+m 1m 37 v2: Disuelve la levadura en el agua.
+m 4m - v3 mambomix: Añade harina, la mitad del aceite y sal fina y amasa.
+m 1h30 50 v0: Fermenta.
+t 5m: Extiende en un molde que quepa en la cesta y hunde los dedos.
+w 30m: Segunda fermentación; riega con el resto del aceite, romero y sal gruesa.
+f 18m 190: Hornea.
+
+## Pan de pita
+@ clasicos masa 8p 1h30 194k 2/38/6 mg gluten
+> 400 g harina | 240 ml agua templada | 7 g levadura fresca | 15 g aceite de oliva | 8 g sal
+m 4m - v3 mambomix: Amasa todo.
+m 1h 50 v0: Fermenta.
+t 8m: Divide en 8 bolas y estira discos finos.
+g 3m max abierta: Cocina cada pita en la plancha abierta, 1 minuto y medio por cada lado, hasta que se hinche.
+
+## Tortillas de trigo
+@ clasicos masa 8p 40m 200k 8/28/4 mg gluten
+> 300 g harina | 60 g aceite de girasol | 160 ml agua templada | 1 cdta levadura química | sal
+m 2m - v3 mambomix: Amasa todo.
+w 20m: Deja reposar tapada.
+t 6m: Haz 8 bolas y estíralas muy finas.
+g 2m max abierta: Cocina cada tortilla 1 minuto por lado; guárdalas tapadas con un paño.
+
+## Masa quebrada
+@ clasicos masa 8p 40m 242k 14/24/5 m gluten,lacteos,huevo
+> 250 g harina | 125 g mantequilla fría en dados | 1 huevo | 30 ml agua fría | pizca de sal
+m 15s - v6: Mezcla harina, mantequilla y sal hasta que parezca arena.
+m 20s - v4: Añade huevo y agua y mezcla lo justo.
+w 30m: Envuelve en film y enfría antes de usar.
+
+## Masa de empanada
+@ clasicos masa 8p 40m 324k 12/47/7 m gluten,sulfitos
+> 500 g harina | 100 ml aceite de oliva | 100 ml vino blanco | 100 ml agua | 1 cdta pimentón | sal
+m 1m 60 v2: Calienta aceite, vino, agua, pimentón y sal.
+m 1m - v3 mambomix: Añade la harina y amasa.
+w 30m: Deja reposar tapada.
+
+## Empanada de atún
+@ clasicos pescado 8p 1h10 434k 18/50/18 mf gluten,pescado,huevo,sulfitos
+> 1 masa de empanada | 3 latas de atún en aceite | 2 cebollas | 2 pimientos rojos | 200 g tomate frito | 2 huevos cocidos | 1 huevo para pintar
+m 5s - v4: Trocea cebolla y pimiento.
+m 20m 120 v1: Pocha con un poco del aceite del atún.
+m 1m - v1 mambomix: Añade tomate, atún escurrido y huevo picado y mezcla.
+t 15m: Haz dos empanadas pequeñas que quepan en la cesta, ciérralas y píntalas.
+f 25m 170: Hornea una cada vez.
+
+## Masa de empanadillas
+@ clasicos masa 6p 30m 257k 9/38/6 m gluten,sulfitos
+> 300 g harina | 50 ml aceite de oliva | 50 ml vino blanco | 70 ml agua templada | sal
+m 2m - v3 mambomix: Amasa todo.
+w 20m: Deja reposar tapada.
+t 8m: Estira fino y corta círculos de 10 cm.
+
+## Grisines
+@ clasicos masa 8p 1h20 176k 4/29/5 mf gluten,sesamo
+> 300 g harina | 170 ml agua | 30 g aceite de oliva | 5 g levadura fresca | 1 cdta sal | 2 cdas sésamo
+m 4m - v3 mambomix: Amasa todo menos el sésamo.
+m 45m 50 v0: Fermenta.
+t 10m: Haz tiras finas y rebózalas en sésamo.
+f 10m 180: Hornea en tandas hasta que estén crujientes.
+
+## Picos de pan
+@ clasicos masa 10p 1h30 144k 4/23/4 mf gluten
+> 300 g harina | 150 ml agua | 40 g aceite de oliva | 5 g levadura fresca | 6 g sal
+m 4m - v3 mambomix: Amasa todo.
+m 45m 50 v0: Fermenta.
+t 12m: Haz palitos pequeños.
+f 15m 160: Hornea en tandas hasta que estén secos y dorados.

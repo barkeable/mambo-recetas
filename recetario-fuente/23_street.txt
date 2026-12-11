@@ -1,0 +1,324 @@
+## Smash burger
+@ street carne 4p 20m 656k 40/42/32 mg gluten,lacteos,mostaza,sulfitos ~ La hamburguesa aplastada de los puestos americanos
+> 500 g carne picada de ternera con un 20 % de grasa | 4 lonchas de queso cheddar | 4 panes brioche | 1 cebolla | pepinillos | kétchup | mostaza | 20 g mantequilla | sal | pimienta
+m 3s - v5: Pica la cebolla.
+t 3m: Haz 8 bolas pequeñas de carne.
+g 8m max cerrada: Pon las bolas sobre papel de horno en la plancha caliente y cierra apretando fuerte; salpimienta y hazlas en dos tandas de unos 4 minutos.
+t 1m: Pon el queso sobre las carnes calientes, de dos en dos.
+g 2m max cerrada: Tuesta los panes untados con mantequilla.
+t 2m: Monta pan, dos carnes con queso, cebolla, pepinillo, kétchup y mostaza.
+
+## Tacos al pastor
+@ street carne 6p 4h40 426k 14/43/32 mgo sulfitos ~ El taco más famoso de Ciudad de México, sin trompo
+> 800 g cinta de lomo o presa de cerdo en filetes finos | 3 chiles guajillo | 1 chile ancho | 50 g pasta de achiote | 100 ml zumo de piña | 2 cdas vinagre de manzana | 2 dientes de ajo | 1 cdta comino | 1 cdta orégano | sal | 300 ml agua | 1/2 piña | 18 tortillas de maíz | 1 cebolla | cilantro | 2 limas
+m 10m 100 v1: Cuece los chiles sin semillas en el agua.
+m 1m - v8: Escurre dejando 50 ml de agua; añade el achiote, el zumo de piña, el vinagre, el ajo, el comino, el orégano y sal y tritura.
+w 4h: Marina la carne en la nevera.
+g 12m max cerrada: Haz la carne en tandas hasta que se tueste; córtala en trocitos.
+g 4m max cerrada: Haz la piña en rodajas.
+o 2m P100: Calienta las tortillas envueltas en un paño húmedo.
+t 3m: Sirve con piña, cebolla picada, cilantro y lima.
+
+## Bao de panceta
+@ street carne 4p 3h 657k 37/62/19 mf gluten,lacteos,soja,cacahuete ~ El bollo al vapor taiwanés que llenó los mercados gastronómicos
+> 250 g harina | 130 ml leche | 20 g azúcar | 4 g levadura seca de panadería | 1 cdta levadura química | 15 g aceite de girasol | 1 pizca de sal | 1 l agua | 400 g panceta en tiras gruesas | 3 cdas salsa hoisin | 1 cda salsa de soja | 1 cdta miel | 1 pepino | 2 cebolletas | 30 g cacahuetes picados | cilantro
+m 2m 37 v2: Templa la leche con el azúcar y la levadura.
+m 4m - v3 mambomix: Añade la harina, la levadura química, el aceite y la sal y amasa.
+w 1h: Deja levar.
+t 15m: Divide en 8, estira óvalos, píntalos con aceite, dóblalos sobre un palillo engrasado y ponlos sobre papel.
+w 30m: Deja levar otra vez.
+m 15m 120 v1 vaporera: Lava la jarra, pon el agua y cuece los bao al vapor en dos pisos.
+f 25m 190: Haz la panceta hasta que esté crujiente; píntala con hoisin, soja y miel los últimos 5 minutos.
+t 3m: Rellena con la panceta, pepino, cebolleta, cacahuetes y cilantro.
+
+## Falafel
+@ street legumbre 4p 12h45 333k 13/40/14 mf sesamo ~ Las croquetas de garbanzo de los puestos de Oriente Medio
+> 250 g garbanzos secos | 1/2 cebolla | 3 dientes de ajo | 1 manojo de perejil | 1 manojo de cilantro | 1 cdta comino | 1 cdta cilantro molido | 1/2 cdta bicarbonato | sal | aceite en espray | 3 cdas tahini | 1 limón
+w 12h: Remoja los garbanzos secos en mucha agua.
+m 10s - v7: Tritura la cebolla, el ajo y las hierbas.
+m 20s - v6: Añade los garbanzos escurridos crudos, las especias, el bicarbonato y sal y tritura hasta textura de cuscús.
+w 15m: Deja reposar en la nevera.
+t 10m: Forma 20 bolitas un poco aplastadas.
+f 15m 190: Pulveriza aceite y hazlos en tandas, girando a mitad.
+m 10s - v4: Lava la jarra y mezcla el tahini con el zumo de limón, 4 cucharadas de agua y sal.
+* Con garbanzos cocidos se deshacen: tienen que ser secos y solo remojados.
+
+## Gyros de pollo
+@ street carne 4p 2h40 602k 26/52/40 mfg gluten,lacteos ~ La pita griega con patatas dentro
+> 700 g contramuslos de pollo deshuesados | 2 dientes de ajo | 1 limón | 1 cdta orégano | 1 cdta pimentón | 1/2 cdta comino | 30 g aceite de oliva | sal | 300 g patatas | aceite en espray | 4 panes de pita | 1 tomate | 1 cebolla roja | 200 g yogur griego | 1/2 pepino | 1 diente de ajo para la salsa
+m 10s - v6: Tritura 2 dientes de ajo, el zumo de limón, el orégano, el pimentón, el comino, el aceite y sal.
+w 2h: Marina el pollo.
+t 3m: Corta las patatas en bastones.
+f 18m 200 patatas: Fríelas con aceite en espray.
+g 10m 200 cerrada: Haz el pollo en dos tandas y córtalo en tiras.
+m 4s - v5: Lava la jarra, pica el pepino y el otro ajo y mézclalos con el yogur y sal.
+g 2m 200 cerrada: Calienta las pitas.
+t 3m: Rellena con pollo, tomate, cebolla, unas patatas y la salsa de yogur.
+
+## Arepas de queso
+@ street masa 4p 30m 361k 13/49/12 mg lacteos ~ El pan de maíz de Venezuela y Colombia
+> 250 g harina de maíz precocida | 330 ml agua templada | 1 cdta sal | 150 g queso blanco rallado (o mozzarella) | 20 g mantequilla
+m 40s - v3: Mezcla la harina, el agua, la sal y la mitad del queso hasta tener una masa suave.
+w 5m: Deja reposar.
+t 5m: Forma 8 bolas y aplánalas a 1,5 cm.
+g 10m 200 cerrada: Hazlas en tandas de 4 hasta que suenen huecas al golpearlas.
+t 3m: Ábrelas y rellena con el resto del queso y un poco de mantequilla.
+
+## Churros
+@ street postre 4p 40m 523k 19/78/10 mf gluten,lacteos ~ Con chocolate a la taza, como en las churrerías
+> 250 ml agua | 1 pizca de sal | 15 g aceite de girasol | 200 g harina | aceite en espray | 50 g azúcar | 1 cdta canela | 400 ml leche | 100 g chocolate negro | 15 g maicena | 30 g azúcar para el chocolate
+m 4m 100 v1: Hierve el agua con la sal y el aceite.
+m 20s - v4: Añade la harina de golpe y mezcla hasta formar una masa.
+t 10m: Pásala a una churrera o manga con boquilla de estrella y forma churros de 10 cm sobre papel.
+f 16m 200: Pulveriza bien de aceite y hazlos en dos tandas, girando a mitad.
+t 1m: Rebózalos en azúcar con canela.
+m 8m 90 v3: Lava la jarra y cuece la leche, el chocolate, la maicena y el azúcar hasta que espese.
+
+## Bánh mì de cerdo
+@ street carne 4p 2h40 643k 27/64/36 mg pescado,gluten,huevo,soja ~ El bocadillo vietnamita nacido de la baguette francesa
+> 500 g lomo o aguja de cerdo en filetes finos | 2 cdas salsa de pescado | 1 cda azúcar | 2 dientes de ajo | 1 tallo de hierba limón | 15 g aceite de girasol | 1 zanahoria | 150 g rábano blanco | 100 ml vinagre de arroz | 2 cdas azúcar para el encurtido | sal | 4 baguettes pequeñas | 60 g mayonesa | 1 pepino | cilantro | 1 chile | salsa de soja
+m 10s - v6: Tritura el ajo, la hierba limón, la salsa de pescado, el azúcar y el aceite.
+w 2h: Marina el cerdo.
+t 8m: Corta la zanahoria y el rábano en tiras finas y cúbrelos con el vinagre, el azúcar y la sal.
+g 8m max cerrada: Haz el cerdo en dos tandas.
+g 2m 200 cerrada: Calienta el pan.
+t 3m: Rellena el pan con mayonesa, cerdo, encurtido escurrido, pepino, cilantro, chile y unas gotas de soja.
+
+## Hot dog clásico
+@ street carne 4p 20m 485k 29/39/17 f gluten,mostaza,sulfitos ~ El perrito de los carritos de Nueva York
+> 4 salchichas tipo frankfurt grandes | 4 panes de perrito | 1 cebolla | aceite en espray | kétchup | mostaza | relish de pepinillo
+t 3m: Corta la cebolla en juliana fina.
+f 10m 180: Hazla crujiente con aceite en espray, removiendo.
+f 6m 180: Haz las salchichas con unos cortes.
+f 2m 180: Calienta los panes abiertos.
+t 2m: Monta con kétchup, mostaza, relish y la cebolla.
+
+## Perrito chileno completo
+@ street carne 4p 20m 677k 49/45/14 mf gluten,huevo ~ El "completo italiano" de Chile: tomate, palta y mayonesa
+> 4 salchichas vienesas | 4 panes largos de perrito | 2 tomates | 2 aguacates | 100 g mayonesa | 1 limón | sal
+m 5s - v4: Aplasta los aguacates con el zumo de limón y sal.
+t 3m: Pica el tomate en dados pequeños con sal.
+f 6m 180: Calienta las salchichas.
+f 2m 180: Calienta los panes.
+t 3m: Monta con tomate, aguacate y mucha mayonesa.
+
+## Kebab de pollo
+@ street carne 4p 2h40 596k 24/53/42 mg gluten,lacteos,huevo ~ El kebab de las noches de fin de semana, hecho en casa
+> 700 g contramuslos de pollo deshuesados | 300 g yogur natural | 3 dientes de ajo | 1 cdta pimentón | 1 cdta comino | 1 cdta orégano | 1/2 cdta canela | 1 limón | 20 g aceite de oliva | sal | 4 panes de pita grandes | lechuga | 1 tomate | 1 cebolla | col lombarda | 1 cda mayonesa | eneldo
+m 10s - v6: Tritura 2 dientes de ajo, 150 g de yogur, las especias, el zumo de limón, el aceite y sal.
+w 2h: Marina el pollo.
+g 12m 200 cerrada: Hazlo en dos tandas y córtalo en tiras finas.
+m 10s - v5: Lava la jarra y mezcla el resto del yogur, el otro ajo, la mayonesa, el eneldo y sal.
+g 2m 200 cerrada: Calienta los panes.
+t 3m: Rellena con las verduras en tiras, el pollo y la salsa.
+
+## Shawarma de ternera
+@ street carne 4p 4h40 584k 24/50/42 mg gluten,sesamo,sulfitos ~ El bocadillo enrollado de los puestos de Beirut
+> 600 g ternera (babilla o entrecot) en filetes finos | 2 cdas vinagre de vino | 1 limón | 3 dientes de ajo | 1 cdta comino | 1 cdta pimienta de Jamaica | 1 cdta pimentón | 1/2 cdta canela | 1 pizca de clavo | 1 pizca de cardamomo | 30 g aceite de oliva | sal | 4 panes de pita grandes | 3 cdas tahini | 1 cebolla | perejil | 1 cdta zumaque | pepinillos | 1 tomate
+m 10s - v6: Tritura el ajo, el vinagre, la mitad del zumo de limón, las especias, el aceite y sal.
+w 4h: Marina la carne.
+g 8m max cerrada: Hazla en dos tandas y córtala en tiras finas.
+m 10s - v4: Lava la jarra y mezcla el tahini con el resto del limón, 3 cucharadas de agua y sal.
+t 3m: Mezcla la cebolla en juliana con perejil y zumaque.
+g 2m 200 cerrada: Calienta los panes.
+t 3m: Enrolla la carne con la salsa de tahini, la cebolla, el tomate y los pepinillos.
+
+## Durum de falafel
+@ street legumbre 4p 12h50 528k 16/76/20 mfg gluten,lacteos,sesamo ~ El enrollado de falafel de las kebaberías
+> 200 g garbanzos secos | 1 cebolla pequeña | 2 dientes de ajo | perejil | cilantro | 1 cdta comino | 1 cdta pimentón | 1/2 cdta bicarbonato | 1 cda harina de garbanzo | sal | aceite en espray | 4 tortillas de trigo grandes | lechuga | 1 tomate | 1/2 pepino | 100 g hummus | 150 g yogur natural | 1 diente de ajo para la salsa
+w 12h: Deja los garbanzos secos en remojo.
+m 30s - v6: Tritura los garbanzos escurridos con la cebolla, el ajo, las hierbas, las especias, el bicarbonato, la harina de garbanzo y sal hasta tener un grano fino.
+t 10m: Forma 16 croquetas alargadas.
+f 15m 190: Pulveriza aceite y hazlas en tandas.
+m 10s - v4: Lava la jarra y mezcla el yogur con el ajo y sal.
+g 2m 200 cerrada: Calienta las tortillas.
+t 5m: Unta hummus, pon las verduras, el falafel aplastado y la salsa, y enrolla bien apretado.
+
+## Bifanas
+@ street carne 4p 2h20 415k 15/37/33 mg sulfitos,gluten,mostaza ~ El bocadillo de cerdo en salsa de las tascas de Portugal
+> 500 g filetes finos de lomo de cerdo | 4 dientes de ajo | 1 cdta pimentón | 1 hoja de laurel | 150 ml vino blanco | 20 g manteca de cerdo | sal | 4 panecillos | mostaza
+m 5s - v6: Pica el ajo y mézclalo con el pimentón, el vino, el laurel y sal.
+w 2h: Marina los filetes.
+m 10m 100 v1 mariposa: Cuece los filetes con la marinada y la manteca hasta que estén tiernos y la salsa reduzca.
+g 2m 200 cerrada: Calienta los panes.
+t 2m: Rellena con la carne mojada en su salsa y pon mostaza al gusto.
+
+## Burrito de carne
+@ street carne 4p 50m 832k 40/80/38 mg gluten,lacteos ~ El burrito gigante de los puestos de San Francisco
+> 150 g arroz | 300 ml agua | 400 g carne picada de ternera | 1 cebolla | 1 pimiento | 2 dientes de ajo | 1 cdta comino | 1 cdta pimentón | 1/2 cdta chile en polvo | 200 g tomate triturado | 200 g alubias negras cocidas | 15 g aceite de girasol | sal | 4 tortillas de trigo grandes | 100 g queso rallado | 80 g nata agria | 1 aguacate
+m 15m 100 v1 mariposa: Cuece el arroz con el agua y sal; reserva.
+m 5s - v5: Pica la cebolla, el pimiento y el ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mariposa: Añade la carne y las especias.
+m 8m 100 v1 mariposa: Añade el tomate y las alubias.
+g 2m 200 cerrada: Calienta las tortillas para que se doblen sin romperse.
+t 6m: Rellena con arroz, carne, queso, nata y aguacate y enrolla cerrando los lados.
+g 4m 200 cerrada: Marca los burritos cerrados para sellarlos.
+
+## Burrito vegetal
+@ street verdura 4p 45m 665k 21/96/23 mfgo gluten,lacteos ~ La versión vegetariana de los puestos tex-mex
+> 150 g arroz | 300 ml agua | 1 lima | cilantro | 1 cebolla | 1 pimiento rojo | 1 calabacín | 1 cdta comino | 1 cdta pimentón ahumado | 15 g aceite de oliva | 150 g maíz dulce | 300 g alubias negras cocidas | 4 tortillas de trigo grandes | 1 aguacate | 100 g queso rallado | 150 g pico de gallo | sal
+m 15m 100 v1 mariposa: Cuece el arroz con el agua y sal; añade zumo de lima y cilantro y reserva.
+t 4m: Corta la cebolla, el pimiento y el calabacín en tiras.
+f 12m 200: Ásalos con el aceite, el comino y el pimentón.
+o 2m P100: Calienta las alubias y el maíz.
+g 2m 200 cerrada: Calienta las tortillas.
+t 6m: Rellena con arroz, alubias, maíz, verduras, queso, aguacate y pico de gallo y enrolla.
+
+## Quesadilla de pollo
+@ street carne 4p 35m 607k 27/49/42 mg gluten,lacteos ~ La quesadilla tex-mex de tortilla de trigo
+> 400 g pechuga de pollo | 600 ml agua | 1 cdta comino | 1 cdta pimentón | 1 pimiento rojo | 1/2 cebolla | 15 g aceite de girasol | 8 tortillas de trigo | 200 g queso rallado (cheddar y mozzarella) | sal | guacamole o salsa para acompañar
+m 20m 120 v1 vaporera: Pon el agua y cuece el pollo en la vaporera.
+t 3m: Desmenúzalo con el comino, el pimentón y sal.
+m 5s - v4: Vacía la jarra y pica el pimiento y la cebolla.
+m 5m 120 v1: Sofríe con el aceite.
+t 4m: Rellena las tortillas con queso, pollo y verduras y dóblalas.
+g 8m 180 cerrada: Hazlas de dos en dos.
+
+## Tacos de carnitas
+@ street carne 6p 2h30 549k 29/38/34 mfo - ~ El cerdo confitado de Michoacán
+> 1 kg paletilla de cerdo en trozos grandes | 1 naranja | 1 cebolla | 4 dientes de ajo | 1 cdta orégano | 1 cdta comino | 2 hojas de laurel | 200 ml agua | 30 g manteca de cerdo | sal | 18 tortillas de maíz | cebolla y cilantro picados | salsa verde | 2 limas
+m 1h45 100 v1 mariposa: Cuece la carne con el zumo y la piel de la naranja, la cebolla, el ajo, las especias, el laurel, el agua, la manteca y sal.
+t 5m: Saca la carne y desmenúzala en trozos.
+f 15m 200: Dórala en tandas con un poco de su grasa hasta que esté crujiente por los bordes.
+o 2m P100: Calienta las tortillas en un paño húmedo.
+t 3m: Sirve con cebolla, cilantro, salsa verde y lima.
+
+## Tacos de pescado estilo Baja
+@ street pescado 4p 35m 525k 25/47/28 mfo pescado,gluten,huevo,lacteos ~ Los tacos rebozados de Ensenada (Baja California)
+> 500 g merluza o bacalao en tiras | 100 g harina | 1 cdta levadura química | 150 ml cerveza fría | 1 cdta comino | sal | aceite en espray | 8 tortillas de maíz | 1/4 de col lombarda | 80 g mayonesa | 80 g nata agria | 1 lima | 1 cdta chipotle en adobo | pico de gallo | cilantro
+m 10s - v4: Mezcla la harina, la levadura, el comino, la sal y la cerveza.
+t 5m: Pasa el pescado bien seco por la masa.
+f 12m 200: Colócalo sobre papel perforado, pulveriza aceite y hazlo en tandas.
+m 10s - v4: Lava la jarra y mezcla la mayonesa, la nata, la lima y el chipotle.
+t 3m: Corta la col en tiras finas.
+o 2m P100: Calienta las tortillas en un paño húmedo.
+t 3m: Monta con col, pescado, salsa, pico de gallo y cilantro.
+
+## Tacos de pollo al chipotle
+@ street carne 4p 40m 534k 26/41/34 mo lacteos,sulfitos ~ Tinga de pollo, un clásico de las fondas mexicanas
+> 600 g contramuslos de pollo | 2 chiles chipotle en adobo | 2 tomates | 1/2 cebolla | 2 dientes de ajo | 1 cdta orégano | 15 g aceite de girasol | 100 ml caldo de pollo | sal | 12 tortillas de maíz | 1 aguacate | cebolla picada | cilantro | 60 g queso fresco
+m 20s - v8: Tritura los tomates, la cebolla, el ajo, el chipotle, el orégano y sal.
+m 5m 120 v1: Sofríe la salsa con el aceite.
+m 25m 100 v1 mariposa: Añade el pollo y el caldo y cuece hasta que se deshaga; desmenúzalo dentro.
+o 2m P100: Calienta las tortillas.
+t 3m: Sirve con aguacate, cebolla, cilantro y queso fresco.
+
+## Elote asado
+@ street verdura 4p 30m 355k 23/30/7 mg huevo,lacteos ~ La mazorca de los carritos mexicanos
+> 4 mazorcas de maíz | 600 ml agua | 20 g mantequilla | 60 g mayonesa | 60 g nata agria | 60 g queso cotija o feta rallado | 1 cdta chile en polvo | 1 lima | cilantro
+m 15m 120 v1 vaporera: Pon el agua y cuece las mazorcas al vapor.
+g 8m max abierta: Márcalas con la mantequilla, girándolas, con la plancha abierta.
+t 3m: Úntalas con mayonesa y nata, rebózalas en queso y espolvorea chile; sirve con lima y cilantro.
+
+## Esquites
+@ street verdura 4p 20m 316k 20/27/7 m lacteos,huevo ~ El maíz en vaso de los puestos de México
+> 500 g granos de maíz | 1/2 cebolla | 1 chile serrano | 20 g mantequilla | epazote o cilantro | 60 g mayonesa | 60 g queso cotija o feta | 1 lima | chile en polvo | sal
+m 5s - v5: Pica la cebolla y el chile.
+m 5m 120 v1: Sofríe con la mantequilla.
+m 8m 110 v1 mariposa: Añade el maíz, el epazote y sal.
+t 2m: Sírvelo en vasos con mayonesa, queso, lima y chile en polvo.
+
+## Nachos con queso
+@ street verdura 4p 25m 632k 40/48/20 mf lacteos,sulfitos ~ Con salsa de queso fundido, como en los estadios
+> 200 g totopos de maíz | 200 g queso cheddar rallado | 200 ml leche | 15 g maicena | 1 jalapeño en vinagre | 150 g frijoles refritos | 150 g pico de gallo | 1 aguacate | 60 g nata agria
+m 6m 90 v4: Cuece la leche con la maicena y el queso hasta tener una salsa lisa; añade el jalapeño picado.
+f 4m 180: Calienta los totopos con los frijoles por encima en un molde.
+t 3m: Cubre con la salsa de queso, el pico de gallo, el aguacate machacado y la nata.
+
+## Tamales de pollo
+@ street masa 6p 2h 448k 24/41/17 m - ~ Masa de maíz al vapor en hoja, de los puestos de desayuno mexicanos
+> 300 g harina de maíz para tamales | 120 g manteca de cerdo | 1 cdta levadura química | 1 cdta sal | 400 ml caldo de pollo templado | 300 g pollo cocido desmenuzado | 200 g salsa verde | 18 hojas de maíz secas | 1 l agua
+t 2m: Remoja las hojas de maíz en agua caliente.
+m 2m - v4 mariposa: Bate la manteca hasta que esté esponjosa.
+m 1m - v3 mambomix: Quita la mariposa, añade la harina, la levadura, la sal y el caldo y amasa hasta que una bolita de masa flote en agua.
+t 20m: Extiende masa en cada hoja, pon pollo con salsa en el centro, dobla y cierra.
+m 1h 120 v1 vaporera: Lava la jarra, pon el agua y cuece los tamales de pie en la vaporera; rellena agua a mitad.
+w 10m: Deja reposar antes de abrirlos.
+
+## Coxinhas
+@ street carne 6p 1h30 423k 15/47/25 mf gluten,lacteos,huevo ~ Las croquetas de pollo con forma de gota de Brasil
+> 400 g pechuga de pollo | 500 ml caldo de pollo | 1 cebolla | 1 diente de ajo | 100 g queso crema | perejil | 20 g mantequilla | 250 g harina | sal | 2 huevos | 120 g pan rallado | aceite en espray
+m 20m 100 v1: Cuece el pollo en el caldo con media cebolla; saca el pollo y deja el caldo en la jarra.
+t 3m: Desmenuza el pollo y mézclalo con el queso crema, la otra media cebolla y el ajo picados y el perejil.
+m 3m 100 v2: Añade la mantequilla al caldo y, cuando hierva, la harina de golpe.
+m 1m - v3 mambomix: Amasa hasta tener una masa lisa; deja templar.
+t 25m: Haz 18 bolas, ábrelas, rellénalas y ciérralas dándoles forma de gota.
+t 6m: Pásalas por huevo y pan rallado.
+f 20m 200: Pulveriza aceite y hazlas en tandas.
+
+## Empanadillas criollas
+@ street masa 4p 50m 429k 17/53/16 mf - ~ Empanadas de masa de maíz de los puestos venezolanos
+> 250 g harina de maíz precocida | 300 ml agua | 1 cdta azúcar | sal | 250 g carne picada de ternera | 1/2 cebolla | 1/2 pimiento | 1 diente de ajo | 2 cdas tomate frito | 1 cdta comino | 15 g aceite de girasol | aceite en espray
+m 5s - v5: Pica la cebolla, el pimiento y el ajo.
+m 5m 120 v1: Sofríe con el aceite.
+m 8m 110 v1 mariposa: Añade la carne, el tomate y el comino; reserva y deja templar.
+m 40s - v3: Lava la jarra y mezcla la harina, el agua, el azúcar y sal hasta tener una masa suave.
+t 15m: Estira 8 discos entre dos plásticos, rellena, dobla y recorta con un plato.
+f 16m 200: Pulveriza aceite y hazlas en dos tandas, girando a mitad.
+
+## Arepa reina pepiada
+@ street carne 4p 40m 581k 29/56/24 mg huevo ~ La arepa de pollo y aguacate más famosa de Venezuela
+> 300 g pechuga de pollo | 600 ml agua | 1 aguacate grande | 60 g mayonesa | 1/4 de cebolla | 1 diente de ajo | cilantro | 1 lima | sal | 250 g harina de maíz precocida | 330 ml agua para la masa
+m 20m 120 v1 vaporera: Pon el agua y cuece el pollo al vapor; desmenúzalo.
+m 10s - v5: Vacía la jarra y tritura el aguacate, la mayonesa, la cebolla, el ajo, el cilantro, la lima y sal.
+t 2m: Mézclalo con el pollo.
+m 40s - v3: Lava la jarra y mezcla la harina, el agua y sal.
+t 5m: Forma 8 arepas.
+g 10m 200 cerrada: Hazlas en tandas.
+t 3m: Ábrelas y rellénalas.
+
+## Tequeños
+@ street masa 4p 40m 505k 25/50/20 mf gluten,huevo,lacteos ~ Los palitos de queso de todas las fiestas venezolanas
+> 250 g harina | 1 huevo | 40 g mantequilla | 1 cda azúcar | 60 ml agua | sal | 250 g queso blanco duro en bastones | aceite en espray
+m 1m - v3 mambomix: Amasa la harina, el huevo, la mantequilla, el azúcar, el agua y la sal.
+w 15m: Deja reposar.
+t 15m: Estira muy fina, corta tiras de 1,5 cm y enróllalas en espiral alrededor de cada bastón de queso.
+f 12m 200: Pulveriza aceite y hazlos en tandas hasta que se doren.
+
+## Pupusas
+@ street masa 4p 45m 473k 13/70/19 mg lacteos,sulfitos ~ Las tortillas rellenas de El Salvador
+> 300 g harina de maíz precocida | 350 ml agua | sal | 200 g mozzarella rallada | 150 g frijoles refritos | 1/4 de col | 1 zanahoria | 1/2 cebolla | 100 ml vinagre de manzana | orégano | salsa de tomate
+t 5m: Corta la col y la zanahoria en tiras finas y mézclalas con la cebolla, el vinagre, el orégano y sal (curtido).
+m 40s - v3: Mezcla la harina, el agua y la sal.
+t 15m: Forma 8 bolas, ábrelas, rellena con queso y frijoles, cierra y aplana.
+g 12m 200 cerrada: Hazlas en tandas hasta que estén doradas.
+t 1m: Sirve con el curtido y salsa de tomate.
+
+## Salchipapas
+@ street carne 4p 30m 482k 30/40/13 f mostaza,huevo,sulfitos ~ El plato callejero de Perú
+> 800 g patatas | 6 salchichas tipo frankfurt | aceite en espray | sal | kétchup | mayonesa | mostaza
+t 5m: Corta las patatas en bastones.
+f 22m 200 patatas: Fríelas con aceite en espray.
+f 6m 190: Haz las salchichas en rodajas.
+t 1m: Mézclalo y sirve con las salsas por encima.
+
+## Choripán
+@ street carne 4p 25m 656k 44/43/22 mg gluten,sulfitos ~ El bocadillo de chorizo de las parrillas argentinas
+> 4 chorizos criollos frescos | 4 panes tipo baguette pequeños | 1 manojo de perejil | 2 dientes de ajo | 1 cdta orégano | 1/2 cdta guindilla | 60 ml aceite de oliva | 2 cdas vinagre de vino | sal
+m 10s - v5: Pica el perejil y el ajo y mézclalos con el orégano, la guindilla, el aceite, el vinagre y sal (chimichurri).
+g 12m 200 cerrada: Haz los chorizos abiertos por la mitad.
+g 2m 200 cerrada: Tuesta el pan.
+t 2m: Rellena con el chorizo y chimichurri.
+
+## Sándwich cubano
+@ street carne 4p 20m 655k 27/54/49 g gluten,lacteos,mostaza,sulfitos ~ El prensado de las cafeterías cubanas de Miami
+> 4 panes cubanos o baguettes | 300 g cerdo asado en lonchas | 200 g jamón cocido | 8 lonchas de queso suizo | pepinillos en láminas | mostaza | 30 g mantequilla
+t 5m: Abre el pan, unta mostaza y pon cerdo, jamón, queso y pepinillos; unta mantequilla por fuera.
+g 10m 180 cerrada: Prénsalos de dos en dos hasta que el queso se funda y el pan cruja.
+
+## Medianoche
+@ street carne 4p 20m 553k 29/36/37 g gluten,lacteos,huevo,mostaza,sulfitos ~ El sándwich de madrugada de los cubanos, con pan dulce de huevo
+> 4 panes de leche alargados tipo brioche | 200 g lomo de cerdo asado en lonchas | 150 g jamón cocido | 8 lonchas de queso suizo | pepinillos | mostaza | 20 g mantequilla
+t 4m: Abre los panes, unta mostaza, rellena con lomo, jamón, queso y pepinillos y unta mantequilla por fuera.
+g 8m 180 cerrada: Prénsalos de dos en dos hasta que el queso se funda.
+
+## Po' boy de gambas
+@ street pescado 4p 35m 727k 27/82/39 mfg marisco,gluten,huevo,lacteos,mostaza,sulfitos ~ El bocadillo de marisco rebozado de Nueva Orleans
+> 500 g gambas peladas | 100 g harina de maíz fina | 50 g harina | 1 cdta pimentón | 1/2 cdta cayena | 1 huevo | 100 ml leche | sal | aceite en espray | 4 panes de baguette | lechuga | 1 tomate | pepinillos | 100 g mayonesa | 1 cdta mostaza | 1 cdta pimentón para la salsa | unas gotas de salsa picante
+m 10s - v5: Pica un pepinillo y mézclalo con la mayonesa, la mostaza, el pimentón y la salsa picante; reserva.
+m 10s - v4: Lava la jarra y bate el huevo con la leche.
+t 6m: Pasa las gambas por el huevo y luego por las harinas mezcladas con las especias y sal.
+f 10m 200: Pulveriza aceite y hazlas en tandas.
+g 2m 200 cerrada: Calienta el pan.
+t 3m: Rellena con lechuga, tomate, gambas, pepinillo y la salsa.
