@@ -12,9 +12,16 @@
   function fit() {
     const c = DC.cur; if (!c) return;
     const W = c.B.w, H = c.B.h, vw = window.innerWidth, vh = window.innerHeight;
-    const s = Math.min(vw / W, vh / H);
+    // En horizontal la cámara del Note 10+ tapa el borde: se deja un margen a la izquierda (y su hueco real si el móvil lo indica)
+    let L = 0, R = 0;
+    if (vw > vh) {
+      try { const pr = document.createElement('div'); pr.style.cssText = 'position:fixed;left:0;top:0;visibility:hidden;padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)'; document.body.appendChild(pr); const cs = getComputedStyle(pr); L = parseFloat(cs.paddingLeft) || 0; R = parseFloat(cs.paddingRight) || 0; pr.remove(); } catch (e) {}
+      L = Math.max(L + 10, 30); R = Math.max(R, 0);
+    }
+    const aw = vw - L - R;
+    const s = Math.min(aw / W, vh / H);
     board.style.width = W + 'px'; board.style.height = H + 'px';
-    board.style.transform = 'translate(' + ((vw - W * s) / 2) + 'px,' + ((vh - H * s) / 2) + 'px) scale(' + s + ')';
+    board.style.transform = 'translate(' + (L + (aw - W * s) / 2) + 'px,' + ((vh - H * s) / 2) + 'px) scale(' + s + ')';
   }
   function show() {
     if (!APP.S.welcomed && route === 'Main') route = 'Bienvenida';

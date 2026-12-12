@@ -16,7 +16,7 @@
   const lowerList = (r) => (r.alg || []).map((k) => (U.ALG[k] || [k])[0].toLowerCase());
   const colName = (r) => (U.COLS.find((c) => c[0] === r.col) || ['', ''])[1];
   const alloc = (S.set.kcal || 2000) / 3;
-  const artVals = (r) => { const c = typeOf(r)[1]; return { rName: r.n, rType: typeOf(r)[0], rColor: c, rGrad: (APP.photo && APP.photo(r)) ? 'url("' + APP.photo(r) + '") center/cover no-repeat, ' + U.grad(c) : U.grad(c), rIcon: (APP.photo && APP.photo(r)) ? 'M0 0' : (U.ICON[r.type] || U.ICON.arroz), rAlg: algList(r), rAlgTxt: lowerList(r).length ? U.cap(lowerList(r).join(' · ')) : 'Sin alérgenos declarados', rSub: r.note || colName(r), rMin: r.min < 60 ? r.min : Math.floor(r.min / 60), rMinU: r.min < 60 ? 'min' : 'h' + (r.min % 60 ? ' ' + (r.min % 60) : ''), rAct: active(r), rN: r.steps.length, rKcal: r.kcal }; };
+  const artVals = (r) => { const c = typeOf(r)[1]; return { photoMenu: () => { SHEET.photoMenu(r); }, rName: r.n, rType: typeOf(r)[0], rColor: c, rGrad: (APP.photo && APP.photo(r)) ? 'url("' + APP.photo(r) + '") center/cover no-repeat, ' + U.grad(c) : U.grad(c), rIcon: (APP.photo && APP.photo(r)) ? 'M0 0' : (U.ICON[r.type] || U.ICON.arroz), rAlg: algList(r), rAlgTxt: lowerList(r).length ? U.cap(lowerList(r).join(' · ')) : 'Sin alérgenos declarados', rSub: r.note || colName(r), rMin: r.min < 60 ? r.min : Math.floor(r.min / 60), rMinU: r.min < 60 ? 'min' : 'h' + (r.min % 60 ? ' ' + (r.min % 60) : ''), rAct: active(r), rN: r.steps.length, rKcal: r.kcal }; };
 
   // ---- common template patches for the "hero art" (icon tile, type label, name, allergens) -------------
   const ALGRE = /(<span[^>]*aria-label="Alérgeno:[^>]*>[\s\S]*?<\/span>\s*){3}<span[^>]*>Lácteos · sulfitos · apio<\/span>/;
@@ -28,6 +28,25 @@
 
   const patchers = {
 
+    Buscar(t, n) {
+      const SL = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffc247" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>';
+      return rep(t, /<a href="((?:Horizontal)?Recetario\.dc\.html)"([^>]*)>([\s\S]*?)<\/a>/, (m0, h, at, inner) => '<span style="display:flex;gap:8px;flex:none;align-items:center"><button type="button" onClick="{{ openFilters }}" aria-label="Filtros" ' + at + '>' + SL + 'Filtros{{ bfTxt }}</button><a href="' + h + '"' + at + '>' + inner + '</a></span>', n);
+    },
+    Guia(t, n) {
+      t = rep(t, /(<span style="font-size:12px;color:#8e8e8e">mantén pulsado para verlo en grande<\/span>)/, (m0, s0) => '<span style="display:flex;align-items:center;gap:10px">' + s0 + '<button type="button" onClick="{{ accPhotos }}" class="g2" style="height:28px;padding:0 12px;border-radius:14px;background:rgba(255,255,255,0.1);font-size:12px;font-weight:500;color:#fff;white-space:nowrap">Mis fotos</button></span>', n);
+      t = rep(t, /(<\/svg><\/div>)(<\/div><div style="[^"]*"><span[^>]*>ACCESORIO DEL MAMBO<\/span>)/, (m0, p1, p2) => p1 + '<div style="position:absolute;inset:0;background:{{ pkPhoto }};opacity:{{ pkPhotoO }};transition:opacity .15s;pointer-events:none"></div>' + p2, n);
+      return t;
+    },
+    Calendario(t, n) {
+      t = rep(t, /[0-9]+ – [0-9]+ de [a-zé]+ · cocinas (<b[^>]*>)[^<]*<\/b>/, (m0, b) => '{{ weekTxt }} · cocinas ' + b + '{{ cookTxt }}</b>', n);
+      t = rep(t, 'aria-label="Semana anterior" class=', 'aria-label="Semana anterior" onClick="{{ prevWk }}" class=', n);
+      t = rep(t, 'aria-label="Semana siguiente" class=', 'aria-label="Semana siguiente" onClick="{{ nextWk }}" class=', n);
+      t = rep(t, /<a href="(?:Horizontal)?Buscar\.dc\.html" class="g2"/, '<a href="#" onClick="{{ m.add }}" class="g2"', n);
+      const CH = '<span role="button" aria-label="Cambiar receta" onClick="{{ m.change }}" class="g2" style="width:32px;height:32px;flex:none;margin-left:4px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,0.1);font-size:18px;line-height:1">⋯</span>';
+      if (/^Horizontal/.test(n)) t = rep(t, /(<a href="HorizontalReceta\.dc\.html"[^>]*>[\s\S]*?)(<\/a>\s*<\/sc-if>)/, (m0, a1, a2) => a1 + CH + a2, n);
+      else t = rep(t, /(\{\{ m\.state \}\}<\/span>)/, (m0, s0) => s0 + CH, n);
+      return t;
+    },
     Main(t, n) {
       t = rep(t, /<a href="(Horizontal)?Cocinando\.dc\.html" class="g2"([^>]*)>([\s\S]*?)<\/a>/, '<sc-if value="{{ hasCook }}"><a data-p="{{ cookId }}" href="$1Cocinando.dc.html" class="g2"$2>$3</a></sc-if>', n);
       t = rep(t, /(<button type="button" onClick="\{\{ openRate \}\}"[\s\S]*?<\/button>)/, '<sc-if value="{{ hasPending }}">$1</sc-if>', n, true);
@@ -67,8 +86,8 @@
     },
     Compra(t, n) {
       t = rep(t, 'Para el plan del sábado y el domingo', '{{ cSub }}', n);
-      t = rep(t, 'No incluye lo que ya tienes en casa (17 productos). En Todoist se crean como tareas en el proyecto «Compra», separadas por pasillo.', 'No incluye lo que ya tienes en casa ({{ cHave }}). «Compartir» manda la lista a Notas, Keep o donde quieras.', n);
-      t = rep(t, />Todoist<\/button>/, '>Compartir</button>', n, true); t = rep(t, 'Enviar a Todoist', 'Compartir la lista', n, true); t = rep(t, 'Compartir en Notas', 'Compartir en Notas', n, true);
+      t = rep(t, 'No incluye lo que ya tienes en casa (17 productos). En Todoist se crean como tareas en el proyecto «Compra», separadas por pasillo.', 'No incluye lo que ya tienes en casa ({{ cHave }}). En Todoist se crean como tareas en el proyecto «Compra». «Notas» comparte la lista donde quieras.', n);
+
       return t;
     },
     Valorar(t, n) {
@@ -90,11 +109,11 @@
 
   // ---- anchors that open a recipe carry its id -----------------------------------------------------------
   const tagRecipeLinks = (t) => {
-    const re = /<sc-for[^>]*\bas="(\w+)"[^>]*>|<\/sc-for>|<a ([^>]*)href="Receta\.dc\.html"/g; const stack = []; let out = '', last = 0, m;
+    const re = /<sc-for[^>]*\bas="(\w+)"[^>]*>|<\/sc-for>|<a ([^>]*)href="(Horizontal)?Receta\.dc\.html"/g; const stack = []; let out = '', last = 0, m;
     while ((m = re.exec(t))) {
       if (m[0].indexOf('<sc-for') === 0) stack.push(m[1]);
       else if (m[0] === '</sc-for>') stack.pop();
-      else if (stack.length) { out += t.slice(last, m.index) + '<a ' + m[2] + 'data-p="{{ ' + stack[stack.length - 1] + '.id }}" href="Receta.dc.html"'; last = m.index + m[0].length; }
+      else if (stack.length) { out += t.slice(last, m.index) + '<a ' + m[2] + 'data-p="{{ ' + stack[stack.length - 1] + '.id }}" href="' + (m[3] || '') + 'Receta.dc.html"'; last = m.index + m[0].length; }
     }
     return out + t.slice(last);
   };
@@ -130,6 +149,7 @@
 
   function extendReceta(C) {
     return class extends C {
+      constructor() { super(); this.state = null; try { this.state = this.st(); } catch (e) { this.state = null; } }
       r() { return cur(); }
       base() { return nutModel(this.r()).B; }
       N() { const r = this.r(); const N = Object.assign({}, nutModel(r).N); N['Pechuga de pollo'] = [2.6, 0, 22.5]; return N; }
@@ -361,15 +381,16 @@
     return class extends C {
       data() {
         const d0 = super.data(); const q = U.norm(((this.state || {}).q || '').trim()); const m = mainPantry();
-        let list = APP.D.R.filter((r) => APP.okDev(r) && APP.okAlg(r));
-        if (q) list = list.filter((r) => U.norm(r.n).indexOf(q) >= 0 || r.ings.some(([a]) => U.norm(a).indexOf(q) >= 0)); else list = list.slice().sort((a, b) => a.rk - b.rk || a.i - b.i).slice(0, 60);
+        const bfOn = window.BF && BF.active() > 0;
+        let list = APP.D.R.filter((r) => APP.okDev(r) && APP.okAlg(r) && (!window.BF || BF.pass(r)));
+        if (q) list = list.filter((r) => U.norm(r.n).indexOf(q) >= 0 || r.ings.some(([a]) => U.norm(a).indexOf(q) >= 0)).sort((a, b) => a.rk - b.rk || a.i - b.i); else list = list.slice().sort((a, b) => a.rk - b.rk || a.i - b.i).slice(0, bfOn ? 120 : 60);
         list = list.slice(0, 120); this._ids = {}; list.forEach((r) => { this._ids[r.n] = r.id; });
         const pset = m.pset; const kw = (n) => { const x = U.norm(U.ingName(n[0], n[2])); for (const p of pset) if (p && (x === p || x.indexOf(p) >= 0)) return p; return x; };
         const R = list.map((r) => [r.n, r.type, r.min, active(r), active(r) <= 9 ? 1 : 0, Array.from(new Set(r.ings.map(kw))), (r.alg || []).filter((k) => U.ALG[k]), r.mac || [0, 0, 0]]);
         const A0 = {}; Object.keys(U.ALG).forEach((k) => { A0[k] = U.ALG[k]; });
         return { T: Object.keys(U.TYPES).map((k) => [k, U.TYPES[k][0], U.TYPES[k][1]]), A: A0, R, P: new Set(pset) };
       }
-      renderVals() { const v = super.renderVals(); v.results.forEach((r) => { r.id = this._ids[r.n]; }); const qq = ((this.state || {}).q || '').trim(); if (!qq) v.countLabel = 'LAS ' + v.results.length + ' MÁS FAMOSAS · BUSCA EL RESTO'; else if (Object.keys(this._ids).length >= 120) v.countLabel = 'LAS ' + v.results.length + ' PRIMERAS · AFINA LA BÚSQUEDA'; v.recent = ['risotto', 'garbanzos', 'pollo', 'tarta'].map((t) => v.recent.find((x) => x.t === t) || { t, pick: () => this.setState({ q: t }) }); return v; }
+      renderVals() { const v = super.renderVals(); v.results.forEach((r) => { r.id = this._ids[r.n]; }); const qq = ((this.state || {}).q || '').trim(); const nb = window.BF ? BF.active() : 0; v.openFilters = () => SHEET.filters(() => this.forceUpdate()); v.bfTxt = nb ? ' · ' + nb : ''; v.bfOn = nb > 0; if (nb) v.countLabel = (v.results.length === 1 ? '1 RECETA' : v.results.length + ' RECETAS') + ' CON TUS FILTROS'; else if (!qq) v.countLabel = 'LAS ' + v.results.length + ' MÁS FAMOSAS · BUSCA EL RESTO'; else if (Object.keys(this._ids).length >= 120) v.countLabel = 'LAS ' + v.results.length + ' PRIMERAS · AFINA LA BÚSQUEDA'; v.recent = ['risotto', 'garbanzos', 'pollo', 'tarta'].map((t) => v.recent.find((x) => x.t === t) || { t, pick: () => this.setState({ q: t }) }); return v; }
     };
   }
   const mainPantry = () => ({ pset: S.pantry.map(U.norm).concat(staples()) });
@@ -412,7 +433,8 @@
         v.aisles.forEach((a) => a.items.forEach((it, k) => { const p = it.pick; it.pick = () => { p(); const n = Object.assign({}, this.state.ck); S.ck = n; APP.save(); }; }));
         v.toCopy = () => { try { navigator.clipboard.writeText(txt); } catch (e) {} this.setState({ toast: 'Lista copiada', tOn: true }); setTimeout(() => this.setState({ tOn: false }), 2000); };
         v.toNotes = () => { try { if (navigator.share) { navigator.share({ title: 'Compra', text: txt }); return; } } catch (e) {} v.toCopy(); };
-        v.toTodoist = () => { this.setState({ toast: 'Todoist no está conectado en esta versión. Usa «Compartir».', tOn: true }); setTimeout(() => this.setState({ tOn: false }), 2600); };
+        const pend = () => { const o = []; L.forEach((a) => a[1].forEach((i) => { if (!(this.state.ck || {})[i[0]]) o.push({ k: i[0], n: i[1], q: i[2], f: i[3], aisle: a[0].charAt(0) + a[0].slice(1).toLowerCase() }); })); return o; };
+        v.toTodoist = () => { const items = pend(); SHEET.todoist({ count: TD.st && items.filter((i) => !TD.st().sent[i.k]).length, items: pend, done: (r) => { this.setState({ toast: r.sent ? r.sent + ' tareas enviadas a Todoist' : 'Ya estaba todo enviado', tOn: true }); setTimeout(() => this.setState({ tOn: false }), 2400); } }); };
         return v;
       }
     };
@@ -437,10 +459,79 @@
     };
   }
 
-  const reg = { Buscar: extendBuscar, Despensa: extendDespensa, Compra: extendCompra, Ajustes: extendAjustes, Bienvenida: extendAjustes, Main: extendMain, Receta: extendReceta, Empezar: extendEmpezar, Cocinando: extendCocinando, Fin: extendFin, Valorar: extendValorar, Recetario: extendRecetario };
+
+  // ======================================================================================================
+  //  CALENDARIO / PLAN  (semanas reales, comidas programadas)
+  // ======================================================================================================
+  const WD = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'], WL = ['L', 'M', 'X', 'J', 'V', 'S', 'D'];
+  const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const dKey = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  const mondayOf = (wk) => { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - ((d.getDay() + 6) % 7) + 7 * wk); return d; };
+  const todayIdx = () => (new Date().getDay() + 6) % 7;
+  const planOf = () => (S.plan = S.plan || {});
+  const catOf = (r) => ({ verdura: ['verdura'], sopa: ['verdura'], legumbre: ['legumbre'], pescado: ['pescado', 'proteina'], arroz: ['cereal'], masa: ['cereal'], carne: ['proteina'] }[r.type] || []);
+  function extendCalendario(C) {
+    return class extends C {
+      constructor() { super(); this.state = { wk: 0, sel: todayIdx() }; }
+      wk() { return (this.state && this.state.wk) || 0; }
+      days() { const m = mondayOf(this.wk()); return WD.map((n, i) => { const d = new Date(m); d.setDate(m.getDate() + i); return d; }); }
+      week() {
+        const P = planOf(), td = dKey(new Date());
+        return this.days().map((d, i) => {
+          const k = dKey(d), e = P[k] || {};
+          const mk = (id, slot) => { const r = id && APP.D.BY[id]; if (!r) return null; const past = k < td; const hecho = S.hist.some((h) => h.id === r.id && dKey(new Date(h.ts)) === k); return { n: r.n, id: r.id, c: (U.TYPES[r.type] || ['', '#ffc247'])[1], meta: U.mins(r.min) + ' · ' + r.kcal + ' kcal', state: hecho ? 'hecho' : (k === td && S.cooking && S.cooking.id === r.id) ? 'ahora' : 'plan', r, past }; };
+          const c = mk(e.c), dn = mk(e.d);
+          return { l: WL[i], n: d.getDate(), name: WD[i], cook: !!(c || dn), today: k === td, key: k, c, d: dn };
+        });
+      }
+      RX() { const o = {}; Object.keys(planOf()).forEach((k) => { const e = planOf()[k]; [e.c, e.d].forEach((id) => { const r = id && APP.D.BY[id]; if (r) o[r.n] = r.mac || [0, 0, 0]; }); }); return o; }
+      doneCounts() { const d = { verdura: 0, legumbre: 0, pescado: 0, cereal: 0, proteina: 0 }; this.week().forEach((w) => [w.c, w.d].forEach((m) => { if (m) catOf(m.r).forEach((c) => { d[c]++; }); })); return d; }
+      go(n) { const wk = this.wk() + n; this.setState({ wk, sel: wk === 0 ? todayIdx() : 0 }); }
+      slotSet(key, which, r) { const P = planOf(); const e = P[key] = P[key] || {}; if (r) e[which] = r.id; else delete e[which]; if (!e.c && !e.d) delete P[key]; APP.save(); this.forceUpdate(); }
+      choose(i, k) {
+        const W = this.week(), day = W[i], which = k === 0 ? 'c' : 'd', cur = day[which];
+        SHEET.pick({ title: (k === 0 ? 'Comida' : 'Cena') + ' del ' + day.name + ' ' + day.n, onPick: (r) => this.slotSet(day.key, which, r), remove: cur ? () => this.slotSet(day.key, which, null) : null });
+      }
+      fillGaps() {
+        const P = planOf(), td = dKey(new Date()); const used = new Set(); Object.keys(P).forEach((k) => [P[k].c, P[k].d].forEach((x) => x && used.add(x)));
+        const pool = APP.D.R.filter((r) => APP.okDev(r) && APP.okAlg(r) && r.rk <= 400 && r.min <= 60 && !used.has(r.id) && r.type !== 'postre' && r.type !== 'bebida' && r.type !== 'salsa' && r.type !== 'masa').sort((a, b) => a.rk - b.rk);
+        let n = 0, seed = this.wk() * 7 + 3; const next = () => { seed = (seed * 9301 + 49297) % 233280; return pool.length ? pool.splice(Math.floor(seed / 233280 * Math.min(pool.length, 80)), 1)[0] : null; };
+        this.days().forEach((d) => { const k = dKey(d); if (k < td) return; const e = P[k] = P[k] || {}; ['c', 'd'].forEach((w) => { if (!e[w]) { const r = next(); if (r) { e[w] = r.id; n++; } } }); if (!e.c && !e.d) delete P[k]; });
+        APP.save(); this.forceUpdate(); return n;
+      }
+      renderVals() {
+        const v = super.renderVals(); const W = this.week(); const sel = (this.state && this.state.sel) || 0; const day = W[sel] || W[0], ds = this.days();
+        const a = ds[0], b = ds[6]; v.weekTxt = a.getMonth() === b.getMonth() ? a.getDate() + ' – ' + b.getDate() + ' de ' + MES[b.getMonth()] : a.getDate() + ' ' + MES[a.getMonth()].slice(0, 3) + ' – ' + b.getDate() + ' ' + MES[b.getMonth()].slice(0, 3);
+        const ck = W.filter((w) => w.cook).map((w) => w.l); v.cookTxt = !ck.length ? 'ninguno aún' : ck.length === 1 ? ck[0] : ck.slice(0, -1).join(', ') + ' y ' + ck[ck.length - 1];
+        v.prevWk = () => { this.go(-1); }; v.nextWk = () => { this.go(1); };
+        const stop = (e) => { if (e) { try { e.preventDefault(); e.stopPropagation(); } catch (x) {} } };
+        v.slots = v.slots.map((sl, k) => { const m = k === 0 ? day.c : day.d; return Object.assign({}, sl, { id: m ? m.id : '', add: (e) => { stop(e); this.choose(sel, k); }, change: (e) => { stop(e); this.choose(sel, k); } }); });
+        v.fill = () => { const n = this.fillGaps(); try { navigator.vibrate && navigator.vibrate(n ? [20, 40, 20] : 10); } catch (x) {} };
+        return v;
+      }
+    };
+  }
+
+
+  function extendGuia(C) {
+    return class extends C {
+      renderVals() {
+        const v = super.renderVals(); const st = this.state || {}; let u = null;
+        try { const D = this.peekData(); const id = st.pk && D[st.pk] ? st.pk : Object.keys(D)[0]; u = window.PH && PH.get('acc:' + D[id].n); } catch (e) {}
+        v.pkPhoto = u ? 'url("' + u + '") center/cover no-repeat' : 'none'; v.pkPhotoO = u ? 1 : 0;
+        v.accPhotos = () => SHEET.accessories();
+        return v;
+      }
+    };
+  }
+
+  const reg = { Buscar: extendBuscar, Despensa: extendDespensa, Compra: extendCompra, Ajustes: extendAjustes, Bienvenida: extendAjustes, Main: extendMain, Receta: extendReceta, Empezar: extendEmpezar, Cocinando: extendCocinando, Fin: extendFin, Valorar: extendValorar, Recetario: extendRecetario, Calendario: extendCalendario, Guia: extendGuia };
   const base = (n) => n.replace(/^Horizontal/, '').replace(/^Inicio$/, 'Main');
   window.APP_OPTS = {
     extend: (Component, name) => { const f = reg[base(name)]; return f ? f(Component) : Component; },
-    patchTpl: (tpl, name) => { const b = base(name); if (patchers[b]) tpl = patchers[b](tpl, name); return tagRecipeLinks(tpl); }
+    patchJs: (js, name) => { if (base(name) !== 'Calendario') return js; return js
+      .replace('const GOAL = [70, 260, 110], KG = 2100;', 'const KG = (APP.S.set.kcal || 2000), GOAL = [Math.round(KG * 0.3 / 9), Math.round(KG * 0.45 / 4), Math.round(KG * 0.25 / 4)];')
+      .replace(/const done = \{[^}]*\};\s*if \(s\.filled\) \{[^}]*\}/, 'const done = this.doneCounts();'); },
+    patchTpl: (tpl, name) => { const b = base(name); if (patchers[b]) tpl = patchers[b](tpl, name); if (b === 'Receta' || b === 'Empezar') tpl = tpl.replace(/<div class="g2" role="img" aria-label="(?:\{\{ rName \}\}|Risotto de setas)"/, '<div class="g2 ph-tile" role="button" tabindex="0" onClick="{{ photoMenu }}" aria-label="Cambiar foto de {{ rName }}"'); return tagRecipeLinks(tpl); }
   };
 })();

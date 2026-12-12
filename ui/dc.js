@@ -84,6 +84,7 @@
       const B = window.BOARDS[name]; if (!B) throw new Error('No hay pantalla ' + name);
       let js = B.js, tpl = B.tpl;
       if (opts.patchTpl) tpl = opts.patchTpl(tpl, name);
+      if (opts.patchJs) js = opts.patchJs(js, name);
       const style = document.createElement('style'); style.id = 'dc-style'; style.textContent = B.css; document.head.appendChild(style);
       class DCLogic { constructor() { this.state = null; this._q = false; } setState(x) { this.state = Object.assign({}, this.state || {}, typeof x === 'function' ? x(this.state || {}) : x); this._sched(); } forceUpdate() { this._sched(); } _sched() { if (this._q || this._dead) return; this._q = true; requestAnimationFrame(() => { this._q = false; if (!this._dead) this._render(); }); } }
       let Component = new Function('DCLogic', js + '\nreturn Component;')(DCLogic);

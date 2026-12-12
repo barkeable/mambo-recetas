@@ -116,20 +116,53 @@
   }
   async function lookup(r) {
     const q = r.n.replace(/\(.*?\)/g, ' ');
-    const u = 'https://es.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=3&gsrsearch=' + encodeURIComponent(q) + '&prop=pageimages&piprop=thumbnail&pithumbsize=480';
+    const u = 'https://es.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=5&gsrsearch=' + encodeURIComponent(q) + '&prop=pageimages&piprop=thumbnail&pithumbsize=480';
     const res = await fetch(u); if (!res.ok) throw new Error('http ' + res.status);
     const j = await res.json(); const pages = j && j.query && j.query.pages ? Object.values(j.query.pages).sort((a, b) => a.index - b.index) : [];
-    const hit = pages.find((p) => p.thumbnail && p.thumbnail.source && matches(p.title, r.n));
-    return hit ? hit.thumbnail.source : null;
+    const hits = pages.filter((p) => p.thumbnail && p.thumbnail.source && matches(p.title, r.n)).sort((a, b) => toks(b.title).length - toks(a.title).length || a.index - b.index);
+    return hits.length ? hits[0].thumbnail.source : null;
   }
+  const preload = (url) => new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(); im.onerror = () => no(new Error('img')); im.src = url; });
+  // Cola: primero lo que se ve en pantalla, luego (en segundo plano) el resto, de poco en poco
+  const Q = []; let nFront = 0, running = 0, failRun = 0, pausedUntil = 0, refT = 0;
+  const onGot = () => { clearTimeout(refT); refT = setTimeout(() => { try { if (window.DC && DC.cur) DC.cur.inst.forceUpdate(); if (window.PH) PH.tiles(); } catch (e) {} }, 350); };
+  function enq(r, front) {
+    if (!r || pend[r.id] || PC[r.id] !== undefined) return; pend[r.id] = 1; r._t = r._t || 0;
+    if (front) { r._f = 1; Q.splice(nFront++, 0, r); } else { r._f = 0; Q.push(r); } pump();
+  }
+  function pump() {
+    if (running >= 2 || !Q.length || S().photos === false) return;
+    const wait = pausedUntil - Date.now(); if (wait > 0) { setTimeout(pump, wait + 50); return; }
+    const r = Q.shift(); if (r._f && nFront > 0) nFront--; running++;
+    (async () => {
+      try {
+        const url = await lookup(r);
+        if (url) { try { await preload(url); PC[r.id] = url; } catch (e) { PC[r.id] = 0; } } else PC[r.id] = 0;
+        failRun = 0; delete pend[r.id]; savePC(); if (PC[r.id]) onGot();
+      } catch (e) {
+        delete pend[r.id]; failRun++; if (failRun >= 5) { pausedUntil = Date.now() + 120000; failRun = 0; }
+        if (++r._t < 3) setTimeout(() => enq(r, false), 30000);
+      }
+      running--; setTimeout(pump, 350);
+    })();
+    pump();
+  }
+  window.addEventListener('online', () => { pausedUntil = 0; pump(); });
   APP.photo = function (r) {
     if (!r || S().photos === false) return null;
-    const v = PC[r.id]; if (v) return v; if (v === 0 || pend[r.id] || fails > 3) return null;
-    pend[r.id] = 1;
-    lookup(r).then((url) => { PC[r.id] = url || 0; savePC(); delete pend[r.id]; if (url && window.DC && DC.cur) DC.cur.inst.forceUpdate(); })
-      .catch(() => { fails++; setTimeout(() => { delete pend[r.id]; }, 60000); });
+    const v = PC[r.id]; if (v) return v;
+    if (v === undefined) enq(r, true);
     return null;
   };
+  // Descarga el resto en segundo plano: lo que cocinas, lo planeado, favoritas, historial y luego por popularidad
+  FX.prefetch = function () {
+    if (S().photos === false || navigator.onLine === false || (navigator.connection && navigator.connection.saveData)) return;
+    const seen = new Set(), L = []; const add = (id) => { const r = APP.D.BY[id]; if (r && !seen.has(id)) { seen.add(id); L.push(r); } };
+    try { const A = APP.S; if (A.cooking && A.cooking.id) add(A.cooking.id); Object.values(A.plan || {}).forEach((e) => { add(e.c); add(e.d); }); (A.fav || []).forEach(add); (A.hist || []).forEach((h) => add(h.id)); } catch (e) {}
+    APP.D.R.slice().sort((a, b) => a.rk - b.rk || a.i - b.i).forEach((r) => add(r.id));
+    L.forEach((r) => enq(r, false));
+  };
+  setTimeout(() => { try { FX.prefetch(); } catch (e) {} }, 4000);
 
   window.FX = FX;
 })();

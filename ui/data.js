@@ -2,7 +2,7 @@
 (function () {
   const APP = (window.APP = window.APP || {});
   const KEY = 'mambo-recetas-v2';
-  const DEF = () => ({ set: { name: 'Álvaro', kcal: 2000, alg: [], dev: { f: true, o: true, g: true }, h12: false, sound: true, vib: true, awake: true }, fav: [], hist: [], pantry: [], shop: [], queue: [], notes: {}, cooking: null, welcomed: false });
+  const DEF = () => ({ set: { name: 'Álvaro', kcal: 2000, alg: [], dev: { f: true, o: true, g: true }, h12: false, sound: true, vib: true, awake: true }, fav: [], hist: [], pantry: [], shop: [], queue: [], notes: {}, cooking: null, welcomed: false, plan: {}, bf: null, hw: {} });
   let S = DEF();
   try { const raw = localStorage.getItem(KEY); if (raw) { const o = JSON.parse(raw); S = Object.assign(S, o); S.set = Object.assign({}, DEF().set, o.set || {}); S.set.dev = Object.assign({}, DEF().set.dev, (o.set || {}).dev || {}); } } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
@@ -62,7 +62,11 @@
 
   APP.D = { R: [], BY: {} };
   APP.ready = fetch('recetas.json').then((r) => r.json()).then((list) => {
-    list.forEach((r, i) => { r.i = i; APP.D.BY[r.id] = r; });
+    list.forEach((r, i) => {
+      r.i = i; APP.D.BY[r.id] = r;
+      r.alg = r.alg || []; r.ings = r.ings || []; r.steps = r.steps || []; r.mac = r.mac || [0, 0, 0];
+      if (typeof r.dev !== 'string') r.dev = 'mfog'.split('').filter((d) => r.steps.some((s) => s.d === d)).join('');
+    });
     APP.D.R = list;
   });
   const devs = (r) => 'mfog'.split('').filter((d) => (r.dev || '').includes(d));

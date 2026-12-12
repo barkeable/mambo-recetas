@@ -18,11 +18,12 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: NDK y herramientas (el SDK ya viene en la máquina de GitHub)
+      - name: Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: NDK y herramientas
         run: |
-          SDKM=$(ls "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | head -1)
-          yes | "$SDKM" --licenses > /dev/null || true
-          "$SDKM" "ndk;27.0.12077973" "platforms;android-34" "build-tools;34.0.0"
+          sdkmanager "ndk;27.0.12077973" "platforms;android-34" "build-tools;34.0.0"
           echo "NDK_HOME=$ANDROID_HOME/ndk/27.0.12077973" >> "$GITHUB_ENV"
 
       - name: Node
@@ -49,11 +50,12 @@ jobs:
           npx tauri android init --ci
           MAN=$(find src-tauri/gen/android -name AndroidManifest.xml -path '*main*' | head -1)
           sed -i 's#<application#<uses-permission android:name="android.permission.VIBRATE" />\n    <uses-permission android:name="android.permission.WAKE_LOCK" />\n    <application#' "$MAN"
-          # La pantalla no se apaga mientras la app está abierta (si el archivo no tiene el formato esperado, se deja como está)
+          # Pantalla completa (sin barra de notificaciones) y siempre encendida mientras la app está abierta
           MA=$(find src-tauri/gen/android -name MainActivity.kt | head -1)
-          if [ -n "$MA" ] && grep -q '^class MainActivity : TauriActivity()$' "$MA"; then
-            sed -i 's#^class MainActivity : TauriActivity()$#class MainActivity : TauriActivity() {\n  override fun onCreate(savedInstanceState: android.os.Bundle?) {\n    super.onCreate(savedInstanceState)\n    window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)\n  }\n}#' "$MA"
-          fi
+          echo "MainActivity original:"; cat "$MA"
+          PKG=$(grep -m1 '^package ' "$MA")
+          { echo "$PKG"; echo; cat android/MainActivity.kt.txt; } > "$MA"
+          echo "MainActivity nueva:"; cat "$MA"
 
       - name: Compilar APK (Galaxy Note 10+ = arm64)
         run: npx tauri android build --apk --target aarch64
